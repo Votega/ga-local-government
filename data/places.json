@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-27T20:43:19Z",
+  "generatedAt": "2026-11-28T17:31:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 78
+  "count": 80
  },
  "places": [
   {
@@ -269,6 +269,32 @@
      "body": "Board of Commissioners",
      "when": "1st Wednesday of every month, 10:00 a.m.",
      "location": "Commissioner’s Conference Room, 135 W. Cherokee Avenue, Cartersville"
+    }
+   ]
+  },
+  {
+   "placeId": "ben-hill",
+   "name": "Ben Hill County",
+   "type": "county",
+   "county": "ben-hill",
+   "counties": [
+    "ben-hill"
+   ],
+   "fips": "13017",
+   "region": "South Georgia",
+   "platform": "htmltable",
+   "recordedVotes": {
+    "status": "no-reader"
+   },
+   "links": {
+    "base_url": "https://www.benhillcounty-ga.gov/",
+    "agendas_url": "https://www.benhillcounty-ga.gov/county-commissioner-meetings/"
+   },
+   "schedule": [
+    {
+     "body": "Board of Commissioners",
+     "when": "1st Tuesday of every month, 6:00pm",
+     "location": "Ben Hill County Extension Service Building, 321 Dewey McGlamry Road"
     }
    ]
   },
@@ -1748,6 +1774,32 @@
      "body": "Planning Commission",
      "when": "3rd Monday of every month, 6:00 p.m.",
      "location": "Oconee County Town Hall, 7635 Macon Highway, Watkinsville, GA 30677"
+    }
+   ]
+  },
+  {
+   "placeId": "oglethorpe",
+   "name": "Oglethorpe County",
+   "type": "county",
+   "county": "oglethorpe",
+   "counties": [
+    "oglethorpe"
+   ],
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "platform": "wix",
+   "recordedVotes": {
+    "status": "no-reader"
+   },
+   "links": {
+    "base_url": "https://www.oglethorpecountyga.gov",
+    "agendas_url": "https://www.oglethorpecountyga.gov/minutes-agendas"
+   },
+   "schedule": [
+    {
+     "body": "Board of Commissioners",
+     "when": "1st Monday of every month, 6:00pm; 2nd Monday of every month at 6:00pm (only when necessary)",
+     "location": "105 Union Point Road, Lexington, GA"
     }
    ]
   },
