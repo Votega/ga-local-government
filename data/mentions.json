@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-27T20:43:19Z",
+  "generatedAt": "2026-11-28T17:31:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1602
+  "count": 1618
  },
  "mentions": [
   {
@@ -704,7 +704,7 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://www.rossvillega.gov/s/Agenda-Packet-October-2026.pdf",
+   "sourceUrl": "https://web.archive.org/web/20261101134414/https://static1.squarespace.com/static/60f35413670cec307f56614e/t/6ac79c49f824d74faa8aa944/1791466569332/Agenda+Packet+October+2026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -3641,7 +3641,7 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://www.rossvillega.gov/s/Agenda-Packet-October-2026.pdf",
+   "sourceUrl": "https://web.archive.org/web/20261101134414/https://static1.squarespace.com/static/60f35413670cec307f56614e/t/6ac79c49f824d74faa8aa944/1791466569332/Agenda+Packet+October+2026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -6715,6 +6715,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-05-05",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/06/May2026monthlymeetingminutes-1.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "covington",
    "placeName": "City of Covington",
    "placeType": "city",
@@ -7752,11 +7777,13 @@
    "vendors": [],
    "matchedTerms": [
     "comprehensive plan",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "comprehensive-plan",
-    "development"
+    "development",
+    "special-land-use"
    ],
    "excerpt": "… mber 17, 2026 New Business 1. Special Exception Applications – Commissioner Talton 2. Public Hearing (Houston County Comprehensive Plan) – Chairman Perdue 3. Resolution (Arts Auth Act) – Commissioner Talton 4. Sales Contract Approval (10121 Hawkinsville R …",
    "excerptTerm": "comprehensive plan",
@@ -12023,10 +12050,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "special exception",
     "warehouse"
    ],
    "tags": [
-    "development"
+    "development",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -12855,6 +12884,7 @@
     "comprehensive plan",
     "future land use",
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
@@ -12862,6 +12892,7 @@
     "comprehensive-plan",
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": "… conformity with the UDC. 3. Applicant intends to construct a small residence with a garage/shop. 4. The current Future Land Use designation is “Residential”. UDC Section 1213 (a) Standards for consideration of a proposed rezoning (map amendment …",
@@ -13496,7 +13527,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… t for FY 2027 2. Ordinance No. 2026-43 - Second and Final Reading (Stultz) Requested rezoning of C-1 property to C-2 zoning to allow for the construction of a larger building …",
+   "excerpt": "… Budget for FY 2027 2. Ordinance No. 2026-43 – Second and Final Reading (Stultz) Requested rezoning of C-1 property to C-2 zoning to allow for the construction of a larger building Address …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-October-26.pdf",
    "followThrough": null,
@@ -15178,11 +15209,13 @@
    "matchedTerms": [
     "future land use",
     "rezon",
+    "special exception",
     "variance"
    ],
    "tags": [
     "comprehensive-plan",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": "… ely 4.72 acres from Agricultural Forestry (A-F) to Commercial Neighborhood (C-N) zoning. Along with this will be a Future Land Use (FLU2026-05) change from “City of Kingsland” to “Commercial”. This parcel is located in District 2 at Laurel Islan …",
@@ -15900,7 +15933,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… 1. Ordinance No. 2026-42 - Budget for FY 2027 (Stultz) 2. Ordinance No. 2026-43 - Zoning amendment Requested rezoning of C-1 property to C-2 zoning to allow for the construction of a larger building Address: Lot 9 Joy Street …",
+   "excerpt": "… 6, 6p 1. Ordinance No. 2026-42 – Budget for FY 2027 (Stultz) 2. Ordinance No. 2026-43 – Zoning amendment Requested rezoning of C-1 property to C-2 zoning to allow for the construction of a larger building Address: Lot 9 Joy Street, Fo …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/2026-10-12_City-Council_Agenda.pdf",
    "followThrough": null,
@@ -16301,10 +16334,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "special exception",
     "warehouse"
    ],
    "tags": [
-    "development"
+    "development",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -16706,6 +16741,37 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_10062026-668",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-10-06",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "land use plan",
+    "special exception",
+    "variance"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "special-land-use",
+    "variance"
+   ],
+   "excerpt": "… t should not cause any adverse effects. • This property and proposed use fall within the scope of the land use plan. Dr. Crystal Cooper requested for Special Exception for the Discovery STEAM Center went before the …",
+   "excerptTerm": "land use plan",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/10/October2026monthlymeetingminutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -17506,6 +17572,7 @@
     "comprehensive plan",
     "future land use",
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
@@ -17513,6 +17580,7 @@
     "comprehensive-plan",
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": "… requesting a rezoning in order to make the parcel compatible with surrounding commercial uses. 3. The current Future Land Use designation is “Commercial”. UDC Section 1213 (a) Standards for consideration of a proposed rezoning (map amendment): …",
@@ -17931,12 +17999,14 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
-   "excerpt": "… Ordinances o Ordinance No. 2026-41 - Second/Final Reading (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for the operation of a tobacco st …",
+   "excerpt": "… er 14, 2026 • Ordinances o Ordinance No. 2026-41 – Second/Final Reading (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for the operation of a tobacco store …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/20260928-CCM-Agenda.pdf",
    "followThrough": null,
@@ -18007,12 +18077,14 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "townhome",
     "variance"
    ],
    "tags": [
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": null,
@@ -18718,17 +18790,19 @@
    "date": "2026-09-21",
    "body": "Planning & Zoning",
    "confidence": "high",
-   "context": "unknown",
+   "context": "agenda-action",
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "special exception",
     "variance"
    ],
    "tags": [
+    "special-land-use",
     "variance"
    ],
-   "excerpt": null,
-   "excerptTerm": null,
+   "excerpt": "… rom the July 20, 2026 Variance Meeting. AGENDA V2026-11 Andrew Wiseman/ Providential Signworks – a request for a special exception variance for the size and placement of a sign for Foamworks Auto Space at 369 West Fork Ct, Lithia Sprin …",
+   "excerptTerm": "special exception",
    "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7554,plainText=false)",
    "followThrough": "no-results",
    "outcomes": [],
@@ -19666,12 +19740,14 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
-   "excerpt": "… September 14, 2026, 6p Ordinance No. 2026-41 - Zoning Amendment (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for the operation of a tobacco store Addre …",
+   "excerpt": "… September 14, 2026, 6p • Ordinance No. 2026-41 – Zoning Amendment (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for the operation of a tobacco store Address …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-September-14.pdf",
    "followThrough": null,
@@ -20803,11 +20879,13 @@
    "vendors": [],
    "matchedTerms": [
     "annexation",
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
     "annexation",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… Exception Applications – Commissioner Gottwals 2. Public Hearing (Rezoning Applications) – Commissioner Gottwals 3. De-Annexation (City of Warner Robins) – Commissioner Gottwals 4. Public Hearing (Abandonment of Right-of-Way) – Commissioner Talton 5 …",
    "excerptTerm": "annexation",
@@ -21270,11 +21348,13 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… f the proposed minor final plat approval for 600 North Walkers Mill Road. This request seeks approval for a subdivision consisting of 13 lots that complies with the minimum requirements of two (2) acres per lot and at least 100 …",
    "excerptTerm": "subdivision",
@@ -21426,6 +21506,7 @@
     "future land use",
     "multi-family",
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
@@ -21433,11 +21514,39 @@
     "comprehensive-plan",
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": "… from Agricultural Forestry (A-F) to Commercial Neighborhood (C-N) zoning. Along with this will be a Future Land Use (FLU2026-05) change from “City of Kingsland” to “Commercial”. This parcel is located in District 2 at …",
    "excerptTerm": "future land use",
    "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08262026-656",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "spalding",
+   "placeName": "Spalding County",
+   "placeType": "county",
+   "fips": "13255",
+   "region": "Metro Atlanta",
+   "date": "2026-08-25",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… Application 26-09S: Paul Duval, Owner, Sunpath Solar, Agent, 152 Bantry Way, The applicant is requesting a Special Exception for roof mounted solar panels. 5. Report of Director 6. Report of Commissioners 7. Adjournment",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://spaldingcounty.granicus.com/AgendaViewer.php?view_id=1&event_id=1040",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -22075,13 +22184,15 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "variance"
    ],
    "tags": [
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… Ordinances 1. Ordinance No. 2026-39 - Second/Final Reading (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for a church A …",
+   "excerpt": "… reness Day • Ordinances 1. Ordinance No. 2026-39 – Second/Final Reading (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for a church Address: 4039 …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-August-24.pdf",
    "followThrough": null,
@@ -23554,13 +23665,15 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "variance"
    ],
    "tags": [
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… August 10, 2026, 6p 1. Ordinance No. 2026-39 - Zoning Amendment (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for a church Address: 4039 Cloud Springs R …",
+   "excerpt": "… August 10, 2026, 6p 1. Ordinance No. 2026-39 – Zoning Amendment (Stultz) Requested rezoning of C-2 property to C-2 zoning with a special exception to allow for a church Address: 4039 Cloud Springs Road, …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-August-10.pdf",
    "followThrough": null,
@@ -23787,10 +23900,12 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "variance"
    ],
    "tags": [
     "rezoning",
+    "special-land-use",
     "variance"
    ],
    "excerpt": null,
@@ -24257,10 +24372,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… from July 21, 2026 meeting New Business 1. Special Exception Applications – Commissioner Robinson 2. Public Hearing (Rezoning Applications) – Commissioner Robinson 3. Service Agreement (Comprehensive Land Development Regulations) – Commission …",
    "excerptTerm": "rezon",
@@ -24598,10 +24715,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… nty to Three Rivers Regional Commission. 8. Resolution to Adopt a Moratorium on the Acceptance of Rezoning and Special Exception Applications in Spalding County. 9. Consider approval of revised Contrac …",
    "excerptTerm": "rezon",
@@ -24625,10 +24744,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… hree Rivers Regional Commission. 6. Discuss Resolution to Adopt a Moratorium on the Acceptance of Rezoning and Special Exception Application in Spalding County. Zoning Attorney Newton Galloway is req …",
    "excerptTerm": "rezon",
@@ -25035,7 +25156,7 @@
    "tags": [
     "rezoning"
    ],
-   "excerpt": "… Ordinances 1. Ordinance No. 2026-37 - Second/Final Reading (Stultz) Requested rezoning of R-3 property to R-5 zoning Address: 100 Gross Crescent Circle, Fort Oglethorpe, Georgia 30742 …",
+   "excerpt": "… amie Masyk • Ordinances 1. Ordinance No. 2026-37 – Second/Final Reading (Stultz) Requested rezoning of R-3 property to R-5 zoning Address: 100 Gross Crescent Circle, Fort Oglethorpe, Georgia 30742 (MAP …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-July-27.pdf",
    "followThrough": null,
@@ -26393,7 +26514,7 @@
    "tags": [
     "rezoning"
    ],
-   "excerpt": "… July 13, 2026, 6p 1. Ordinance No. 2026-37 - Zoning Amendment (Stultz) Requested rezoning of R-3 property to R-5 zoning Address: 100 Gross Crescent Circle, Fort Oglethorpe, Georgia 30742 (MAP 0003 …",
+   "excerpt": "… NG July 13, 2026, 6p 1. Ordinance No. 2026-37 – Zoning Amendment (Stultz) Requested rezoning of R-3 property to R-5 zoning Address: 100 Gross Crescent Circle, Fort Oglethorpe, Georgia 30742 (MAP 0003F001 …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-July-13-1.pdf",
    "followThrough": null,
@@ -27030,6 +27151,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "houston",
+   "placeName": "Houston County",
+   "placeType": "county",
+   "fips": "13153",
+   "region": "Middle Georgia",
+   "date": "2026-07-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… tion – 250 Semiquincentennial of the United States Approval of Minutes from June 16, 2026 meeting New Business 1. Special Exception Applications – Commissioner Talton 2. First Reading of Alcohol License (Keyur Patel) – County Attorney Tom Hall 3. Chan …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-07-07%20Department%20Head_Copy1.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "henry",
    "placeName": "Henry County",
    "placeType": "county",
@@ -27324,6 +27472,33 @@
      ]
     }
    ],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-07-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… niel Cowan, Vice-Chair Hope Harmon, and Chairman Hal Wiley all voting for the motion. Public Hearing ➢ Special Exception 189 Tanner Cemetery Road Jake Hughes Building and Zoning Director stated that this is a single chair Salon that will b …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/07/July2026monthlymeetingminutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -28048,15 +28223,17 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
    "tags": [
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… ommodations 2. Ordinance No. 2026-33 - Second and Final Reading (Stultz) Requested subdivision of one R-1 property into two separate R-1 parcels Address: 60 Dyer Bridge Place, Ringgold, Georgia …",
+   "excerpt": "… accommodations 2. Ordinance No. 2026-33 – Second and Final Reading (Stultz) Requested subdivision of one R-1 property into two separate R-1 parcels Address: 60 Dyer Bridge Place, Ringgold, Georgia 30736 ( …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-June-22.pdf",
    "followThrough": null,
@@ -29329,15 +29506,17 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
    "tags": [
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… June 8, 2026, 6p 1. Ordinance No. 2026-33 - Ordinance Amendment (Stultz) Requested subdivision of one R-1 property into two separate R-1 parcels Address: 60 Dyer Bridge Place, Ringgold, Georgia 30736 (MAP 0013 …",
+   "excerpt": "… June 8, 2026, 6p 1. Ordinance No. 2026-33 – Ordinance Amendment (Stultz) Requested subdivision of one R-1 property into two separate R-1 parcels Address: 60 Dyer Bridge Place, Ringgold, Georgia 30736 (MAP 0013D0 …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-June-8-r1.pdf",
    "followThrough": null,
@@ -29718,6 +29897,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "houston",
+   "placeName": "Houston County",
+   "placeType": "county",
+   "fips": "13153",
+   "region": "Middle Georgia",
+   "date": "2026-06-02",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… . Dustin Seney 472nd Electronic Combat Squadron Approval of Minutes from May 19, 2026 meeting New Business 1. Special Exception Applications – Commissioner Byrd 2. Public Hearing (Amendment to Ordinance) – Commissioner Byrd 3. Public Hearing (Amen …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-06-02%20Department%20Head%20Copy.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "effingham",
    "placeName": "Effingham County",
    "placeType": "county",
@@ -30038,15 +30244,17 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
    "tags": [
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… Pledge of Allegiance Ordinances 1. Ordinance No. 2026-25 - Second/Final Reading (Stultz) Requested subdivision of one R-3 parcel into 36 separate R-3 parcels Address: 100 Thomas Road, Fort Oglethorpe, Georgia (MAP 0003F0 …",
+   "excerpt": "… and Pledge of Allegiance • Ordinances 1. Ordinance No. 2026-25 – Second/Final Reading (Stultz) Requested subdivision of one R-3 parcel into 36 separate R-3 parcels Address: 100 Thomas Road, Fort Oglethorpe, Georgia (MAP 0003F0010 …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/06.01.2026-Special-Called-Meeting-Agenda.pdf",
    "followThrough": null,
@@ -31411,15 +31619,17 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
    "tags": [
     "development",
     "rezoning",
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… PUBLIC HEARING May 11, 2026, 6p 1. Ordinance No. 2026-25 - Subdivision of property (Stultz) Requested subdivision of one R-3 parcel into 36 separate R-3 parcels Address: 100 Thomas …",
+   "excerpt": "… PUBLIC HEARING May 11, 2026, 6p 1. Ordinance No. 2026-25 – Subdivision of property (Stultz) Requested subdivision of one R-3 parcel into 36 separate R-3 parcels Address: 100 Thomas Roa …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-May-11.pdf",
    "followThrough": null,
@@ -31761,6 +31971,33 @@
    "excerpt": "… t; 18.07 acres; 6401 Hog Mountain Rd and 6441 Hog Mountain Rd; Commercial. 2) Rezone P26-0044 Cynthia Bodie; Rezone from AG to AR; 5.4 acres; Plantation Dr; Vacant. 3) …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4155,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "houston",
+   "placeName": "Houston County",
+   "placeType": "county",
+   "fips": "13153",
+   "region": "Middle Georgia",
+   "date": "2026-05-05",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-05-05%20Department%20Heads%20Copy.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -32198,11 +32435,13 @@
     "apartment",
     "mixed use",
     "rezon",
+    "special exception",
     "townhome"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -32887,13 +33126,15 @@
     "apartment",
     "mixed use",
     "rezon",
+    "special exception",
     "townhome"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
-   "excerpt": "… 1830 Fant Drive, Fort Oglethorpe, Georgia 30742 (MAP 0003C017) - Rezoning of R-5 property to Planned Mixed Use zoning to be compatible with the existing operation of an apartment complex 1875 Fant Drive, …",
+   "excerpt": "… r  1830 Fant Drive, Fort Oglethorpe, Georgia 30742 (MAP 0003C017) – Rezoning of R-5 property to Planned Mixed Use zoning to be compatible with the existing operation of an apartment complex  1875 Fant Drive, Fort Ogle …",
    "excerptTerm": "mixed use",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-April-13.pdf",
    "followThrough": null,
@@ -33034,10 +33275,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… rom March 17, 2026 meeting New Business 1. Special Exception Applications – Commissioner Robinson 2. Public Hearing (Rezoning Application) – Commissioner Robinson 3. Approval of a Quote (MIS) – Commissioner Robinson 4. Independence Day Sponso …",
    "excerptTerm": "rezon",
@@ -33075,6 +33318,35 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-33a432a12d2f441488f2148526245ac8.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-04-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "special exception"
+   ],
+   "tags": [
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": "… Commissioner John Mooney, Vice-Chair Hope Harmon and Chairman Hal Wiley all voting for the motion. Public Hearing ➢ Rezoning 245 Pine Level Church Road from GL (General Farming to WLI (Whole Light Industrial) Jake Hughes Building a …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/05/April2026monthlymeetingminutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -33262,11 +33534,13 @@
     "apartment",
     "mixed use",
     "rezon",
+    "special exception",
     "townhome"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -33422,11 +33696,13 @@
    "matchedTerms": [
     "mixed use",
     "rezon",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -33451,11 +33727,13 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -33867,11 +34145,13 @@
    "vendors": [],
    "matchedTerms": [
     "rezon",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -34005,10 +34285,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -34065,12 +34347,14 @@
    "matchedTerms": [
     "annexation",
     "rezon",
+    "special exception",
     "subdivision"
    ],
    "tags": [
     "annexation",
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… ess 1. Special Exception Applications – Commissioner Talton 2. Public Hearing (Liquor License) – Commissioner Talton 3. Annexation (City of Warner Robins) – Commissioner Talton 4. Annual Road Race To Benefit Central GA Alzheimer’s Association – Commi …",
    "excerptTerm": "annexation",
@@ -34570,13 +34854,15 @@
     "annexation",
     "mixed use",
     "rezon",
+    "special exception",
     "subdivision",
     "townhome"
    ],
    "tags": [
     "annexation",
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -34791,12 +35077,14 @@
     "annexation",
     "mixed use",
     "rezon",
+    "special exception",
     "townhome"
    ],
    "tags": [
     "annexation",
     "development",
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -34880,14 +35168,43 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "comprehensive plan",
+    "special exception"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-02-03%20Department%20Head%20Copy%20(002).pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-02-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
     "comprehensive plan"
    ],
    "tags": [
     "comprehensive-plan"
    ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-02-03%20Department%20Head%20Copy%20(002).pdf",
+   "excerpt": "… Changes Commissioner John Mooney made a motion to approve the agenda with amendments to add 2025 SAP LMIG Bid and 2026 Comprehensive Plan. Commissioner Vice-Chair Hope Harmon seconded the motion; which passed with Commissioner John Mooney, Vice-Chair Hope H …",
+   "excerptTerm": "comprehensive plan",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/02/February2026monthlymeetingminutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35429,6 +35746,35 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-01-06_department%20head%20agenda%20copy.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-01-06",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "special exception"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/02/January2026monthlymeetingminutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -37931,6 +38277,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-10-28",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_10282026-673",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "atlanta",
    "placeName": "City of Atlanta",
    "placeType": "city",
@@ -39566,7 +39937,7 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://www.rossvillega.gov/s/Agenda-Packet-October-2026.pdf",
+   "sourceUrl": "https://web.archive.org/web/20261101134414/https://static1.squarespace.com/static/60f35413670cec307f56614e/t/6ac79c49f824d74faa8aa944/1791466569332/Agenda+Packet+October+2026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -40754,6 +41125,31 @@
    "excerpt": "Fiscal Year 2026 General Fund Millage Rate Public Hearing. (CONDUCTED) 2 Speakers on Zoom: Kevin Muldowney (Property Tax); Zane Placie (Millage Rate) Public …",
    "excerptTerm": "millage",
    "sourceUrl": "https://fulton.legistar.com/MeetingDetail.aspx?LEGID=6404&GID=817&G=197058BF-F352-4423-BE44-04DFABBD8188",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-09-30",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_09302026-664",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -42152,7 +42548,7 @@
     "special purpose local option"
    ],
    "tags": [],
-   "excerpt": "… ion No. 2026-03 - A resolution to authorize the opening of a separate bank account for Walker County Special Purpose Local Option Sales Tax proceeds (Stultz) Ordinances o Ordinance No. 2026-41 - First Readin …",
+   "excerpt": "… solution No. 2026-03 – A resolution to authorize the opening of a separate bank account for Walker County Special Purpose Local Option Sales Tax proceeds (Stultz) • Ordinances o Ordinance No. 2026-41 – First Reading (Stultz) …",
    "excerptTerm": "special purpose local option",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-September-14.pdf",
    "followThrough": null,
@@ -42959,6 +43355,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-09-01",
+   "body": "Board of County Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_09012026-659",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "bibb",
    "placeName": "Macon-Bibb County",
    "placeType": "consolidated",
@@ -43159,6 +43580,31 @@
    "excerpt": "… the Sandy Creek Road at Ellison Road Roundabout (Project #25TAB) and reallocation of $474,661.00 from the 2017 SPLOST Project #17TAG (Intersection Safety Improvements) to Project #25TAB. (pages 62-73) 10. Request to accept …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.fayettecountyga.gov/08-27-2026%20BOC%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-08-26",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08262026-656",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -44260,6 +44706,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-08-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… lled the meeting to order Chairman Hal Wiley gave invocation All gave pledge of Allegiance Resolution To Adopt 2026 Millage Rate Commissioner Daniel Cowan made a motion approve the Resolution of Ben Hill County Georgia Setting and adopting Mil …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/09/specialcalledmeetingminutes08132026.doc.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "thomas",
    "placeName": "Thomas County",
    "placeType": "county",
@@ -44550,7 +45021,7 @@
     "rollback rate"
    ],
    "tags": [],
-   "excerpt": "… henson Park (Lynn Fant-Burke, Kiwanis Club of Fort Oglethorpe) 2. Recommendation to adopt the millage rollback rate for 2026 property rates for Walker County (Huhn) 3. Recommendation to renew the …",
+   "excerpt": "… ert-Stephenson Park (Lynn Fant-Burke, Kiwanis Club of Fort Oglethorpe) 2. Recommendation to adopt the millage rollback rate for 2026 property rates for Walker County (Huhn) 3. Recommendation to renew the City’s …",
    "excerptTerm": "millage",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-August-10.pdf",
    "followThrough": null,
@@ -45336,8 +45807,8 @@
     "tax rate"
    ],
    "tags": [],
-   "excerpt": "… S: EXPENSES: ANNUAL: CAPITAL: $196,250.00 OTHER: FUNDING SOURCE: SPLOST IX – Roads, Streets, Bridges Equipment: 329-5-0000-542600 COMMISSION ACTION REQUESTED ON: August 4, 2026 PURPO …",
-   "excerptTerm": "splost",
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
    "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08042026-652",
    "followThrough": null,
    "outcomes": [],
@@ -50787,6 +51258,31 @@
      ]
     }
    ],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-04-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "homestead exemption"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/05/April2026monthlymeetingminutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
