@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T17:42:06Z",
+  "generatedAt": "2026-11-28T18:13:51Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1618
+  "count": 1620
  },
  "mentions": [
   {
@@ -7305,6 +7305,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Appeals",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… VAL OF MINUTES 2.1. Additions/Deletions 3. OLD BUSINESS 4. NEW BUSINESS 4.1. SP26-0312 – Extension of Special Exception to live in guest house while building their house – Applicant: James Giorella/Owners: James & Evaughn Gior …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-1d7896b1915745a69fdd8555d903c5f6.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "lumpkin",
    "placeName": "Lumpkin County",
    "placeType": "county",
@@ -13839,6 +13866,33 @@
    "excerpt": "… ng structure to allow for greenspace on most of the property with an area at the south end including a portion of a new mixed-use development. This project came before the HPC as a concept review at the August meeting. …",
    "excerptTerm": "mixed-use",
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_10212026-3099",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2026-10-20",
+   "body": "Board of Appeals",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… Doster – Property located at 2090 Wall Road, NW – Map/Parcel C1640009 - District 6 4.2. SP26-0258 – Special Exception to live in camper while building house – Applicant/Owner: Arceli Salgado Miranda – Property located on Barton …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-9891837f141d48578143cdfd06a0a62e.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -25460,13 +25514,15 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "special exception",
     "variance"
    ],
    "tags": [
+    "special-land-use",
     "variance"
    ],
-   "excerpt": "… Kent – Property located at 4218 Hester Town Road - Parcel C1960010A00 - District 4 4.2. V26-0166 – Variance to allow a pool within the 50-foot stream buffer area and within the 25-foot impervious surface setback - App …",
-   "excerptTerm": "variance",
+   "excerpt": "… e 2. APPROVAL OF MINUTES 2.1. Additions/Deletions 3. OLD BUSINESS 4. NEW BUSINESS 4.1. SP26-0025 – Special Exception to have a one chair hair salon as a home based business with customer contact – Applicant/Owner: Rebecca M …",
+   "excerptTerm": "special exception",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-d2e28617a4bb426da65173d3d0622d04.pdf",
    "followThrough": null,
    "outcomes": [],
