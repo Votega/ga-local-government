@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T18:13:51Z",
+  "generatedAt": "2026-11-28T18:42:37Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 69
@@ -237,8 +237,8 @@
    "topics": {
     "alpr": 1,
     "data-center": 1,
-    "land-use": 9,
-    "local-taxes": 8
+    "land-use": 10,
+    "local-taxes": 9
    },
    "lastActivity": "2026-12-10"
   },
@@ -611,9 +611,9 @@
    "region": "West Georgia",
    "topics": {
     "alpr": 2,
-    "data-center": 12,
+    "data-center": 11,
     "land-use": 13,
-    "local-taxes": 8
+    "local-taxes": 7
    },
    "lastActivity": "2026-11-17"
   },
