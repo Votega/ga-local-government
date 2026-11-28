@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-27T20:43:19Z",
+  "generatedAt": "2026-11-28T17:31:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 68
+  "count": 69
  },
  "places": [
   {
@@ -121,6 +121,18 @@
    "lastActivity": "2026-10-14"
   },
   {
+   "placeId": "ben-hill",
+   "name": "Ben Hill County",
+   "type": "county",
+   "region": "South Georgia",
+   "topics": {
+    "data-center": 1,
+    "land-use": 5,
+    "local-taxes": 2
+   },
+   "lastActivity": "2026-10-06"
+  },
+  {
    "placeId": "bibb",
    "name": "Macon-Bibb County",
    "type": "consolidated",
@@ -152,7 +164,7 @@
     "alpr": 2,
     "data-center": 7,
     "land-use": 13,
-    "local-taxes": 13
+    "local-taxes": 17
    },
    "lastActivity": "2026-12-01"
   },
@@ -492,7 +504,7 @@
    "type": "county",
    "region": "Middle Georgia",
    "topics": {
-    "land-use": 17,
+    "land-use": 20,
     "local-taxes": 25
    },
    "lastActivity": "2026-12-01"
@@ -720,7 +732,7 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "land-use": 9,
+    "land-use": 10,
     "local-taxes": 8
    },
    "lastActivity": "2026-11-17"
