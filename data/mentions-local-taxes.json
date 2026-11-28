@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-27T20:43:19Z",
+  "generatedAt": "2026-11-28T17:31:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 572
+  "count": 578
  },
  "mentions": [
   {
@@ -2206,6 +2206,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-10-28",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_10282026-673",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "atlanta",
    "placeName": "City of Atlanta",
    "placeType": "city",
@@ -3841,7 +3866,7 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://www.rossvillega.gov/s/Agenda-Packet-October-2026.pdf",
+   "sourceUrl": "https://web.archive.org/web/20261101134414/https://static1.squarespace.com/static/60f35413670cec307f56614e/t/6ac79c49f824d74faa8aa944/1791466569332/Agenda+Packet+October+2026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -5029,6 +5054,31 @@
    "excerpt": "Fiscal Year 2026 General Fund Millage Rate Public Hearing. (CONDUCTED) 2 Speakers on Zoom: Kevin Muldowney (Property Tax); Zane Placie (Millage Rate) Public …",
    "excerptTerm": "millage",
    "sourceUrl": "https://fulton.legistar.com/MeetingDetail.aspx?LEGID=6404&GID=817&G=197058BF-F352-4423-BE44-04DFABBD8188",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-09-30",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_09302026-664",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -6427,7 +6477,7 @@
     "special purpose local option"
    ],
    "tags": [],
-   "excerpt": "… ion No. 2026-03 - A resolution to authorize the opening of a separate bank account for Walker County Special Purpose Local Option Sales Tax proceeds (Stultz) Ordinances o Ordinance No. 2026-41 - First Readin …",
+   "excerpt": "… solution No. 2026-03 – A resolution to authorize the opening of a separate bank account for Walker County Special Purpose Local Option Sales Tax proceeds (Stultz) • Ordinances o Ordinance No. 2026-41 – First Reading (Stultz) …",
    "excerptTerm": "special purpose local option",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-September-14.pdf",
    "followThrough": null,
@@ -7234,6 +7284,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-09-01",
+   "body": "Board of County Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_09012026-659",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "bibb",
    "placeName": "Macon-Bibb County",
    "placeType": "consolidated",
@@ -7434,6 +7509,31 @@
    "excerpt": "… the Sandy Creek Road at Ellison Road Roundabout (Project #25TAB) and reallocation of $474,661.00 from the 2017 SPLOST Project #17TAG (Intersection Safety Improvements) to Project #25TAB. (pages 62-73) 10. Request to accept …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.fayettecountyga.gov/08-27-2026%20BOC%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-08-26",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08262026-656",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8535,6 +8635,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-08-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… lled the meeting to order Chairman Hal Wiley gave invocation All gave pledge of Allegiance Resolution To Adopt 2026 Millage Rate Commissioner Daniel Cowan made a motion approve the Resolution of Ben Hill County Georgia Setting and adopting Mil …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/09/specialcalledmeetingminutes08132026.doc.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "thomas",
    "placeName": "Thomas County",
    "placeType": "county",
@@ -8825,7 +8950,7 @@
     "rollback rate"
    ],
    "tags": [],
-   "excerpt": "… henson Park (Lynn Fant-Burke, Kiwanis Club of Fort Oglethorpe) 2. Recommendation to adopt the millage rollback rate for 2026 property rates for Walker County (Huhn) 3. Recommendation to renew the …",
+   "excerpt": "… ert-Stephenson Park (Lynn Fant-Burke, Kiwanis Club of Fort Oglethorpe) 2. Recommendation to adopt the millage rollback rate for 2026 property rates for Walker County (Huhn) 3. Recommendation to renew the City’s …",
    "excerptTerm": "millage",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-August-10.pdf",
    "followThrough": null,
@@ -9611,8 +9736,8 @@
     "tax rate"
    ],
    "tags": [],
-   "excerpt": "… S: EXPENSES: ANNUAL: CAPITAL: $196,250.00 OTHER: FUNDING SOURCE: SPLOST IX – Roads, Streets, Bridges Equipment: 329-5-0000-542600 COMMISSION ACTION REQUESTED ON: August 4, 2026 PURPO …",
-   "excerptTerm": "splost",
+   "excerpt": "… in the proposal or existing plan? 14) Could the change in classification adversely affect market values and/or tax rates of nearby properties? 15) Is the proposed rezoning compatible with the goals, objectives, purpose an …",
+   "excerptTerm": "tax rate",
    "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08042026-652",
    "followThrough": null,
    "outcomes": [],
@@ -15062,6 +15187,31 @@
      ]
     }
    ],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "ben-hill",
+   "placeName": "Ben Hill County",
+   "placeType": "county",
+   "fips": "13017",
+   "region": "South Georgia",
+   "date": "2026-04-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "homestead exemption"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/05/April2026monthlymeetingminutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
