@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-27T20:43:19Z",
+  "generatedAt": "2026-11-28T17:31:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0"
  },
@@ -192,6 +192,7 @@
     "conditional use",
     "land use permit",
     "slup",
+    "special exception",
     "special land use",
     "special-use"
    ],
