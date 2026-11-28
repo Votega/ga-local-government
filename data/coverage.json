@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T17:31:42Z",
+  "generatedAt": "2026-11-28T17:42:06Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 69
@@ -12,7 +12,7 @@
    "type": "county",
    "region": "South Georgia",
    "topics": {
-    "local-taxes": 9
+    "local-taxes": 8
    },
    "lastActivity": "2026-11-10"
   },
@@ -44,7 +44,7 @@
    "region": "East Georgia",
    "topics": {
     "data-center": 3,
-    "land-use": 5,
+    "land-use": 6,
     "local-taxes": 1
    },
    "lastActivity": "2026-12-01"
