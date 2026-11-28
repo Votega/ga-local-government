@@ -5,10 +5,10 @@
  "description": "Where ALPR/surveillance, data centers, land use and local taxes appear on Georgia county and city agendas and minutes, with the source document for every mention, plus the jurisdiction registry and per-place coverage.",
  "repo": "Votega/ga-local-government",
  "publisher": "VoteGA.org",
- "generatedAt": "2026-11-28T19:19:43Z",
+ "generatedAt": "2026-11-28T20:41:44Z",
  "updateCadence": "Twice weekly (Mondays and Thursdays).",
  "schemaVersion": "1.1.0",
- "rowCount": 1622,
+ "rowCount": 1623,
  "source": "the published agendas and minutes of Georgia county and municipal governments",
  "license": {
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",
@@ -24,7 +24,7 @@
   {
    "path": "data/coverage.json",
    "description": "Per-place coverage.",
-   "bytes": 15757
+   "bytes": 15738
   },
   {
    "path": "data/keywords.json",
@@ -44,22 +44,22 @@
   {
    "path": "data/mentions-land-use.json",
    "description": "Mentions for the Land use topic.",
-   "bytes": 835255
+   "bytes": 835259
   },
   {
    "path": "data/mentions-local-taxes.json",
    "description": "Mentions for the Local taxes & referenda topic.",
-   "bytes": 497932
+   "bytes": 498809
   },
   {
    "path": "data/mentions.csv",
    "description": "Every mention, as a spreadsheet.",
-   "bytes": 614381
+   "bytes": 614852
   },
   {
    "path": "data/mentions.json",
    "description": "Every mention.",
-   "bytes": 1549333
+   "bytes": 1550214
   },
   {
    "path": "data/mentions.schema.json",
