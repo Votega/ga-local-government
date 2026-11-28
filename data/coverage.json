@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T18:42:37Z",
+  "generatedAt": "2026-11-28T19:19:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 69
@@ -360,7 +360,7 @@
    "type": "county",
    "region": "Coastal Georgia",
    "topics": {
-    "data-center": 3,
+    "data-center": 4,
     "land-use": 25,
     "local-taxes": 9
    },
@@ -551,7 +551,7 @@
    "topics": {
     "data-center": 1,
     "land-use": 5,
-    "local-taxes": 2
+    "local-taxes": 3
    },
    "lastActivity": "2026-11-12"
   },
