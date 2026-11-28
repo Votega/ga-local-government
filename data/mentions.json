@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T18:13:51Z",
+  "generatedAt": "2026-11-28T18:42:37Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 1620
@@ -6614,32 +6614,6 @@
   },
   {
    "topic": "data-center",
-   "placeId": "muscogee",
-   "placeName": "Columbus-Muscogee County",
-   "placeType": "consolidated",
-   "fips": "13215",
-   "region": "West Georgia",
-   "date": "2026-05-12",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center",
-    "hyperscale"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-b8fd3b606fe34aa2a9b5f95e1c5b625f.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
    "placeId": "lee",
    "placeName": "Lee County",
    "placeType": "county",
@@ -9917,7 +9891,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… mmunity) and is located at 1173 Quail Cove Drive, Jasper, GA 30143, (Parcel No. 024A-048). Application for Rezoning: 2. ZA 26-30: James Terry Cranford has submitted an application to the proper authorities requesting a …",
+   "excerpt": "… mmunity) and is located at 1179 Quail Cove Drive, Jasper, GA 30143, (Parcel No. 024A-048). Application for Rezoning: 2. ZA 26-30: James Terry Cranford has submitted an application to the proper authorities requesting a …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/daga-pubu/MEET-Agenda-06182b1c960447878ce974fb7a402381.pdf",
    "followThrough": null,
@@ -12004,6 +11978,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_11042026-3125",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "clarke",
+   "placeName": "Athens-Clarke County",
+   "placeType": "consolidated",
+   "fips": "13059",
+   "region": "Northeast Georgia",
+   "date": "2026-11-04",
+   "body": "Mayor & Commission Meetings",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_11042026-3124",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -30446,10 +30447,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "special exception",
     "subdivision"
    ],
    "tags": [
-    "development"
+    "development",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -33004,10 +33007,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "multifamily"
+    "multifamily",
+    "special exception"
    ],
    "tags": [
-    "development"
+    "development",
+    "special-land-use"
    ],
    "excerpt": null,
    "excerptTerm": null,
@@ -36552,15 +36557,15 @@
    "date": "2026-11-24",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "agenda-action",
+   "context": null,
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Appoint EMA Director XII. UNFINISHED BUSINESS 1. Consider Approval to Purchase a Vehicle for the Sheriff's Office - SPLOST. This was tabled at the November 9, 2026, Regular Meeting. 2. Consider Approval of E-911 Battery Backup System …",
-   "excerptTerm": "splost",
+   "excerpt": null,
+   "excerptTerm": null,
    "sourceUrl": "https://www.meriwethercountyga.gov/AgendaCenter/ViewFile/Agenda/_11242026-663",
    "followThrough": null,
    "outcomes": [],
@@ -37771,6 +37776,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_11042026-3125",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "clarke",
+   "placeName": "Athens-Clarke County",
+   "placeType": "consolidated",
+   "fips": "13059",
+   "region": "Northeast Georgia",
+   "date": "2026-11-04",
+   "body": "Mayor & Commission Meetings",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_11042026-3124",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -50040,34 +50070,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/pauldingga-pubu/MEET-Agenda-0708ef2a5131475ea93da3fb1765c3b2.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "muscogee",
-   "placeName": "Columbus-Muscogee County",
-   "placeType": "consolidated",
-   "fips": "13215",
-   "region": "West Georgia",
-   "date": "2026-05-12",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "ad valorem",
-    "local option sales tax",
-    "special purpose local option",
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "… attached Tabulation of Bid sheet. (Mayor Pro-Tem) 7. 1st Reading- An ordinance to provide for a levy of increase on ad valorem taxes for blighted property; to provide for identification of blighted property; to provide for remediation; to …",
-   "excerptTerm": "ad valorem",
-   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-b8fd3b606fe34aa2a9b5f95e1c5b625f.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
