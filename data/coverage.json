@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T19:19:47Z",
+  "generatedAt": "2026-11-28T20:41:48Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 69
@@ -224,8 +224,8 @@
    "topics": {
     "alpr": 4,
     "data-center": 1,
-    "land-use": 15,
-    "local-taxes": 6
+    "land-use": 16,
+    "local-taxes": 7
    },
    "lastActivity": "2026-12-01"
   },
@@ -526,7 +526,6 @@
    "type": "county",
    "region": "Middle Georgia",
    "topics": {
-    "land-use": 1,
     "local-taxes": 4
    },
    "lastActivity": "2026-10-06"
