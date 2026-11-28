@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T18:42:37Z",
+  "generatedAt": "2026-11-28T19:19:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1620
+  "count": 1622
  },
  "mentions": [
   {
@@ -3308,6 +3308,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "effingham",
+   "placeName": "Effingham County",
+   "placeType": "county",
+   "fips": "13103",
+   "region": "Coastal Georgia",
+   "date": "2026-10-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-6fd210989cf24c54a033d14ab79ca8b4.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "camden",
    "placeName": "Camden County",
    "placeType": "county",
@@ -3614,7 +3639,7 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "… r June will be presented at next months meeting. Chairman's Report: Chairman Jensen noted the Board is working on a data center ordinance and an informational session on data centers will be held in October but the date is not finalized yet. R …",
+   "excerpt": "… for June will be presented at next months meeting. Chairman’s Report: Chairman Jensen noted the Board is working on a data center ordinance and an informational session on data centers will be held in October but the date is not finalized yet. Repo …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/October%2012,%202026%20BOC%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -5632,7 +5657,7 @@
    "date": "2026-07-13",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "public-comment",
+   "context": null,
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
@@ -6829,7 +6854,7 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "… approve the UZO text amendments by amending and by adding new definitions for \"Biohazard Waste,\" \"Biological Waste,\" \"Data Center,\" and \"Hazardous Waste;\" by revising Section 4-6-13 for additional requirements for biological, biohazard and hazardou …",
+   "excerpt": "… o approve the UZO text amendments by amending and by adding new definitions for “Biohazard Waste,” “Biological Waste,” “Data Center,” and “Hazardous Waste;” by revising Section 4-6-13 for additional requirements for biological, biohazard and hazardous …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20April%2013,%202026.pdf",
    "followThrough": null,
@@ -6996,7 +7021,7 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "… Ordinance to be amended by amending by adding new definitions for \"Biohazard Waste,\" \"Biological Waste,\" \"Data Center,\" and \"Hazardous Waste;\" by revising Section 4-6-13 for additional requirements for biological, biohazard …",
+   "excerpt": "… oning Ordinance to be amended by amending by adding new definitions for “Biohazard Waste,” “Biological Waste,” “Data Center,” and “Hazardous Waste;” by revising Section 4-6-13 for additional requirements for biological, biohazard and h …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20Regular%20Business%20Meeting%20March%209,%202026.pdf",
    "followThrough": null,
@@ -7071,7 +7096,7 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "… Ordinance to be amended by amending by adding new definitions for \"Biohazard Waste,\" \"Biological Waste,\" \"Data Center,\" and \"Hazardous Waste;\" by revising Section 4-6-13 for additional requirements for biological, biohazard …",
+   "excerpt": "… oning Ordinance to be amended by amending by adding new definitions for “Biohazard Waste,” “Biological Waste,” “Data Center,” and “Hazardous Waste;” by revising Section 4-6-13 for additional requirements for biological, biohazard and h …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20February%209,%202026.pdf",
    "followThrough": null,
@@ -9832,7 +9857,7 @@
     "special-land-use",
     "variance"
    ],
-   "excerpt": "… ic Hearing/Resolution] Pamela Melser Consideration to approve Resolution# 026-038 enacting a moratorium on future land use amendments, rezoning or special and conditional use permit applications, and all public hearings for data …",
+   "excerpt": "… mela Melser (POSTPONED, to 01/18/2027) Consideration to approve Resolution# 026-038 enacting a moratorium on future land use amendments, rezoning or special and conditional use permit applications, and all public hearings for data ce …",
    "excerptTerm": "future land use",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-4a737d59a401417fbd7fd597e964fdba.pdf",
    "followThrough": null,
@@ -12083,7 +12108,7 @@
    "tags": [
     "variance"
    ],
-   "excerpt": "… . Approve contract with E Si Acquisition, Inc. for WebEOC subscription– Clint Stanley** E. Public Hearing for Variance Request 2026-38-LC – Chairman Lovette** F. Variance Request 2026-38-LC submitted by Stephen and Suzanne Scher …",
+   "excerpt": "… . Approve contract with E Si Acquisition, Inc. for WebEOC subscription- Clint Stanley** F. Public Hearing for Variance Request 2026-38-LC - Chairman Lovette** G. Variance Request 2026-38-LC submitted by Stephen and Suzanne Scher …",
    "excerptTerm": "variance",
    "sourceUrl": "https://www.libertycountyga.gov/AgendaCenter/ViewFile/Agenda/_11032026-670",
    "followThrough": null,
@@ -13547,10 +13572,12 @@
    "vendors": [],
    "matchedTerms": [
     "annexation",
+    "special exception",
     "variance"
    ],
    "tags": [
     "annexation",
+    "special-land-use",
     "variance"
    ],
    "excerpt": null,
@@ -14028,10 +14055,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "variance"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "variance"
    ],
    "excerpt": "… tion Statue (O.C.G.A. §§ 36-67A-1 et seq.) requires disclosure of certain campaign contributions made by applicants for rezoning actions and by opponents of rezoning application. A rezoning applicant or opponent of a rezoning application must di …",
    "excerptTerm": "rezon",
@@ -15895,7 +15924,7 @@
     "development",
     "rezoning"
    ],
-   "excerpt": "… e request of the Whitfield County Board of Commissioners for Chapter 6 - Land Development Includes 3 Articles: Unified Subdivision Regulations, Road Use regulations, Regulatory Ordinances, and for other purposes. The motion was approved 4-0, with Co …",
+   "excerpt": "… he request of the Whitfield County Board of Commissioners for Chapter 6 – Land Development Includes 3 Articles: Unified Subdivision Regulations, Road Use regulations, Regulatory Ordinances, and for other purposes. The motion was approved 4-0, with Com …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/October%2012,%202026%20BOC%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -19683,7 +19712,7 @@
     "development",
     "rezoning"
    ],
-   "excerpt": "… ton, Georgia. Parcels (12-146-03-000 and 12-146-02-000). Motion was to postpone until the City of Dalton approved the annexation of the parcels. The motion was approved 4-0, with Commissioners Robbins, Thomas, Staten and Jones in agreement. PUB …",
+   "excerpt": "… alton, Georgia. Parcels (12-146-03-000 and 12-146-02-000). Motion was to postpone until the City of Dalton approved the annexation of the parcels. The motion was approved 4-0, with Commissioners Robbins, Thomas, Staten and Jones in agreement. PUBLI …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20September%2014,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -23578,7 +23607,7 @@
     "development",
     "rezoning"
    ],
-   "excerpt": "… they would. The motion was approved 3-0, with Commissioners Jones, Robbins and Thomas in agreement. City of Dalton Annexation - parcels 12-146-02-000 & 12-146-03-000: Motion was made by Commissioner Robbins and seconded by Commissioner Jones fo …",
+   "excerpt": "… aid they would. The motion was approved 3-0, with Commissioners Jones, Robbins and Thomas in agreement. City of Dalton Annexation – parcels 12-146-02-000 & 12-146-03-000: Motion was made by Commissioner Robbins and seconded by Commissioner Jones for …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20August%2010,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -23666,7 +23695,7 @@
    "tags": [
     "rezoning"
    ],
-   "excerpt": "… or Arnold called the Public Hearing to order. Mayor Arnold stated the purpose of the Public Hearing was to discuss the rezoning request from William Waldrop to rezone his property located at 0 Straight Gut Road from B-2 to R-2. Mr. Waldrop st …",
+   "excerpt": "… yor Arnold called the Public Hearing to order. Mayor Arnold stated the purpose of the Public Hearing was to discuss the rezoning request from William Waldrop to rezone his property located at 0 Straight Gut Road from B-2 to R-2. Mr. Waldrop sta …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
    "followThrough": null,
@@ -23693,7 +23722,7 @@
    "tags": [
     "rezoning"
    ],
-   "excerpt": "… CITY OF LAFAYETTE, GEORGIA Monday, August 10, 2026 Public Hearing Rezoning 6:15 P.M. 6:30 P.M. Regu …",
+   "excerpt": "… CITY OF LAFAYETTE, GEORGIA Monday, August 10, 2026 Public Hearing Rezoning 6:15 P.M. Regularly Scheduled council meeting 6:30 P.M. …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
    "followThrough": null,
@@ -26474,19 +26503,21 @@
    "date": "2026-07-13",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "agenda-action",
+   "context": null,
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
     "annexation",
-    "rezon"
+    "rezon",
+    "variance"
    ],
    "tags": [
     "annexation",
-    "rezoning"
+    "rezoning",
+    "variance"
    ],
-   "excerpt": "… Continued...... (19) SPLOST Sewer Extension - McFalls Street (20) Annexation Requests a. City of Dalton - parcel 12-146-03-000 b. City of Dalton - parcel 12-146-02-000 …",
-   "excerptTerm": "annexation",
+   "excerpt": null,
+   "excerptTerm": null,
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20July%2013,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
@@ -27777,6 +27808,7 @@
    "matchedTerms": [
     "conditional use",
     "rezon",
+    "special exception",
     "subdivision",
     "variance"
    ],
@@ -29482,7 +29514,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… Continued...... (17) Public Works - Purchase of Heister (18) De- Annexation Request - Varnell parcel 11-188-02-000 (19) Annexation Request - Varnell parcel 11-245-03-128 (20) Rezoning Recom …",
+   "excerpt": "… Continued…… (17) Public Works – Purchase of Heister (18) De- Annexation Request – Varnell parcel 11-188-02-000 (19) Annexation Request – Varnell parcel 11-245-03-128 (20) Rezoning Recommend …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20June%208,%20%202026%20Regular%20Business%20Meeting%5B94%5D.pdf",
    "followThrough": null,
@@ -29536,7 +29568,7 @@
    "tags": [
     "rezoning"
    ],
-   "excerpt": "… nsmission bids G. Airport Engineering H. Wrestling building I. Pavilion at Greenway park J. Rezone at Straight Gut K. Cross Walk at Duke Joe Stock 4. ADJOURNMENT",
+   "excerpt": "… G. Airport Engineering H. Wrestling building I. Pavilion at Greenway park J. Rezone at Straight Gut K. Cross Walk at Duke Joe Stock 4. ADJOURNMENT",
    "excerptTerm": "rezon",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
    "followThrough": null,
@@ -31563,7 +31595,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… (20) EMA - Radio Purchase for Sheriff's Office (21) Contact Extension - UGA Cooperative Extension Service (22) Annexation Requests a. Tunnel Hill parcels 28-307-04-000 & 12-079-36-000 b. Varnell parcel 11-172-01-009 …",
+   "excerpt": "… tract (20) EMA – Radio Purchase for Sheriff’s Office (21) Contact Extension – UGA Cooperative Extension Service (22) Annexation Requests a. Tunnel Hill parcels 28-307-04-000 & 12-079-36-000 b. Varnell parcel 11-172-01-009 (23) Rez …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20May%2011,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -33129,7 +33161,7 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… House Lease Agreement (22) Westside Park Community Center - Survey Construction Staking (23) City of Dalton - De-Annexation parcel 12-158-01-032 (24) Rezoning Recommendations a. Gary Scharf - parcels (13-101-07-000, 13-101-08-00 …",
+   "excerpt": "… idge House Lease Agreement (22) Westside Park Community Center - Survey Construction Staking (23) City of Dalton – De-Annexation parcel 12-158-01-032 (24) Rezoning Recommendations a. Gary Scharf – parcels (13-101-07-000, 13-101-08-000) …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20April%2013,%202026.pdf",
    "followThrough": null,
@@ -34212,7 +34244,7 @@
     "rezoning",
     "special-land-use"
    ],
-   "excerpt": "… es to the ordinance since its passage on first reading. The request is consistent with the Thomasville: Blueprint 2028 Comprehensive Plan and the Future Land Use Map. However, additional conditions are necessary to ensure the development is compatible with …",
+   "excerpt": "… ges to the ordinance since its passage on first reading. The request is consistent with the Thomasville: Blueprint 2028 Comprehensive Plan and the Future Land Use Map. However, additional conditions are necessary to ensure the development is compatible with …",
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/03.09.2026%20City%20Council%20Meeting%20Minutes%20w_Exhibits_ADA.pdf",
    "followThrough": null,
@@ -34884,7 +34916,7 @@
     "development",
     "rezoning"
    ],
-   "excerpt": "… the desire of the Whitfield County Board of Commissioners to promote the goals, objectives, and policies of the Joint Comprehensive Plan for Whitfield County and the Cities of Cohutta, Dalton, Tunnel Hill and Varnell; and WHEREAS, it is the belief of t …",
+   "excerpt": "… s the desire of the Whitfield County Board of Commissioners to promote the goals, objectives, and policies of the Joint Comprehensive Plan for Whitfield County and the Cities of Cohutta, Dalton, Tunnel Hill and Varnell; and WHEREAS, it is the belief of the …",
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20February%209,%202026.pdf",
    "followThrough": null,
@@ -35918,7 +35950,7 @@
    "tags": [
     "variance"
    ],
-   "excerpt": "… int Committee Members 3. NEW BUSINESS A. Selection of firm for Safe Streets for All Planning grant B. Variance for pond construction at Traverse Park 4. COMMENTS A. Council Members B. City Clerk C. City At …",
+   "excerpt": "… embers 3. NEW BUSINESS A. Selection of firm for Safe Streets for All Planning grant B. Variance for pond construction at Traverse Park 4. COMMENTS A. Council Members B. City Clerk …",
    "excerptTerm": "variance",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
    "followThrough": null,
@@ -36036,7 +36068,7 @@
     "development",
     "rezoning"
    ],
-   "excerpt": "… 18). The motion was approved 4-0, with Commissioners Staten, Robbins, Thomas and Jones in agreement. City of Dalton Annexation - Parcel 12-159-01-029: Motion was made by Commissioner Staten and seconded by Commissioner Jones for no land use clas …",
+   "excerpt": "… 2-018). The motion was approved 4-0, with Commissioners Staten, Robbins, Thomas and Jones in agreement. City of Dalton Annexation – Parcel 12-159-01-029: Motion was made by Commissioner Staten and seconded by Commissioner Jones for no land use class …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20December%208,%202025%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -37013,7 +37045,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… request from Administration to approve contract with Denson Engineering, Inc. for design services for the 2018 SPLOST Sugar Valley Station project in the amount of $20,000 budgeted using GL Account 328-542511. XII.​ Ad …",
+   "excerpt": "… request from Administration to approve contract with Denson Engineering, Inc. for design services for the 2018 SPLOST Sugar Valley Station project in the amount of $20,000 budgeted using GL Account 328-542511. 7.​ …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_11172026-1133",
    "followThrough": null,
@@ -37904,6 +37936,31 @@
    "excerptTerm": "splost",
    "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4453,plainText=false)",
    "followThrough": "no-results",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "liberty",
+   "placeName": "Liberty County",
+   "placeType": "county",
+   "fips": "13179",
+   "region": "Coastal Georgia",
+   "date": "2026-11-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… ary's Place presentation - Mrs. Doris Williams 6, New Business: A. Public Hearing for the Proposed 2026Millage - Chairman Lovette** B. Approve ResolutionNo. 2026-11-01 for EMS Fee Update - Ms. Crystal Hensler** …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.libertycountyga.gov/AgendaCenter/ViewFile/Agenda/_11032026-670",
+   "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -40023,7 +40080,7 @@
     "tax rate"
    ],
    "tags": [],
-   "excerpt": "… f Minutes a. September 14th, 2026 Regular Business Meeting b. September 18th, 2026 Special Called/Millage Rate Public Hearing Meeting c. September 29th Noon & 6:00 PM Special Called/Public Hearing Meeting (7) Re …",
+   "excerpt": "… f Minutes a. September 14th, 2026 Regular Business Meeting b. September 18th, 2026 Special Called/Millage Rate Public Hearing Meeting c. September 29th Noon & 6:00 PM Special Called/Public Hearing Meeting (7) …",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/October%2012,%202026%20BOC%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -41357,7 +41414,7 @@
     "millage"
    ],
    "tags": [],
-   "excerpt": "… VIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate FOR CONSIDERATION 1. Resolution - Setting 2026 Millage Rate ADJOURN",
+   "excerpt": "… M (JEVIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate FOR CONSIDERATION 1. Resolution - Setting 2026 Millage Rate ADJOURN",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/September%2029,%202026,%20Special%20Called%20Meeting%20-%206PM.pdf",
    "followThrough": null,
@@ -41382,7 +41439,7 @@
     "millage"
    ],
    "tags": [],
-   "excerpt": "… VIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate ADJOURN",
+   "excerpt": "… M (JEVIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate ADJOURN",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/September%2029,%202026%20Special%20Called%20Meeting%20-NOON.pdf",
    "followThrough": null,
@@ -41984,7 +42041,7 @@
     "millage"
    ],
    "tags": [],
-   "excerpt": "… VIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate ADJOURN",
+   "excerpt": "… M (JEVIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate ADJOURN",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/September%2018,%202026%20Special%20Called%20Meeting.pdf",
    "followThrough": null,
@@ -42562,7 +42619,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… by Commissioner Robbins to approve the June Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: June collections of $1,439,799 were 9.74% more than budgeted collections of $1,312,008. This was 8 …",
+   "excerpt": "… d by Commissioner Robbins to approve the June Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: June collections of $1,439,799 were 9.74% more than budgeted collections of $1,312,008. This was 8. …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20September%2014,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -42637,7 +42694,7 @@
     "millage"
    ],
    "tags": [],
-   "excerpt": "… A. The Haven B. Pee Wee Bailey 3. NEW BUSINESS A. Upcoming Events B. Adopt Property Tax millage rate C. October Council meeting date D. Finance Director E. Scare on the square road closure …",
+   "excerpt": "… B. Pee Wee Bailey 3. NEW BUSINESS A. Upcoming Events B. Adopt Property Tax millage rate C. October Council meeting date D. Finance Director E. Scare on the square roa …",
    "excerptTerm": "millage",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
    "followThrough": null,
@@ -45033,7 +45090,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… ed by Commissioner Jones to approve the May Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: May collections of $1,327,611 were 1.19% more than budgeted collections of $1,312,008. This was .7 …",
+   "excerpt": "… nded by Commissioner Jones to approve the May Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: May collections of $1,327,611 were 1.19% more than budgeted collections of $1,312,008. This was .76 …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20August%2010,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -47477,16 +47534,17 @@
    "date": "2026-07-13",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "agenda-action",
+   "context": null,
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
+    "ad valorem",
     "local option sales tax",
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Continued...... (19) SPLOST Sewer Extension - McFalls Street (20) Annexation Requests a. City of Dalton - parcel 12-146-03-000 …",
-   "excerptTerm": "splost",
+   "excerpt": null,
+   "excerptTerm": null,
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20July%2013,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
@@ -49000,7 +49058,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… by Commissioner Staten to approve the March Financial Statement as presented by Chief Finance Officer Debbie Godfry. Local Option Sales Tax (LOST) collections: March collections of $1,398,109 were 6.56% more than budgeted collections of $1,312,008. This was …",
+   "excerpt": "… ed by Commissioner Staten to approve the March Financial Statement as presented by Chief Finance Officer Debbie Godfry. Local Option Sales Tax (LOST) collections: March collections of $1,398,109 were 6.56% more than budgeted collections of $1,312,008. This was 1 …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20June%208,%20%202026%20Regular%20Business%20Meeting%5B94%5D.pdf",
    "followThrough": null,
@@ -50196,7 +50254,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Commissioner Robbins to approve the February Financial Statement as presented by Chief Finance Officer Debbie Godfrey, Local Option Sales Tax (LOST) collections: February collections of $1,237,666 were 5.67% less than budgeted collections of $1,312,008. This w …",
+   "excerpt": "… Commissioner Robbins to approve the February Financial Statement as presented by Chief Finance Officer Debbie Godfrey, Local Option Sales Tax (LOST) collections: February collections of $1,237,666 were 5.67% less than budgeted collections of $1,312,008. This wa …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20May%2011,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -51034,7 +51092,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Commissioner Robbins to approve the January Financial Statement as presented by Chief Finance Officer Debbie Godfrey, Local Option Sales Tax (LOST) collections: January collections of $1,182,892 were 9.84% less than budgeted collections of $1,312,008. This wa …",
+   "excerpt": "… y Commissioner Robbins to approve the January Financial Statement as presented by Chief Finance Officer Debbie Godfrey, Local Option Sales Tax (LOST) collections: January collections of $1,182,892 were 9.84% less than budgeted collections of $1,312,008. This was …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20April%2013,%202026.pdf",
    "followThrough": null,
@@ -51762,7 +51820,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… eering Department: a. Proper Construction Corrective Change Order b. Design Contract 1 for 2024 SPLOST Intersection Project c. Design Contract 2 for 2024 SPLOST Intersection Project (19) Public Works Annual …",
+   "excerpt": "… 8) Engineering Department: a. Proper Construction Corrective Change Order b. Design Contract 1 for 2024 SPLOST Intersection Project c. Design Contract 2 for 2024 SPLOST Intersection Project (19) Public Works Annual Bids …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20Regular%20Business%20Meeting%20March%209,%202026.pdf",
    "followThrough": null,
@@ -52168,7 +52226,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… 1 & 3, County School Board District 2, 4 and at large member will be held on May 19, 2026. Jensen further noted that a FLOST (Floating Homestead Local Option Sales Tax) informational session would be held in February. Report from Commission …",
+   "excerpt": "… 1 & 3, County School Board District 2, 4 and at large member will be held on May 19, 2026. Jensen further noted that a FLOST (Floating Homestead Local Option Sales Tax) informational session would be held in February. Report from Commissioners …",
    "excerptTerm": "flost",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20Regular%20Business%20Meeting%20February%209,%202026.pdf",
    "followThrough": null,
@@ -52471,7 +52529,7 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Commissioner Robbins to approve the October Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: October collections of $1,357,508 were 2.13% more than budgeted collections of $1,329,167. This wa …",
+   "excerpt": "… y Commissioner Robbins to approve the October Financial Statement as presented by Chief Finance Officer Debbie Godfrey. Local Option Sales Tax (LOST) collections: October collections of $1,357,508 were 2.13% more than budgeted collections of $1,329,167. This was …",
    "excerptTerm": "local option sales tax",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/BOC%20January%2012,%202026%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
@@ -52808,7 +52866,7 @@
     "tax rate"
    ],
    "tags": [],
-   "excerpt": "… enda. The motion was approved 3-0, with Commissioners Jones, Staten, and Thomas in agreement. PUBLIC HEARING: 1. MILLAGE RATE 2025: Chairman Jensen began the meeting by informing the audience that since 2016 the millage rate has s …",
+   "excerpt": "… agenda. The motion was approved 3-0, with Commissioners Jones, Staten, and Thomas in agreement. PUBLIC HEARING: 1. MILLAGE RATE 2025: Chairman Jensen began the meeting by informing the audience that since 2016 the millage rate has …",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20December%208,%202025%20Regular%20Business%20Meeting.pdf",
    "followThrough": null,
