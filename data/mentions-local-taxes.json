@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T19:19:47Z",
+  "generatedAt": "2026-11-28T20:41:48Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 578
+  "count": 579
  },
  "mentions": [
   {
@@ -263,6 +263,31 @@
    "excerpt": "… osed Adjustment to Solicitor-General’s Base Salary Related to House Bill 1020 REVISED 5. ADOPT: TSPLOST 2023 Project 11, East Athens MLK Parkway Oconee River Greenway Trail – Budget Ordinance …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_12012026-3158",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "cherokee",
+   "placeName": "Cherokee County",
+   "placeType": "county",
+   "fips": "13057",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… Amendment One to Trickum Road Improvements - Belles Lane to Sycamore Lane Construction Agreement. Consider request from SPLOST/Roadway Department for Amendment One to the Construction Services Agreement for construction of the Trickum Road Improv …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1120",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
