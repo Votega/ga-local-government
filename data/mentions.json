@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T19:19:47Z",
+  "generatedAt": "2026-11-28T20:41:48Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1622
+  "count": 1623
  },
  "mentions": [
   {
@@ -7996,6 +7996,33 @@
    "excerpt": "… 26.621 +/- acres of property from AG (General Agriculture) to R-40 (Single Family Residential) for a 25-lot residential subdivision. 2.3 Case #26-12-049 Angel Quintano for 6843 Investments, LLC (BOC Dist. 1) Applicant is pursuing a rezoning from GC to …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1140",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "cherokee",
+   "placeName": "Cherokee County",
+   "placeType": "county",
+   "fips": "13057",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation"
+   ],
+   "tags": [
+    "annexation"
+   ],
+   "excerpt": "… s meeting, per the applicant's written request for postponement under Sec. 18.3-5(A)(11)(g). 10.2 City of Holly Springs Annexation - Marble Quarry Road. Consider annexation request from the City of Holly Springs for 31.12 +/- acres along Marble Quarr …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1120",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -36174,33 +36201,6 @@
    "minutesDraft": null
   },
   {
-   "topic": "land-use",
-   "placeId": "laurens",
-   "placeName": "Laurens County",
-   "placeType": "county",
-   "fips": "13175",
-   "region": "Middle Georgia",
-   "date": "2025-12-02",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… P.M.  CALL TO ORDER  INVOCATION  APPROVE MEETING MINUTES FOR NOVEMBER 18, 2025  DISCUSSION/APPROVAL TO REVISE SUBDIVISION ORDINANCE  DISCUSSION/APPROVAL OF HWY 257 TURN LANE BIDS  DISCUSSION/APPROVAL OF LICENSE RENEWAL FOR EXISTING R …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://www.laurenscoga.org/AgendaCenter/ViewFile/Agenda/_12022025-382",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
    "topic": "local-taxes",
    "placeId": "cobb",
    "placeName": "Cobb County",
@@ -36456,6 +36456,31 @@
    "excerpt": "… osed Adjustment to Solicitor-General’s Base Salary Related to House Bill 1020 REVISED 5. ADOPT: TSPLOST 2023 Project 11, East Athens MLK Parkway Oconee River Greenway Trail – Budget Ordinance …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_12012026-3158",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "cherokee",
+   "placeName": "Cherokee County",
+   "placeType": "county",
+   "fips": "13057",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… Amendment One to Trickum Road Improvements - Belles Lane to Sycamore Lane Construction Agreement. Consider request from SPLOST/Roadway Department for Amendment One to the Construction Services Agreement for construction of the Trickum Road Improv …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1120",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
