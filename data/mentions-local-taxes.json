@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T17:31:42Z",
+  "generatedAt": "2026-11-28T17:42:06Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 578
+  "count": 577
  },
  "mentions": [
   {
@@ -16747,31 +16747,6 @@
      ]
     }
    ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "appling",
-   "placeName": "Appling County",
-   "placeType": "county",
-   "fips": "13001",
-   "region": "South Georgia",
-   "date": "2025-12-02",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": "… S None IX. NEW BUSINESS ACTION ITEMS A. Adopt Resolution 2026 County Maintenance and Operation Millage Rate & Tax Levy B. Adopt Resolution 2026 County Fire & Rescue Millage Rate & Tax Levy C. Adopt Resolu …",
-   "excerptTerm": "millage",
-   "sourceUrl": "https://applingcountyga.org/wp-content/uploads/2025/11/Agenda-Commissioners-Meeting-December-2-2025-Regular-Meeting.pdf",
-   "followThrough": null,
-   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   }
