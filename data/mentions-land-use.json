@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T17:31:42Z",
+  "generatedAt": "2026-11-28T17:42:06Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "land-use",
-  "count": 775
+  "count": 776
  },
  "mentions": [
   {
@@ -2876,6 +2876,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_11172026-677",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "augusta",
+   "placeName": "Augusta-Richmond County",
+   "placeType": "consolidated",
+   "fips": "13245",
+   "region": "East Georgia",
+   "date": "2026-11-17",
+   "body": "Augusta Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… request to amend the Comprehensive Zoning Ordinance by amending Section 26-1 to establish criteria for granting a special exception pertaining to vape shops. The proposed amendment would establish a 5,000-foot separation requirement for vape shops, …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/augustaga-pubu/MEET-Agenda-c5e56db0440c4de896b5fc2547f70a32.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -7164,10 +7191,12 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon"
+    "rezon",
+    "special exception"
    ],
    "tags": [
-    "rezoning"
+    "rezoning",
+    "special-land-use"
    ],
    "excerpt": "… Augusta Planning Commission to APPROVE a petition by DQR Construction LLC on behalf of Darrain Rudolph requesting a rezoning from zone R-1A (One-Family Residential) to R-1C (One-Family Residential) affecting property containing approxi …",
    "excerptTerm": "rezon",
