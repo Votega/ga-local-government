@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T23:48:09Z",
+  "generatedAt": "2026-11-29T13:27:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 579
+  "count": 585
  },
  "mentions": [
   {
@@ -3269,6 +3269,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-10-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1938,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "douglas",
    "placeName": "Douglas County",
    "placeType": "county",
@@ -5833,6 +5858,32 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… Commissioners - September 21, 2026 A. Public Hearing - Adopt Fiscal Year 2027 Budget & 2026 Adopt County Millage Rates To request approval of the FY2027 budget and 2026 Millage Rates as …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1930,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "covington",
    "placeName": "City of Covington",
    "placeType": "city",
@@ -6529,6 +6580,31 @@
    "excerpt": "… B. Pee Wee Bailey 3. NEW BUSINESS A. Upcoming Events B. Adopt Property Tax millage rate C. October Council meeting date D. Finance Director E. Scare on the square roa …",
    "excerptTerm": "millage",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-14",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… all to Order 2. New Business A. Public Hearing - Adopt Fiscal Year 2027 Budget & 2026 Adopt County Millage Rates To request approval of the FY2027 budget and 2026 Millage Rates as …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1928,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -13554,6 +13630,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-06-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1886,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "muscogee",
    "placeName": "Columbus-Muscogee County",
    "placeType": "consolidated",
@@ -16212,6 +16313,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… r Administrative Services Committee - Alternate Joint Services Joint Oversight Committee Downtown Development Authority SPLOST - Alternate TPC III. Mike Burnes Alcohol Control Commission (Alternate) Airport Commission Solid Waste Planning Commiss …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=131",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "thomasville",
    "placeName": "City of Thomasville",
    "placeType": "city",
@@ -16338,6 +16464,31 @@
    "excerpt": "… of the Mayor and Council of the City of Covington, Georgia to request that the Georgia General Assembly approve a Homestead Exemption from Ad Valorem Taxes levied by the City of Covington. Motion carried unanimously. ****** May …",
    "excerptTerm": "homestead exemption",
    "sourceUrl": "https://cityofcovington.org/ckeditorfiles/files/2026_CityCouncil_0120_Minutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… ting, Wednesday, January 21, 10:00 AM, 2026 g. Airport Commission Next Meeting, Wednesday, January 21, 4:00 PM, 2026 h. SPLOST Project Overview Committee Next Meeting, TBD i. RFPR Advisory Committee Next Meeting, Tuesday, February 17, 12:00 PM, 2 …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=130",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
