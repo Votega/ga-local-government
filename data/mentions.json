@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T23:48:09Z",
+  "generatedAt": "2026-11-29T13:27:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1623
+  "count": 1647
  },
  "mentions": [
   {
@@ -8917,6 +8917,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-11-19",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon",
+    "warehouse"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1964,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "henry",
    "placeName": "Henry County",
    "placeType": "county",
@@ -10281,6 +10312,39 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_11162026-200",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-11-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexed",
+    "future land use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1962,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -11736,6 +11800,33 @@
      ]
     }
    ],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-11-05",
+   "body": "Board of Adjustments",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… na, 383 Elwyn Barrett Road, Jefferson; 2.02 acres (Map 050/Parcel 018H) Request for a special exception to allow for an accessory structure exceeding 1,000 square feet in a residential zoning district …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1945,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -13784,6 +13875,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-10-22",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexed",
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1940,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "hall",
    "placeName": "Hall County",
    "placeType": "county",
@@ -14608,6 +14730,38 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_10192026-198",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-10-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "future land use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1938,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -17581,6 +17735,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-10-01",
+   "body": "Board of Adjustments",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… well, 127 Primrose Lane, Pendergrass; 3.75 acres (Map 090A/Parcel 003A) Request for a special exception for a metal accessory building over 500 square feet in a residential zoning district C. …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1934,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "glynn",
    "placeName": "Glynn County",
    "placeType": "county",
@@ -18277,6 +18458,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-24",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1932,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "fayette",
    "placeName": "Fayette County",
    "placeType": "county",
@@ -18916,6 +19128,39 @@
    "excerptTerm": null,
    "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4329,plainText=false)",
    "followThrough": "no-results",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "future land use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1930,plainText=false)",
+   "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -21593,6 +21838,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-08-27",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1924,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "fayette",
    "placeName": "Fayette County",
    "placeType": "county",
@@ -23046,6 +23322,35 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_08172026-192",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-08-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1920,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -24901,6 +25206,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-08-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1918,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "covington",
    "placeName": "City of Covington",
    "placeType": "city",
@@ -25299,6 +25633,35 @@
    "excerpt": "… amie Masyk • Ordinances 1. Ordinance No. 2026-37 – Second/Final Reading (Stultz) Requested rezoning of R-3 property to R-5 zoning Address: 100 Gross Crescent Circle, Fort Oglethorpe, Georgia 30742 (MAP …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-July-27.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-07-23",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1913,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -26215,6 +26578,35 @@
    "excerpt": "… Regular Meeting APPROVAL OF MINUTES: 1. 6-15-2026 OLD BUSINESS: NEW BUSINESS: 1. Rezone #P26-0122 Burgess Jennings Mill Land, LLC; Modify the conditions of existing rezones P24-0100 & P2 …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4222,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-07-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1911,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -27889,6 +28281,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-06-25",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… h, Jr., 749 Bolton-Gordon Road, Commerce; 5.137 acres (Map 012/Parcel 015) Request to rezone from A-2 (Agricultural Rural Farm District) to AR (Agricultural Residential District) to subdivide in …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1903,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "fayette",
    "placeName": "Fayette County",
    "placeType": "county",
@@ -29153,6 +29572,40 @@
    "excerpt": "… Regular Meeting APPROVAL OF MINUTES: 1. 4-20-2026 OLD BUSINESS: NEW BUSINESS: 1. Rezone #P26-0115 AAC Land Partners, LLC; Modify the conditions of an existing rezone #P24-0115; 14.3550 a …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4197,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-06-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "future land use",
+    "rezon",
+    "special exception",
+    "variance"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning",
+    "special-land-use",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1900,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -30456,6 +30909,40 @@
    "excerpt": "… nt #1 28. Settlement #2 MISCELLANEOUS 29. Authorize the City Manager to Approve Revision to a Previously Recorded Major Subdivision Plat, Portion of Lot 1, SEDA in Aldermanic District 5. (Development Services Department) Exhibit 1: Revised Plat.pdf",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://agenda.savannahga.gov/publishing/may-28-2026-city-council-regular-meeting/agenda.html",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-05-28",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "future land use",
+    "rezon",
+    "special exception",
+    "variance"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning",
+    "special-land-use",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1854,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35460,6 +35947,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": "… XVIII. NEW BUSINESS 1. Consider request from Engineering to approve acceptance of roads in the Old Summerville Village subdivision onto county maintenance. The roads included are Cassina Way NW, Sweetspire Drive NW, and Silverbell Lane NW and an asso …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=131",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "thomasville",
    "placeName": "City of Thomasville",
    "placeType": "city",
@@ -35715,6 +36231,33 @@
    "excerpt": "… The subject property is owned by Whisperwood Oakland, LLC., consists of 38.760 acres, and is presently zoned R-2 (Multi-Family Residential District). The property is located off Oakland Parkway, Parcel Number 017D004, and in Land Lots 219, 2 …",
    "excerptTerm": "multi-family",
    "sourceUrl": "https://www.leecountyga.gov/uploads/files/f9/8d/f98d9b2debe99d6305cfb0273a380c1f.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… 0 Rockmart Highway as listed on the Parcel Viewer), Silver Creek, GA 30173, Floyd County Tax Parcel K17030, requests to rezone from Suburban Residential (S-R) to Community Commercial (C-C). Staff recommended denial. Planning Commission voted to …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=130",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -39462,6 +40005,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-10-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1938,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "douglas",
    "placeName": "Douglas County",
    "placeType": "county",
@@ -42026,6 +42594,32 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… Commissioners - September 21, 2026 A. Public Hearing - Adopt Fiscal Year 2027 Budget & 2026 Adopt County Millage Rates To request approval of the FY2027 budget and 2026 Millage Rates as …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1930,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "covington",
    "placeName": "City of Covington",
    "placeType": "city",
@@ -42722,6 +43316,31 @@
    "excerpt": "… B. Pee Wee Bailey 3. NEW BUSINESS A. Upcoming Events B. Adopt Property Tax millage rate C. October Council meeting date D. Finance Director E. Scare on the square roa …",
    "excerptTerm": "millage",
    "sourceUrl": "https://cityoflafayettega.sharepoint.com/:f:/g/citycouncil/EuKc0m_YjoNAk4vebrFW74sBlFkBC85MhltNsyE3iZFtug?e=HTLdYH",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-09-14",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… all to Order 2. New Business A. Public Hearing - Adopt Fiscal Year 2027 Budget & 2026 Adopt County Millage Rates To request approval of the FY2027 budget and 2026 Millage Rates as …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1928,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -49747,6 +50366,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-06-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1886,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "muscogee",
    "placeName": "Columbus-Muscogee County",
    "placeType": "consolidated",
@@ -52405,6 +53049,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… r Administrative Services Committee - Alternate Joint Services Joint Oversight Committee Downtown Development Authority SPLOST - Alternate TPC III. Mike Burnes Alcohol Control Commission (Alternate) Airport Commission Solid Waste Planning Commiss …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=131",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "thomasville",
    "placeName": "City of Thomasville",
    "placeType": "city",
@@ -52531,6 +53200,31 @@
    "excerpt": "… of the Mayor and Council of the City of Covington, Georgia to request that the Georgia General Assembly approve a Homestead Exemption from Ad Valorem Taxes levied by the City of Covington. Motion carried unanimously. ****** May …",
    "excerptTerm": "homestead exemption",
    "sourceUrl": "https://cityofcovington.org/ckeditorfiles/files/2026_CityCouncil_0120_Minutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "floyd",
+   "placeName": "Floyd County",
+   "placeType": "county",
+   "fips": "13115",
+   "region": "Northwest Georgia",
+   "date": "2026-01-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… ting, Wednesday, January 21, 10:00 AM, 2026 g. Airport Commission Next Meeting, Wednesday, January 21, 4:00 PM, 2026 h. SPLOST Project Overview Committee Next Meeting, TBD i. RFPR Advisory Committee Next Meeting, Tuesday, February 17, 12:00 PM, 2 …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=130",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
