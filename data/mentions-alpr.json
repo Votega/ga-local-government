@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T15:43:52Z",
+  "generatedAt": "2026-11-29T16:45:48Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "alpr",
@@ -431,7 +431,7 @@
    "placeName": "Glynn County",
    "placeType": "county",
    "fips": "13127",
-   "region": null,
+   "region": "Coastal Georgia",
    "date": "2026-11-05",
    "body": "Board of Commissioners",
    "confidence": "medium",
@@ -611,7 +611,7 @@
    "placeName": "Polk County",
    "placeType": "county",
    "fips": "13233",
-   "region": null,
+   "region": "Northwest Georgia",
    "date": "2026-10-19",
    "body": "Public Safety Committee",
    "confidence": "high",
