@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T13:27:42Z",
+  "generatedAt": "2026-11-29T15:43:52Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 80
+  "count": 82
  },
  "places": [
   {
@@ -307,7 +307,7 @@
     "bryan"
    ],
    "fips": "13029",
-   "region": null,
+   "region": "Coastal Georgia",
    "platform": "pdflinks",
    "recordedVotes": {
     "status": "no-reader"
@@ -321,6 +321,31 @@
      "body": "Board of Commissioners",
      "when": "2nd Tuesday of every month, 5:30 p.m.",
      "location": "Odd-numbered months: Commissioners Meeting Room, 42 N. Courthouse St., Pembroke. Even-numbered months: Administrative Complex, 66 Captain Matthew Freeman Drive, Richmond Hill."
+    }
+   ]
+  },
+  {
+   "placeId": "bulloch",
+   "name": "Bulloch County",
+   "type": "county",
+   "county": "bulloch",
+   "counties": [
+    "bulloch"
+   ],
+   "fips": "13031",
+   "region": "Coastal Georgia",
+   "platform": "civicclerk",
+   "recordedVotes": {
+    "status": "no-reader"
+   },
+   "links": {
+    "agendas_url": "https://bullochcoga.portal.civicclerk.com/"
+   },
+   "schedule": [
+    {
+     "body": "Board of Commissioners",
+     "when": "1st and 3rd Tuesday of every month, 5:30pm and 8:30am",
+     "location": "North Main Annex, 115 North Main Street"
     }
    ]
   },
@@ -796,7 +821,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2025-12-04",
-    "lastMeeting": "2026-11-17"
+    "lastMeeting": "2026-11-10"
    },
    "links": {
     "base_url": "https://www.socialcirclega.gov/departments/mayor-and-council",
@@ -1030,7 +1055,7 @@
     "dougherty"
    ],
    "fips": "13095",
-   "region": null,
+   "region": "South Georgia",
    "platform": "municode",
    "recordedVotes": {
     "status": "no-reader"
@@ -1211,13 +1236,14 @@
     "gilmer"
    ],
    "fips": "13123",
-   "region": null,
-   "platform": null,
+   "region": "Northwest Georgia",
+   "platform": "custom",
    "recordedVotes": {
     "status": "no-reader"
    },
    "links": {
-    "agendas_url": "https://gilmercounty-ga.gov/meeting-documents/"
+    "agendas_url": "https://gilmercounty-ga.gov/meeting-documents/",
+    "minutes_url": "https://library.municode.com/ga/gilmer_county/munidocs/munidocs?nodeId=minutes"
    },
    "schedule": [
     {
@@ -1236,7 +1262,7 @@
     "glynn"
    ],
    "fips": "13127",
-   "region": null,
+   "region": "Coastal Georgia",
    "platform": "granicus",
    "recordedVotes": {
     "status": "no-reader"
@@ -1314,7 +1340,7 @@
     "habersham"
    ],
    "fips": "13137",
-   "region": null,
+   "region": "Northeast Georgia",
    "platform": "pdflinks",
    "recordedVotes": {
     "status": "no-reader"
@@ -1392,17 +1418,20 @@
     "harris"
    ],
    "fips": "13145",
-   "region": null,
-   "platform": null,
+   "region": "West Georgia",
+   "platform": "htmltable",
    "recordedVotes": {
     "status": "no-reader"
    },
-   "links": {},
+   "links": {
+    "base_url": "https://www.harriscountyga.gov",
+    "agendas_url": "https://www.harriscountyga.gov/minutes_agendas_fy22-23/"
+   },
    "schedule": [
     {
      "body": "Board of Commissioners",
-     "when": null,
-     "location": null
+     "when": "1st and 3rd Tuesday of every month, 6:30 p.m.",
+     "location": "Commission Chamber, Room 215, Harris County Courthouse, 102 N College St, Hamilton"
     }
    ]
   },
@@ -1472,7 +1501,9 @@
    "region": "Northeast Georgia",
    "platform": "civicclerk",
    "recordedVotes": {
-    "status": "no-reader"
+    "status": "available",
+    "firstMeeting": "2024-12-02",
+    "lastMeeting": "2026-11-19"
    },
    "links": {
     "agendas_url": "https://jacksoncoga.portal.civicclerk.com/"
@@ -1520,7 +1551,7 @@
     "lee"
    ],
    "fips": "13177",
-   "region": null,
+   "region": "South Georgia",
    "platform": "htmltable",
    "recordedVotes": {
     "status": "no-reader"
@@ -1673,6 +1704,39 @@
    ]
   },
   {
+   "placeId": "mitchell",
+   "name": "Mitchell County",
+   "type": "county",
+   "county": "mitchell",
+   "counties": [
+    "mitchell"
+   ],
+   "fips": "13205",
+   "region": "South Georgia",
+   "platform": "weblink",
+   "recordedVotes": {
+    "status": "no-reader"
+   },
+   "links": {
+    "base_url": "https://weblink.mccinnovations.com/WebLink",
+    "agendas_url": "https://www.mitchellcountyga.net/board-meetings/",
+    "minutes_url": "https://weblink.mccinnovations.com/WebLink/Login.aspx?dbid=3&LogName=Mitchell%20County",
+    "video_url": "https://www.facebook.com/Mitchell-County-Board-of-Commissioners-104029471247935/videos/"
+   },
+   "schedule": [
+    {
+     "body": "Board of Commissioners",
+     "when": "2nd Tuesday of every month, 5:00 p.m.",
+     "location": "Board of Commissioners Meeting Room, Mitchell County Governmental Complex, 5201 US Highway 19 South, Camilla"
+    },
+    {
+     "body": "Board of Commissioners (Work Session)",
+     "when": "Last Monday of every month, 5:00 p.m.",
+     "location": "Board of Commissioners Meeting Room, Mitchell County Governmental Complex, 5201 US Highway 19 South, Camilla"
+    }
+   ]
+  },
+  {
    "placeId": "monroe",
    "name": "Monroe County",
    "type": "county",
@@ -1681,17 +1745,20 @@
     "monroe"
    ],
    "fips": "13207",
-   "region": null,
-   "platform": null,
+   "region": "Middle Georgia",
+   "platform": "wpmedia",
    "recordedVotes": {
     "status": "no-reader"
    },
-   "links": {},
+   "links": {
+    "base_url": "https://www.monroecoga.org",
+    "agendas_url": "https://www.monroecoga.org/agendas-minutes/"
+   },
    "schedule": [
     {
      "body": "Board of Commissioners",
-     "when": null,
-     "location": null
+     "when": "1st Tuesday of every month, 6:00 p.m.; 3rd Tuesday of every month, 9:00 a.m.",
+     "location": "Conference Room, County Annex Building, 38 West Main Street, Forsyth"
     }
    ]
   },
@@ -1786,7 +1853,7 @@
    ],
    "fips": "13221",
    "region": "Northeast Georgia",
-   "platform": "wix",
+   "platform": "wixbuttons",
    "recordedVotes": {
     "status": "no-reader"
    },
@@ -1862,7 +1929,7 @@
     "polk"
    ],
    "fips": "13233",
-   "region": null,
+   "region": "Northwest Georgia",
    "platform": "revize",
    "recordedVotes": {
     "status": "no-reader"
@@ -2008,7 +2075,13 @@
     "base_url": "https://toombscountyga.gov",
     "agendas_url": "https://toombscountyga.gov/agendas-minutes/"
    },
-   "schedule": []
+   "schedule": [
+    {
+     "body": "Board of Commissioners",
+     "when": "3rd Tuesday of every month, 5:30 p.m.",
+     "location": "Hearing Room 263, Toombs County Courthouse, 100 Courthouse Square, Lyons"
+    }
+   ]
   },
   {
    "placeId": "union",
@@ -2019,7 +2092,7 @@
     "union"
    ],
    "fips": "13291",
-   "region": null,
+   "region": "Northeast Georgia",
    "platform": "civicplus",
    "recordedVotes": {
     "status": "no-reader"
