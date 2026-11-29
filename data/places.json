@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T15:43:52Z",
+  "generatedAt": "2026-11-29T16:45:48Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -336,7 +336,9 @@
    "region": "Coastal Georgia",
    "platform": "civicclerk",
    "recordedVotes": {
-    "status": "no-reader"
+    "status": "available",
+    "firstMeeting": "2026-08-04",
+    "lastMeeting": "2026-11-17"
    },
    "links": {
     "agendas_url": "https://bullochcoga.portal.civicclerk.com/"
