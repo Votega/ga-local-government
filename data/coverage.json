@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T23:48:09Z",
+  "generatedAt": "2026-11-29T13:27:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 69
+  "count": 70
  },
  "places": [
   {
@@ -387,8 +387,8 @@
    "topics": {
     "alpr": 2,
     "data-center": 2,
-    "land-use": 16,
-    "local-taxes": 20
+    "land-use": 18,
+    "local-taxes": 22
    },
    "lastActivity": "2026-11-24"
   },
@@ -508,6 +508,17 @@
     "local-taxes": 25
    },
    "lastActivity": "2026-12-01"
+  },
+  {
+   "placeId": "jackson",
+   "name": "Jackson County",
+   "type": "county",
+   "region": "Northeast Georgia",
+   "topics": {
+    "land-use": 16,
+    "local-taxes": 4
+   },
+   "lastActivity": "2026-11-19"
   },
   {
    "placeId": "lafayette",
