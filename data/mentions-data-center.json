@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T16:45:48Z",
+  "generatedAt": "2026-11-29T22:19:49Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "data-center",
@@ -4136,6 +4136,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-05-26",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… TERS A) Consideration to approve a healthcare renewal plan for FY 2026-27. HANDOUT B) Discussion of Data Centers. 12. UNFINISHED BUSINESS 13. COUNTY ATTORNEY’S MATTERS 14. EXECUTIVE SESSION 15. PUBLIC FORUM 16. ANNOU …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "gordon",
    "placeName": "Gordon County",
    "placeType": "county",
@@ -4256,31 +4281,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-b8fd3b606fe34aa2a9b5f95e1c5b625f.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-05-06",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… TERS A) Consideration to approve a healthcare renewal plan for FY 2026-27. HANDOUT B) Discussion of Data Centers. 12. UNFINISHED BUSINESS 13. COUNTY ATTORNEY’S MATTERS 14. EXECUTIVE SESSION 15. PUBLIC FORUM 16. ANNOU …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
