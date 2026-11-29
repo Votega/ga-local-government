@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T16:45:48Z",
+  "generatedAt": "2026-11-29T22:19:49Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 1655
@@ -6462,6 +6462,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-05-26",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… TERS A) Consideration to approve a healthcare renewal plan for FY 2026-27. HANDOUT B) Discussion of Data Centers. 12. UNFINISHED BUSINESS 13. COUNTY ATTORNEY’S MATTERS 14. EXECUTIVE SESSION 15. PUBLIC FORUM 16. ANNOU …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "gordon",
    "placeName": "Gordon County",
    "placeType": "county",
@@ -6582,31 +6607,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-b8fd3b606fe34aa2a9b5f95e1c5b625f.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-05-06",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… TERS A) Consideration to approve a healthcare renewal plan for FY 2026-27. HANDOUT B) Discussion of Data Centers. 12. UNFINISHED BUSINESS 13. COUNTY ATTORNEY’S MATTERS 14. EXECUTIVE SESSION 15. PUBLIC FORUM 16. ANNOU …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -13680,6 +13680,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-10-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… 7. PUBLIC HEARING 8. DEPARTMENTAL MATTERS A) Planning, Zoning & Engineering - Consideration to approve variance requests (Z26-014 - Paula Carter) from Sections 70-84(2) and 70-84(7) to allow an 18-foot by 20-foot carport …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/9f/0c/9f0c386d281585d24acff473d8338df1.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "gwinnett",
    "placeName": "Gwinnett County",
    "placeType": "county",
@@ -16730,33 +16757,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://barrowga.granicus.com/AgendaViewer.php?view_id=1&clip_id=1169",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-10-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "variance"
-   ],
-   "tags": [
-    "variance"
-   ],
-   "excerpt": "… 7. PUBLIC HEARING 8. DEPARTMENTAL MATTERS A) Planning, Zoning & Engineering - Consideration to approve variance requests (Z26-014 - Paula Carter) from Sections 70-84(2) and 70-84(7) to allow an 18-foot by 20-foot carport …",
-   "excerptTerm": "variance",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/9f/0c/9f0c386d281585d24acff473d8338df1.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -22395,6 +22395,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-08-25",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… Department of the Interior for the creek gauges. B) Planning, Zoning & Engineering - Consideration to approve variance Z26-007 – Gerard McClave from Section 70-314 to reduce the required front setback from 100 feet to 35 feet f …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/1c/9f/1c9f30ba54ea2b1174ac743902060595.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "forsyth",
    "placeName": "Forsyth County",
    "placeType": "county",
@@ -24910,33 +24937,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13728,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-08-05",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "variance"
-   ],
-   "tags": [
-    "variance"
-   ],
-   "excerpt": "… Department of the Interior for the creek gauges. B) Planning, Zoning & Engineering - Consideration to approve variance Z26-007 – Gerard McClave from Section 70-314 to reduce the required front setback from 100 feet to 35 feet f …",
-   "excerptTerm": "variance",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/1c/9f/1c9f30ba54ea2b1174ac743902060595.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -29068,6 +29068,36 @@
   },
   {
    "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-06-23",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "mixed use",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": "… .83 acres located at 195 Stocks Dairy Road (Parcel No. 062A 094) from R-1 (Single-Family Residential) to R-3 (Mixed Use, Single-Family Residential). Staff recommended approval, with the following conditions: Only one ma …",
+   "excerptTerm": "mixed use",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "forsyth",
    "placeName": "Forsyth County",
    "placeType": "county",
@@ -30749,36 +30779,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-06-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "mixed use",
-    "rezon",
-    "subdivision"
-   ],
-   "tags": [
-    "development",
-    "rezoning"
-   ],
-   "excerpt": "… .83 acres located at 195 Stocks Dairy Road (Parcel No. 062A 094) from R-1 (Single-Family Residential) to R-3 (Mixed Use, Single-Family Residential). Staff recommended approval, with the following conditions: Only one ma …",
-   "excerptTerm": "mixed use",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "fulton",
    "placeName": "Fulton County",
    "placeType": "county",
@@ -31460,6 +31460,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_05262026-557",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-05-26",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… C HEARING 8. DEPARTMENTAL MATTERS A) Planning, Zoning & Engineering - Consideration to approve a request for variance (Z26-004 – Lexwig, LLC) from Section 38-319(b)(1) to allow a cul-de-sac length of approximately 1,500 feet …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -32815,33 +32842,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-05-06",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "variance"
-   ],
-   "tags": [
-    "variance"
-   ],
-   "excerpt": "… C HEARING 8. DEPARTMENTAL MATTERS A) Planning, Zoning & Engineering - Consideration to approve a request for variance (Z26-004 – Lexwig, LLC) from Section 38-319(b)(1) to allow a cul-de-sac length of approximately 1,500 feet …",
-   "excerptTerm": "variance",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "fulton",
    "placeName": "Fulton County",
    "placeType": "county",
@@ -33303,6 +33303,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-73bfc09ea2a448e6a58471c65ae76ca6.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-04-28",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… Zoning & Engineering - Consideration to approve Case #Z26-002 – 9 - 19 Johnstone Supply Variance (Oxford Business Park), a request for a variance from Section 70-384 of the Lee County Code of Ordinances to …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/73/86/738663aff6d25b64d462d68c08cd0297.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -34306,33 +34333,6 @@
    "excerpt": "… esolve all nonconformities. The subject property lies within an area designated for Low Density Residential uses on the Future Land Use Plan map. This request conforms to the Fayette County Future Land Use Plan, in that the proposed zoning is a less inten …",
    "excerptTerm": "future land use",
    "sourceUrl": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/04-09-2026%20BOC%20Agenda.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-04-08",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "variance"
-   ],
-   "tags": [
-    "variance"
-   ],
-   "excerpt": "… Zoning & Engineering - Consideration to approve Case #Z26-002 – 9 - 19 Johnstone Supply Variance (Oxford Business Park), a request for a variance from Section 70-384 of the Lee County Code of Ordinances to …",
-   "excerptTerm": "variance",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/73/86/738663aff6d25b64d462d68c08cd0297.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35705,6 +35705,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-02-24",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "development",
+    "variance"
+   ],
+   "excerpt": "… Engineering - Consideration to adopt a resolution granting final approval for Oxford Business Park Commercial Subdivision and accepting the deeds of rights-of-way, easements, roads, and water system infrastructure. …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/82/df/82dfedfd57a5507b874d7d5197765dcb.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "floyd",
    "placeName": "Floyd County",
    "placeType": "county",
@@ -36271,35 +36300,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-02-04",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "development",
-    "variance"
-   ],
-   "excerpt": "… Engineering - Consideration to adopt a resolution granting final approval for Oxford Business Park Commercial Subdivision and accepting the deeds of rights-of-way, easements, roads, and water system infrastructure. …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/82/df/82dfedfd57a5507b874d7d5197765dcb.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "oconee",
    "placeName": "Oconee County",
    "placeType": "county",
@@ -36409,6 +36409,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://drive.google.com/file/d/1ULD3YaLUZdUK0gnia10DMOCWU5XzwZKJ/view",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-01-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": "… ng, Zoning & Engineering - Consideration to adopt a resolution granting final approval for Buck Run Section 6 Subdivision and accepting deeds of rights-of-way, easements, roads, and water system infrastructure. 9. CONSTITUTIONAL …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/3a/e0/3ae06a2d4f1ed5821a92ecc119dbdcee.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -36783,33 +36810,6 @@
    "excerpt": "… arkway. Commissioner Maxwell seconded. The motion passed 4-0. Commissioner Oddo was absent. 13. Consideration of an Annexation Notification from the City of Fayetteville regarding a request to annex 9 parcels, Parcels #0704 039; 0704 048; …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/Agenda/01-08-2026%20BOC%20Agenda.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-01-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… ng, Zoning & Engineering - Consideration to adopt a resolution granting final approval for Buck Run Section 6 Subdivision and accepting deeds of rights-of-way, easements, roads, and water system infrastructure. 9. CONSTITUTIONAL …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/3a/e0/3ae06a2d4f1ed5821a92ecc119dbdcee.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -49324,6 +49324,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-06-23",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem"
+   ],
+   "tags": [],
+   "excerpt": "… e Tax 102 - 104 Assessor relating to the refund of erroneously collected ad valorem taxes for the 2025 tax year. 11. COMMISSIONER’S MATTERS A) Discussion of a multipurpose bui …",
+   "excerptTerm": "ad valorem",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "forsyth",
    "placeName": "Forsyth County",
    "placeType": "county",
@@ -50367,31 +50392,6 @@
      ]
     }
    ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-06-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "ad valorem"
-   ],
-   "tags": [],
-   "excerpt": "… e Tax 102 - 104 Assessor relating to the refund of erroneously collected ad valorem taxes for the 2025 tax year. 11. COMMISSIONER’S MATTERS A) Discussion of a multipurpose bui …",
-   "excerptTerm": "ad valorem",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
-   "followThrough": null,
-   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
