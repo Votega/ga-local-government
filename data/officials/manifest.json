@@ -5,10 +5,10 @@
  "description": "Elected county commissions and city councils: who holds each seat now (officials), and every recorded holder of every seat, one row per person per term (officials-history). History is not backfilled: it starts at historyStartsAt.",
  "repo": "Votega/ga-local-government",
  "publisher": "VoteGA.org",
- "generatedAt": "2026-11-29T13:27:42Z",
+ "generatedAt": "2026-11-29T15:43:52Z",
  "updateCadence": "Twice weekly (Mondays and Thursdays), from a hand-maintained roster; a person confirms every row against its `source`.",
  "schemaVersion": "1.1.0",
- "rowCount": 483,
+ "rowCount": 490,
  "source": "county and city government websites, agendas and minutes, and Secretary of State election results, confirmed by a person",
  "license": {
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",
@@ -19,12 +19,12 @@
   {
    "path": "data/officials/officials-history.csv",
    "description": "Term history, as a spreadsheet.",
-   "bytes": 79595
+   "bytes": 81304
   },
   {
    "path": "data/officials/officials-history.json",
    "description": "Every recorded holder of every seat, one row per person per term.",
-   "bytes": 234855
+   "bytes": 239155
   },
   {
    "path": "data/officials/officials-history.schema.json",
@@ -34,12 +34,12 @@
   {
    "path": "data/officials/officials.csv",
    "description": "Current board, as a spreadsheet.",
-   "bytes": 83876
+   "bytes": 85312
   },
   {
    "path": "data/officials/officials.json",
    "description": "Current board, one row per sitting official.",
-   "bytes": 240129
+   "bytes": 243808
   },
   {
    "path": "data/officials/officials.schema.json",
@@ -47,7 +47,7 @@
    "bytes": 3350
   }
  ],
- "historyRowCount": 531,
+ "historyRowCount": 540,
  "historyStartsAt": "2026-03-16",
  "historyStatus": "not-backfilled"
 }
