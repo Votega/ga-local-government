@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T16:45:48Z",
+  "generatedAt": "2026-11-29T22:19:49Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
@@ -12216,6 +12216,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "lee",
+   "placeName": "Lee County",
+   "placeType": "county",
+   "fips": "13177",
+   "region": "South Georgia",
+   "date": "2026-06-23",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem"
+   ],
+   "tags": [],
+   "excerpt": "… e Tax 102 - 104 Assessor relating to the refund of erroneously collected ad valorem taxes for the 2025 tax year. 11. COMMISSIONER’S MATTERS A) Discussion of a multipurpose bui …",
+   "excerptTerm": "ad valorem",
+   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "forsyth",
    "placeName": "Forsyth County",
    "placeType": "county",
@@ -13259,31 +13284,6 @@
      ]
     }
    ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "lee",
-   "placeName": "Lee County",
-   "placeType": "county",
-   "fips": "13177",
-   "region": "South Georgia",
-   "date": "2026-06-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "ad valorem"
-   ],
-   "tags": [],
-   "excerpt": "… e Tax 102 - 104 Assessor relating to the refund of erroneously collected ad valorem taxes for the 2025 tax year. 11. COMMISSIONER’S MATTERS A) Discussion of a multipurpose bui …",
-   "excerptTerm": "ad valorem",
-   "sourceUrl": "https://www.leecountyga.gov/uploads/files/e7/d4/e7d4d8fc70d8c45ed13b73da36aa8df3.pdf",
-   "followThrough": null,
-   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
