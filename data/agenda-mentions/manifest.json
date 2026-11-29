@@ -5,10 +5,10 @@
  "description": "Where ALPR/surveillance, data centers, land use and local taxes appear on Georgia county and city agendas and minutes, with the source document for every mention, plus the jurisdiction registry and per-place coverage.",
  "repo": "Votega/ga-local-government",
  "publisher": "VoteGA.org",
- "generatedAt": "2026-11-29T15:43:48Z",
+ "generatedAt": "2026-11-29T16:45:44Z",
  "updateCadence": "Twice weekly (Mondays and Thursdays).",
  "schemaVersion": "1.1.0",
- "rowCount": 1640,
+ "rowCount": 1655,
  "source": "the published agendas and minutes of Georgia county and municipal governments",
  "license": {
   "name": "Creative Commons Attribution-ShareAlike 4.0 International",
@@ -24,7 +24,7 @@
   {
    "path": "data/coverage.json",
    "description": "Per-place coverage.",
-   "bytes": 16019
+   "bytes": 16247
   },
   {
    "path": "data/keywords.json",
@@ -34,32 +34,32 @@
   {
    "path": "data/mentions-alpr.json",
    "description": "Mentions for the ALPR / surveillance topic.",
-   "bytes": 64636
+   "bytes": 64664
   },
   {
    "path": "data/mentions-data-center.json",
    "description": "Mentions for the Data centers topic.",
-   "bytes": 155182
+   "bytes": 157536
   },
   {
    "path": "data/mentions-land-use.json",
    "description": "Mentions for the Land use topic.",
-   "bytes": 848774
+   "bytes": 855170
   },
   {
    "path": "data/mentions-local-taxes.json",
    "description": "Mentions for the Local taxes & referenda topic.",
-   "bytes": 501719
+   "bytes": 504880
   },
   {
    "path": "data/mentions.csv",
    "description": "Every mention, as a spreadsheet.",
-   "bytes": 621386
+   "bytes": 627211
   },
   {
    "path": "data/mentions.json",
    "description": "Every mention.",
-   "bytes": 1569763
+   "bytes": 1581702
   },
   {
    "path": "data/mentions.schema.json",
@@ -69,7 +69,7 @@
   {
    "path": "data/places.json",
    "description": "Jurisdiction registry.",
-   "bytes": 55621
+   "bytes": 55688
   },
   {
    "path": "latest.json",
@@ -78,7 +78,7 @@
   }
  ],
  "coverage": {
-  "placesScanned": 70,
+  "placesScanned": 71,
   "universeCounties": 159,
   "universeCities": 537,
   "lastScan": "2026-11-29"
