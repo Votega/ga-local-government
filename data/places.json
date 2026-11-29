@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-28T23:48:09Z",
+  "generatedAt": "2026-11-29T13:27:42Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 80
@@ -1470,13 +1470,12 @@
    ],
    "fips": "13157",
    "region": "Northeast Georgia",
-   "platform": "civicplus",
+   "platform": "civicclerk",
    "recordedVotes": {
     "status": "no-reader"
    },
    "links": {
-    "base_url": "https://www.jacksoncountygov.com",
-    "agendas_url": "https://www.jacksoncountygov.com/AgendaCenter"
+    "agendas_url": "https://jacksoncoga.portal.civicclerk.com/"
    },
    "schedule": [
     {
