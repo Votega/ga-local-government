@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T22:19:49Z",
+  "generatedAt": "2026-11-30T01:58:36Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 71
+  "count": 73
  },
  "places": [
   {
@@ -487,6 +487,18 @@
    "lastActivity": "2026-12-08"
   },
   {
+   "placeId": "harris",
+   "name": "Harris County",
+   "type": "county",
+   "region": "West Georgia",
+   "topics": {
+    "data-center": 5,
+    "land-use": 13,
+    "local-taxes": 15
+   },
+   "lastActivity": "2026-10-20"
+  },
+  {
    "placeId": "henry",
    "name": "Henry County",
    "type": "county",
@@ -661,6 +673,18 @@
    "lastActivity": "2026-12-01"
   },
   {
+   "placeId": "oglethorpe",
+   "name": "Oglethorpe County",
+   "type": "county",
+   "region": "Northeast Georgia",
+   "topics": {
+    "data-center": 1,
+    "land-use": 8,
+    "local-taxes": 3
+   },
+   "lastActivity": "2026-11-19"
+  },
+  {
    "placeId": "paulding",
    "name": "Paulding County",
    "type": "county",
@@ -743,10 +767,10 @@
    "region": "Metro Atlanta",
    "topics": {
     "data-center": 3,
-    "land-use": 13,
-    "local-taxes": 3
+    "land-use": 12,
+    "local-taxes": 5
    },
-   "lastActivity": "2026-10-27"
+   "lastActivity": "2026-11-17"
   },
   {
    "placeId": "spalding",
@@ -823,8 +847,8 @@
    "region": "Northwest Georgia",
    "topics": {
     "data-center": 3,
-    "land-use": 12,
-    "local-taxes": 9
+    "land-use": 11,
+    "local-taxes": 8
    },
    "lastActivity": "2026-11-05"
   },
