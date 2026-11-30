@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T22:19:49Z",
+  "generatedAt": "2026-11-30T01:58:36Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 585
+  "count": 604
  },
  "mentions": [
   {
@@ -507,6 +507,31 @@
    ],
    "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4180&Inline=True",
    "minutesDraft": true
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-11-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_f5aee1e973874b14b5ca4fbd43878948.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
   },
   {
    "topic": "local-taxes",
@@ -6101,6 +6126,52 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-09-15",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… Raw Water Pumps at the Water Treatment Plant 2. Authorization to Execute Payment on New Fire Apparatus from SPLOST and Authorize Short Term Loan from General Fund Reserves Up to $100,000 3. Consideration to Tr …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2168&Inline=True",
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "XI. 2.",
+     "name": "Authorization to Execute Payment on New Fire Apparatus from SPLOST and Authorize Short Term Loan from General Fund Reserves Up to $100,000",
+     "motions": [
+      {
+       "motion": null,
+       "result": "passed",
+       "resultClass": "adopted",
+       "resultText": "Adopted",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2317&Inline=True",
+   "minutesDraft": true
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "lumpkin",
    "placeName": "Lumpkin County",
    "placeType": "county",
@@ -6166,6 +6237,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2649,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-09-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… t budget for LMIG is $1,207,784.28. She further stated that the required match and any overages will come from TSPLOST. Chair Andrews advised that Public Works has identified six County roads totaling 6 miles that need res …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/11/mr260915.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -7054,6 +7150,52 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-09-03",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2166&Inline=True",
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "IV. 7.",
+     "name": "Authorization to Execute Payment on New Fire Apparatus from SPLOST",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "scheduled",
+       "resultText": "Scheduled for",
+       "tally": null,
+       "yes": 0,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": "9/15/2026 6:30 PM",
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2314&Inline=True",
+   "minutesDraft": true
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "fulton",
    "placeName": "Fulton County",
    "placeType": "county",
@@ -7199,6 +7341,31 @@
    "excerpt": "… ram. (Presenter: Lamarion Green-Hughley, HCSO)(Exhibit 4) Resolution 26-334 SPLOST A. Resolution Awarding RFP 26-42 for On-Call Right-of-Way Negotiation Services (Annual Co …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2634,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-09-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/11/mr260901.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8206,68 +8373,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "socialcircle",
-   "placeName": "City of Social Circle",
-   "placeType": "city",
-   "fips": null,
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": "… CITIZENS REQUESTS VI. COUNCIL REQUESTS VII. AGENDA APPROVAL VIII. PUBLIC HEARINGS 1. 2026 Millage Rate Public Hearing 2. REZ-2026-006 - Request to Rezone from Agriculture (AG) to Residential-15 (R-15) as Par …",
-   "excerptTerm": "millage",
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2160&Inline=True",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "VIII. 1.",
-     "name": "2026 Millage Rate Public Hearing",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      },
-      {
-       "motion": null,
-       "result": "passed",
-       "resultClass": "adopted",
-       "resultText": "Adopted",
-       "tally": [
-        4,
-        1
-       ],
-       "yes": 4,
-       "no": 1,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2310&Inline=True",
-   "minutesDraft": true
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "rockdale",
    "placeName": "Rockdale County",
    "placeType": "county",
@@ -8367,6 +8472,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-08-18%20Department%20Heads.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-08-18",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem",
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… ssioner Lightsey, and passed unanimously. 4. THIRD PUBLIC HEARING AS REQUIRED BY THE STATE ON THE COUNTY’S 2026 MILLAGE LEVY - To hold a Public Hearing as required by State Law on the County’s intent to levy a millage rate that differ …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/09/mr260818.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -9330,36 +9462,15 @@
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "millage"
+    "property tax increase"
    ],
    "tags": [],
-   "excerpt": "… CALL TO ORDER Roll Call II. PLEDGE OF ALLEGIANCE III. INVOCATION IV. AGENDA ITEMS 1. 2026 Millage Rate Public Hearing 2. Planning Commission Review a. REZ-2026-006 - Request to Rezone from Agricult …",
-   "excerptTerm": "millage",
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2159&Inline=True",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "IV. 1.",
-     "name": "2026 Millage Rate Public Hearing",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2307&Inline=True",
+   "excerpt": "… Public Hearing Agenda I. CALL TO ORDER 1. Roll Call II. PUBLIC HEARING 1. 2026 Proposed Property Tax Increase III. ADJOURN Persons with hearing or speech disabilities who need to contact the City of Social Circle …",
+   "excerptTerm": "property tax increase",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2158&Inline=True",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2308&Inline=True",
    "minutesDraft": true
   },
   {
@@ -9770,6 +9881,59 @@
    "excerpt": "… . (Presenter: Kamryn Bowen, Planner 1)(Exhibit 7) Resolution 26-309 SPLOST A. Resolution approving adoption of the GDOT Procurement Policy for the Procurement, …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2608,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-08-04",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem",
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": "… o order at 11:03 a.m. 2. FIRST PUBLIC HEARING AS REQUIRED BY THE STATE ON THE COUNTY’S 2026 MILLAGE LEVY - To hold a Public Hearing as required by State Law on the County’s intent to levy a millage rate that d …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/08/mc260804-@-11-AM.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-08-04",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem",
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… air Irions, and passed unanimously. 4. SECOND PUBLIC HEARING AS REQUIRED BY THE STATE ON THE COUNTY’S 2026 MILLAGE LEVY - To hold a Public Hearing as required by State Law on the County’s intent to levy a millage rate that differ …",
+   "excerptTerm": "millage",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/08/mr260804.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -10641,52 +10805,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "socialcircle",
-   "placeName": "City of Social Circle",
-   "placeType": "city",
-   "fips": null,
-   "region": "Metro Atlanta",
-   "date": "2026-07-21",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2152&Inline=True",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "II. 1.",
-     "name": "Discussion of 2026 Property Tax Millage Rate",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2316&Inline=True",
-   "minutesDraft": true
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "morgan",
    "placeName": "Morgan County",
    "placeType": "county",
@@ -10806,6 +10924,32 @@
    "excerpt": "… nager at 770-288-6418 promptly to allow the County to make reasonable accommodations for those persons. SPLOST A. Resolution approving the Keys Ferry Road Extension Design Services Supplemental Ag …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2596,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-07-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage",
+    "property tax increase"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/08/mr260721.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -11261,6 +11405,52 @@
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-07-14",
+   "body": "Historic Preservation Commission",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2152&Inline=True",
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "II. 1.",
+     "name": "Discussion of 2026 Property Tax Millage Rate",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "completed",
+       "resultText": "Completed",
+       "tally": null,
+       "yes": 0,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2316&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "local-taxes",
@@ -12004,6 +12194,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-07-06",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_245b0fe53ff8482ba0094b8059fbdd28.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "banks",
    "placeName": "Banks County",
    "placeType": "county",
@@ -12519,6 +12734,33 @@
    "excerpt": "… nda; Vice Chair Anglyn seconded. The motion carried 6-0-0. REGULAR AGENDA IX. SPLOST A. Resolution to authorize the acquisition of 3,938.727 square feet of Right of Way, 1,31 …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2566,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-06-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "homestead exemption",
+    "millage",
+    "tax digest"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/07/mr260616.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -13193,6 +13435,37 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-06-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "ad valorem",
+    "floating local option",
+    "flost",
+    "homestead exemption",
+    "homestead option sales tax",
+    "lhost",
+    "local option sales tax"
+   ],
+   "tags": [],
+   "excerpt": "… in attendance. 2. NEW BUSINESS. A. Resolution Requesting the Introduction of Local Legislation - Local Homestead Option Sales Tax (LHOST). Chair Andrews provided an introduction to the Board and advised that information has been recently rec …",
+   "excerptTerm": "homestead option sales tax",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/08/mc06082026.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "butts",
    "placeName": "Butts County",
    "placeType": "county",
@@ -13486,6 +13759,31 @@
    "excerpt": "… er Price seconded. The motion carried 5-0-1, with Vice Chair Anglyn abstaining. REGULAR AGENDA IX. SPLOST A. Resolution authorizing the Chair to sign a Georgia Department of Transportation Local Main …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2548,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-06-02",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… s $38,772,141.57, utilizing $7,518,941.57 from reserves, and that major projects funded by the 2025 SPLOST include Courthouse renovations, Sheriff’s Office vehicles and body armor, ambulance remounts, and lighting fo …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/06/mr260602.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -13933,6 +14231,35 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-05-19",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "hotel motel tax",
+    "local option sales tax",
+    "millage",
+    "splost",
+    "tax digest"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2138&Inline=True",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2294&Inline=True",
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "monroe",
    "placeName": "Monroe County",
    "placeType": "county",
@@ -13976,6 +14303,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-05-19%20Department%20Head%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-05-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/06/mw260519-Budget-WS-II.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -14418,6 +14770,38 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-05-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "floating local option",
+    "flost",
+    "homestead option sales tax",
+    "lhost",
+    "local option sales tax",
+    "millage",
+    "referendum",
+    "tax rate"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/06/ps-20260507.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "glynn",
    "placeName": "Glynn County",
    "placeType": "county",
@@ -14561,6 +14945,31 @@
    "excerpt": "… ions. (Strategic Plan #3.3.2) (Presenter: Holly Lafontaine, Chief Strategy Officer)(Exhibit 6) Resolution 26-226 SPLOST A. Resolution approving a Budget Amendment to reallocate available SPLOST IV project funds to the Bill Gardner Park …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2515,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-05-05",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/05/mw260505-Budget-WS-I.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -15708,6 +16117,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-03-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… the amount of $1,121,426.40 and $1,038,102.40 and the state required 10% match ($103,810.24) from TSPLOST, the total project budget is $2,263,339.04 and that the remaining amount of $43,970.17 needed to fully fund t …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/04/mr260317.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "pickens",
    "placeName": "Pickens County",
    "placeType": "county",
@@ -15931,6 +16365,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-03-03%20Department%20Head%20Copy.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-03-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "homestead exemption",
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/03/mr260303.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -16293,6 +16754,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-02-09",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… mmissioner Clark and unanimously approved by the Board. Commissioner Norman made a motion to approve funding from 2022 SPLOST in the amount of $34,399.30 for the purchase of 4 Self-Contained Breathing Apparatuses for Salem Volunteer Fire Departm …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_141bb6802d804c0eae41fa501e53c5b3.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "walker",
    "placeName": "Walker County",
    "placeType": "county",
@@ -16511,6 +16997,31 @@
    "excerpt": "… xation (City of Warner Robins) – Commissioner Robinson 3. Annexation (City of Warner Robins) – Commissioner Robinson 4. FLOST IGA and Resolutions – Commissioner Robinson 5. Surplus Resolution – Commissioner Robinson 6. Public Hearing (Fluoridati …",
    "excerptTerm": "flost",
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-01-20%20Department%20Head's%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-01-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… he changes that she is recommending related to moving $330,ooo for Moultrie Park and Pine Mountain Valley Park to SPLOST 2025 along with the Radio System change order and that the original plan was to use funds for maintenance; that she …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/02/mr260120-Appeal-and-Regular.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -16953,72 +17464,6 @@
    "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1712&Inline=True",
    "followThrough": null,
    "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "walker",
-   "placeName": "Walker County",
-   "placeType": "county",
-   "fips": "13295",
-   "region": "Northwest Georgia",
-   "date": "2025-12-04",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://walkercoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2177,plainText=false)",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "3.",
-     "name": "Purchase Order 2026-00000564 for $30,952.00 to Stewart Signs for a Digital Message Board for the new Elections Office building (SPLOST 2020 Funds)",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "5.",
-     "name": "Purchase Order 2026-00000591 for $71,284.00 to Stowers CAT for the Walker County 911 UPS System Replacement (SPLOST)",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
    "minutesUrl": null,
    "minutesDraft": null
   }
