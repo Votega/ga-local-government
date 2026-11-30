@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T22:19:49Z",
+  "generatedAt": "2026-11-30T01:58:36Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -823,7 +823,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2025-12-04",
-    "lastMeeting": "2026-11-10"
+    "lastMeeting": "2026-11-17"
    },
    "links": {
     "base_url": "https://www.socialcirclega.gov/departments/mayor-and-council",
