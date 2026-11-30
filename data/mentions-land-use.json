@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-30T01:58:36Z",
+  "generatedAt": "2026-11-30T22:42:52Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "land-use",
-  "count": 823
+  "count": 827
  },
  "mentions": [
   {
@@ -254,7 +254,7 @@
    ],
    "excerpt": "… 4:00 PM • CALL TO ORDER • PUBLIC HEARING - PROPOSED REVISIONS 1. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-64 Class V Subdivision 2. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-65 Class VI …",
    "excerptTerm": "subdivision",
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4512,plainText=false)",
+   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4547,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -316,6 +316,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "walker",
+   "placeName": "Walker County",
+   "placeType": "county",
+   "fips": "13295",
+   "region": "Northwest Georgia",
+   "date": "2026-12-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "variance"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "variance"
+   ],
+   "excerpt": "… -Way Encroachment Ordinance. 14.2. Resolution R-079-26 To Adopt the 20277-2031 Walker County Joint Comprehensive Plan. 14.3. Resolution R-080-26 To Allow for the temporary sale of cigars. 14.4. Resolution R-081-26 to Approve the Is …",
+   "excerptTerm": "comprehensive plan",
+   "sourceUrl": "https://walkercoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5295,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "glynn",
    "placeName": "Glynn County",
    "placeType": "county",
@@ -336,6 +365,40 @@
    "excerpt": "… with no financial impact on the award. (L. Johnson) REPORT 4. FP-26-9 Majestic Oaks, Phase 2B Final Plat: Consider the subdivision approval of a 22.9-acre parcel to create a 43-lot residential subdivision, Majestic Oaks, Phase 2B, including acceptanc …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&event_id=680",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "forsyth",
+   "placeName": "Forsyth County",
+   "placeType": "county",
+   "fips": "13117",
+   "region": "Metro Atlanta",
+   "date": "2026-12-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "conditional use",
+    "rezon",
+    "subdivision",
+    "variance",
+    "warehouse"
+   ],
+   "tags": [
+    "development",
+    "rezoning",
+    "special-land-use",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5444,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -632,6 +695,37 @@
    "excerpt": "… ned by Kimberly Frank. Commission District #4. Z2026- Brownstone Equities, LLC – a request for a rezoning from R-LD 95/S2026-96 (residential low density) to C-G (general commercial) and a Special Use Perm …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7696,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "coweta",
+   "placeName": "Coweta County",
+   "placeType": "county",
+   "fips": "13077",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "development",
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3780,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -953,6 +1047,35 @@
    "excerptTerm": null,
    "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_11302026-578",
    "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "douglas",
+   "placeName": "Douglas County",
+   "placeType": "county",
+   "fips": "13097",
+   "region": "Metro Atlanta",
+   "date": "2026-11-30",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "public-comment",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7705,plainText=false)",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -26059,54 +26182,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "coweta",
-   "placeName": "Coweta County",
-   "placeType": "county",
-   "fips": "13077",
-   "region": "Metro Atlanta",
-   "date": "2026-05-05",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan"
-   ],
-   "tags": [
-    "comprehensive-plan"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3346,plainText=false)",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "4.",
-     "name": "Request Approval/Execution of a Letter to Transmit the Comprehensive Plan 2026-2046 to Three Rivers Regional Commission and Georgia Department of Community Affairs for Final Review",
-     "motions": [
-      {
-       "motion": "Execute",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "carroll",
    "placeName": "Carroll County",
    "placeType": "county",
@@ -29781,6 +29856,76 @@
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-01-20",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "warehouse"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": "… SC220001A00; Request to Rezone from Agricultural (AG) to Light Industrial (LI) to Allow for a Spec Warehouse. 2. SU-2025-010 - 862 Fairplay Dr, 870 Fairplay Dr, 890 Fairplay Dr, 895 Fairplay Dr, & 0 Fairpl …",
+   "excerptTerm": "warehouse",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2119&Inline=True",
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "VIII. 1.",
+     "name": "REZ-2025-016 - 862 Fairplay Dr, 870 Fairplay Dr, 890 Fairplay Dr, 895 Fairplay Dr, & 0 Fairplay Dr, Also Known as Tax Parcels SC210008, SC210007, SC210004, SC220001, & SC220001A00; Request to Rezone from Agricultural (AG) to Light Industrial (LI) to Allow for a Spec Warehouse.",
+     "motions": [
+      {
+       "motion": null,
+       "result": "failed",
+       "resultClass": "failed",
+       "resultText": "Denied",
+       "tally": null,
+       "yes": 4,
+       "no": 0,
+       "abstain": 0,
+       "absent": 1,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "VIII. 2.",
+     "name": "SU-2025-010 - 862 Fairplay Dr, 870 Fairplay Dr, 890 Fairplay Dr, 895 Fairplay Dr, & 0 Fairplay Dr, Also Known as Tax Parcels SC210008, SC210007, SC210004, SC220001, & SC220001A00; Request to Allow for a Spec Warehouse Under Light Industrial (LI) Zoning.",
+     "motions": [
+      {
+       "motion": null,
+       "result": "failed",
+       "resultClass": "failed",
+       "resultText": "Denied",
+       "tally": null,
+       "yes": 4,
+       "no": 0,
+       "abstain": 0,
+       "absent": 1,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2274&Inline=True",
    "minutesDraft": null
   },
   {
