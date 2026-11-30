@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-29T22:19:49Z",
+  "generatedAt": "2026-11-30T01:58:36Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "data-center",
-  "count": 182
+  "count": 188
  },
  "mentions": [
   {
@@ -975,6 +975,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.morgancountyga.gov/AgendaCenter/ViewFile/Agenda/_10202026-881",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-10-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… assembly, warehouse distribution centers, equipment storage, and flex space; that her biggest fear is that data centers are also consider under flex space; that she wants to know what the intended use of the identified areas; that …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/11/mr261020.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -2011,6 +2036,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-09-14",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_7f4b88bbde3a4b968b81febe76f3ea9d.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "chatham",
    "placeName": "Chatham County",
    "placeType": "county",
@@ -2536,6 +2586,32 @@
   },
   {
    "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-08-18",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center",
+    "hyperscale"
+   ],
+   "tags": [],
+   "excerpt": "… power; and that people want technology, not surveillance infrastructure. B. Jacqueline Moyer - Moratorium on Hyperscale Data Centers. Jacqueline Moyer appeared before the Board and stated that two weeks ago she requested a …",
+   "excerptTerm": "hyperscale",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/09/mr260818.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "douglas",
    "placeName": "Douglas County",
    "placeType": "county",
@@ -2870,6 +2946,32 @@
    "excerpt": "… missioner Park, to approve the FY27 contract with GA Food Services. Motion passed unanimously. TEMPORARY MORATORIUM OF DATA CENTERS Planning Department Director Chuck Jarrell stated that the Planning Office has received several inquiries regarding d …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.morgancountyga.gov/AgendaCenter/ViewFile/Agenda/_08042026-869",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-08-04",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center",
+    "hyperscale"
+   ],
+   "tags": [],
+   "excerpt": "… ews closed the Public Hearing at 6:42 p.m. 5. APPEARANCE OF CITIZENS. A. Jacqueline Moyer - Moratorium on Hyperscale Data Centers. Jacqueline Moyer appeared before the Board and stated that she started the “Keep Rural Ha …",
+   "excerptTerm": "hyperscale",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/08/mr260804.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -3569,6 +3671,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-06-23",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Offic …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2144&Inline=True",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2302&Inline=True",
+   "minutesDraft": true
+  },
+  {
+   "topic": "data-center",
    "placeId": "paulding",
    "placeName": "Paulding County",
    "placeType": "county",
@@ -4161,6 +4288,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "socialcircle",
+   "placeName": "City of Social Circle",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-05-19",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… r Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Off …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2138&Inline=True",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2294&Inline=True",
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "gordon",
    "placeName": "Gordon County",
    "placeType": "county",
@@ -4338,6 +4490,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-05-05",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… to cover one bad decision with another; that a member of the Board stated tot the public that there is a data center coming to Harris County; that the only place is down the road from the development that w …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/05/mr260505.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "ben-hill",
    "placeName": "Ben Hill County",
    "placeType": "county",
@@ -4410,147 +4587,6 @@
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "socialcircle",
-   "placeName": "City of Social Circle",
-   "placeType": "city",
-   "fips": null,
-   "region": "Metro Atlanta",
-   "date": "2026-04-21",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… r Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Off …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2132&Inline=True",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "VIII. 1.",
-     "name": "ANX-2026-001 - Request for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Official Code of Georgia Section 36-36-20 ET SEQ,…",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "VIII. 3.",
-     "name": "REZ-2026-003 - Request to Rezone from Rural Estate with Watershed Protection Overlay (A1 WP2), as Currently Zoned by Walton County, to Light Industrial (LI) to Allow for a Data Center at 1402 Roy Malcom Road; C1480001.",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "VIII. 4.",
-     "name": "SU-2026-001 - Request for Special Use to Allow a Data Center Under Light Industrial (LI) Zoning at 1402 Roy Malcom Road; C1480001.",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "completed",
-       "resultText": "Completed",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      },
-      {
-       "motion": null,
-       "result": "passed",
-       "resultClass": "adopted",
-       "resultText": "Adopted",
-       "tally": null,
-       "yes": 3,
-       "no": 0,
-       "abstain": 0,
-       "absent": 1,
-       "next": null,
-       "textDisagrees": false
-      },
-      {
-       "motion": null,
-       "result": "passed",
-       "resultClass": "adopted",
-       "resultText": "Adopted",
-       "tally": null,
-       "yes": 3,
-       "no": 0,
-       "abstain": 0,
-       "absent": 1,
-       "next": null,
-       "textDisagrees": false
-      },
-      {
-       "motion": null,
-       "result": "passed",
-       "resultClass": "adopted",
-       "resultText": "Adopted",
-       "tally": null,
-       "yes": 3,
-       "no": 0,
-       "abstain": 0,
-       "absent": 1,
-       "next": null,
-       "textDisagrees": false
-      },
-      {
-       "motion": null,
-       "result": "passed",
-       "resultClass": "adopted",
-       "resultText": "Adopted",
-       "tally": [
-        3,
-        0
-       ],
-       "yes": 3,
-       "no": 0,
-       "abstain": 1,
-       "absent": 1,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2291&Inline=True",
-   "minutesDraft": true
   },
   {
    "topic": "data-center",
@@ -4659,8 +4695,8 @@
    "placeType": "city",
    "fips": null,
    "region": "Metro Atlanta",
-   "date": "2026-04-06",
-   "body": "Planning Commission",
+   "date": "2026-04-02",
+   "body": "City Council",
    "confidence": "high",
    "context": "agenda-action",
    "sourceType": "ocr",
@@ -4669,73 +4705,53 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "… for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Offici …",
+   "excerpt": "… 1. ANX-2026-001. Request to Annex Tax Parcel C1480001 +/- 123.36 Acres as Part of a Proposed Data Center Development. 1402 Roy Malcom Road. 2. FLUM-2026-001. Request to Amend the Future Land Use Map to Designate T …",
    "excerptTerm": "data center",
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2133&Inline=True",
+   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2131&Inline=True",
    "followThrough": "recorded",
    "outcomes": [
     {
      "reference": null,
-     "outline": "II. 1.",
-     "name": "ANX-2026-001 - Request for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Official Code of Georgia Section 36-36-20 ET SEQ,…",
+     "outline": "IV. 1.",
+     "name": "ANX-2026-001. Request to Annex Tax Parcel C1480001 +/- 123.36 Acres as Part of a Proposed Data Center Development. 1402 Roy Malcom Road.",
      "motions": [
       {
        "motion": null,
        "result": null,
-       "resultClass": "scheduled",
-       "resultText": "Scheduled for",
+       "resultClass": "completed",
+       "resultText": "Completed",
        "tally": null,
        "yes": 0,
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "4/21/2026 6:30 PM",
+       "next": null,
        "textDisagrees": false
       }
      ]
     },
     {
      "reference": null,
-     "outline": "II. 3.",
-     "name": "REZ-2026-003 - Request to Rezone from Rural Estate with Watershed Protection Overlay (A1 WP2), as Currently Zoned by Walton County, to Light Industrial (LI) to Allow for a Data Center at 1402 Roy Malcom Road; C1480001.",
+     "outline": "IV. 4.",
+     "name": "SU-2026-001. Request for Special Use Permit to Allow a Data Center Under Light Industrial (LI) Zoning. Tax Parcel C1480001. 1402 Roy Malcom Road.",
      "motions": [
       {
        "motion": null,
        "result": null,
-       "resultClass": "scheduled",
-       "resultText": "Scheduled for",
+       "resultClass": "completed",
+       "resultText": "Completed",
        "tally": null,
        "yes": 0,
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "4/21/2026 6:30 PM",
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "II. 4.",
-     "name": "SU-2026-001 - Request for Special Use to Allow a Data Center Under Light Industrial (LI) Zoning at 1402 Roy Malcom Road; C1480001.",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "scheduled",
-       "resultText": "Scheduled for",
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": "4/21/2026 6:30 PM",
+       "next": null,
        "textDisagrees": false
       }
      ]
     }
    ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2287&Inline=True",
+   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2286&Inline=True",
    "minutesDraft": true
   },
   {
@@ -4762,92 +4778,6 @@
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "socialcircle",
-   "placeName": "City of Social Circle",
-   "placeType": "city",
-   "fips": null,
-   "region": "Metro Atlanta",
-   "date": "2026-03-24",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Offici …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=2126&Inline=True",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "IV. a.",
-     "name": "ANX-2026-001 - Request for Annexation of Tax Parcel C1480001 +/- 123.36 Acres into the City of Social Circle, as Part of a Proposed Data Center Development, Under Light Industrial (LI) Zoning. Application is Being Made Under the Provisions of the Official Code of Georgia Section 36-36-20 ET SEQ,…",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "tabled",
-       "resultText": "Tabled",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 2,
-       "next": "4/6/2026 6:00 PM",
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "IV. c.",
-     "name": "REZ-2026-003 - Request to Rezone from Rural Estate with Watershed Protection Overlay (A1 WP2), as Currently Zoned by Walton County, to Light Industrial (LI) to Allow for a Data Center at 1402 Roy Malcom Road; C1480001.",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "tabled",
-       "resultText": "Tabled",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 2,
-       "next": "4/6/2026 6:00 PM",
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "IV. d.",
-     "name": "SU-2026-001 - Request for Special Use to Allow a Data Center Under Light Industrial (LI) Zoning at 1402 Roy Malcom Road; C1480001.",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "tabled",
-       "resultText": "Tabled",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 2,
-       "next": "4/6/2026 6:00 PM",
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2285&Inline=True",
-   "minutesDraft": true
   },
   {
    "topic": "data-center",
@@ -4970,6 +4900,31 @@
    "excerpt": "… laim to Insurance Proceeds-Jeff Thompson Jonathan Shaw D. Public Hearing-Data Center Ordinance Amendment Kelsey Fortner E. Public Hearing-Hwy 74 …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.monroecoga.org/wp-content/uploads/2026/02/A-3-3-2026-Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-03-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/03/mr260303.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
