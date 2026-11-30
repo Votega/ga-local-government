@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-30T01:58:36Z",
+  "generatedAt": "2026-11-30T22:42:52Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 73
@@ -238,7 +238,7 @@
     "alpr": 1,
     "data-center": 1,
     "land-use": 10,
-    "local-taxes": 9
+    "local-taxes": 8
    },
    "lastActivity": "2026-12-10"
   },
@@ -300,11 +300,11 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "data-center": 4,
+    "data-center": 5,
     "land-use": 18,
     "local-taxes": 5
    },
-   "lastActivity": "2026-11-19"
+   "lastActivity": "2026-12-01"
   },
   {
    "placeId": "dalton",
@@ -349,8 +349,8 @@
    "topics": {
     "alpr": 2,
     "data-center": 2,
-    "land-use": 14,
-    "local-taxes": 17
+    "land-use": 15,
+    "local-taxes": 16
    },
    "lastActivity": "2026-12-01"
   },
@@ -399,10 +399,10 @@
    "region": "Metro Atlanta",
    "topics": {
     "alpr": 2,
-    "land-use": 21,
-    "local-taxes": 16
+    "land-use": 22,
+    "local-taxes": 15
    },
-   "lastActivity": "2026-11-24"
+   "lastActivity": "2026-12-03"
   },
   {
    "placeId": "fort-oglethorpe",
@@ -766,8 +766,8 @@
    "type": "city",
    "region": "Metro Atlanta",
    "topics": {
-    "data-center": 3,
-    "land-use": 12,
+    "data-center": 4,
+    "land-use": 13,
     "local-taxes": 5
    },
    "lastActivity": "2026-11-17"
@@ -847,10 +847,10 @@
    "region": "Northwest Georgia",
    "topics": {
     "data-center": 3,
-    "land-use": 11,
-    "local-taxes": 8
+    "land-use": 12,
+    "local-taxes": 9
    },
-   "lastActivity": "2026-11-05"
+   "lastActivity": "2026-12-03"
   },
   {
    "placeId": "walton",
