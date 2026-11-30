@@ -25,9 +25,9 @@ identically; when a file was last written is in this repo's git history.
 | Topic | Mentions | Jurisdictions |
 | --- | --- | --- |
 | ALPR / surveillance | 84 | 32 |
-| Data centers | 188 | 43 |
-| Land use | 823 | 69 |
-| Local taxes & referenda | 604 | 69 |
+| Data centers | 190 | 43 |
+| Land use | 827 | 69 |
+| Local taxes & referenda | 602 | 69 |
 
 ## ALPR vendors named
 
