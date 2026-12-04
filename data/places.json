@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-30T22:42:52Z",
+  "generatedAt": "2026-12-04T08:13:07Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -338,7 +338,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2026-08-04",
-    "lastMeeting": "2026-11-17"
+    "lastMeeting": "2026-12-01"
    },
    "links": {
     "agendas_url": "https://bullochcoga.portal.civicclerk.com/"
@@ -415,8 +415,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-03",
-    "lastMeeting": "2026-11-17"
+    "firstMeeting": "2024-12-05",
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "base_url": "https://ga-carrollcounty.civicplus.com/182/Board-of-Commissioners",
@@ -521,7 +521,7 @@
    "platform": "iqm2",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-01",
+    "firstMeeting": "2026-01-12",
     "lastMeeting": "2026-11-24"
    },
    "links": {
@@ -985,7 +985,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-04",
-    "lastMeeting": "2026-11-20"
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "agendas_url": "https://cowetacoga.portal.civicclerk.com/"
@@ -1036,8 +1036,8 @@
    "platform": "legistar",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-02",
-    "lastMeeting": "2026-11-19"
+    "firstMeeting": "2025-12-03",
+    "lastMeeting": "2026-12-03"
    },
    "links": {},
    "schedule": [
@@ -1086,8 +1086,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-02",
-    "lastMeeting": "2026-11-30"
+    "firstMeeting": "2024-12-16",
+    "lastMeeting": "2026-12-01"
    },
    "links": {
     "base_url": "https://www.douglascountyga.gov/323/Board-of-Commissioners"
@@ -1190,7 +1190,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-05",
-    "lastMeeting": "2026-11-24"
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "base_url": "https://www.forsythco.com/government/",
@@ -1218,7 +1218,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2025-12-03",
-    "lastMeeting": "2026-11-18"
+    "lastMeeting": "2026-12-02"
    },
    "links": {},
    "schedule": [
@@ -1504,8 +1504,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-02",
-    "lastMeeting": "2026-11-19"
+    "firstMeeting": "2024-12-05",
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "agendas_url": "https://jacksoncoga.portal.civicclerk.com/"
@@ -1640,8 +1640,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-03",
-    "lastMeeting": "2026-11-24"
+    "firstMeeting": "2024-12-17",
+    "lastMeeting": "2026-12-01"
    },
    "links": {
     "agendas_url": "https://lumpkincoga.portal.civicclerk.com/"
@@ -1665,8 +1665,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-03",
-    "lastMeeting": "2026-11-17"
+    "firstMeeting": "2024-12-05",
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "agendas_url": "https://maconbibbcoga.portal.civicclerk.com/"
@@ -2125,7 +2125,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-19",
-    "lastMeeting": "2026-11-19"
+    "lastMeeting": "2026-12-03"
    },
    "links": {
     "base_url": "https://www.walkercountyga.gov/",
