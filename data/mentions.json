@@ -1,9 +1,9 @@
 {
  "metadata": {
-  "generatedAt": "2026-11-30T22:42:52Z",
+  "generatedAt": "2026-12-04T08:13:07Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
-  "count": 1703
+  "count": 1694
  },
  "mentions": [
   {
@@ -56,6 +56,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4499&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "alpr",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [
+    "Flock Safety"
+   ],
+   "matchedTerms": [
+    "flock"
+   ],
+   "tags": [],
+   "excerpt": "… Atkinson/Ferguson $26,373.71 Sheriff's Office Renewal of Flock Safety Falcon and Advance 3300 100 …",
+   "excerptTerm": "flock",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Packet-0fd20e5f0b134420abc91ca49ab5822c.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -249,7 +276,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Public Safety & Legal Administration Committee (11/23/2026 1:00 PM)",
+       "next": "Public Safety & Legal Administration Committee (11/23/2026 2:00 PM)",
        "textDisagrees": false
       }
      ]
@@ -393,32 +420,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://fortogov.com/wp-content/uploads/2020/07/26-AGENDA-Preliminary-November-9.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "alpr",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-11-06",
-   "body": "Board of Commissioners",
-   "confidence": "medium",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "axon enterprise",
-    "surveillance camera"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1750&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -1733,32 +1734,6 @@
   },
   {
    "topic": "alpr",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "dash cam",
-    "dashcam"
-   ],
-   "tags": [],
-   "excerpt": "… hnology Product Solutions and Related Services (Cooperative Agreement No. 23-6692-01). For use by Fire Rescue to obtain dashcam equipment through the competitively let County / Omnia contract for the purchase of dashcam equipment, related accessor …",
-   "excerptTerm": "dashcam",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4482&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "alpr",
    "placeId": "paulding",
    "placeName": "Paulding County",
    "placeType": "county",
@@ -2178,31 +2153,6 @@
   },
   {
    "topic": "alpr",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-03-13",
-   "body": "Board of Commissioners",
-   "confidence": "medium",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "axon enterprise"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1732&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "alpr",
    "placeId": "fort-oglethorpe",
    "placeName": "City of Fort Oglethorpe",
    "placeType": "city",
@@ -2254,33 +2204,6 @@
   },
   {
    "topic": "alpr",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-01-09",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [
-    "Flock Safety"
-   ],
-   "matchedTerms": [
-    "flock"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1727&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "alpr",
    "placeId": "baker",
    "placeName": "Baker County",
    "placeType": "county",
@@ -2301,6 +2224,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.bakercountyga.com/_files/ugd/551ef8_cbc6e6b5b5c94590b8ab27ce0c73d26e.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "alpr",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2025-12-19",
+   "body": "Board of Commissioners",
+   "confidence": "medium",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "axon enterprise"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1725&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -2335,6 +2283,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "muscogee",
+   "placeName": "Columbus-Muscogee County",
+   "placeType": "consolidated",
+   "fips": "13215",
+   "region": "West Georgia",
+   "date": "2026-12-08",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… orhood. 4. Mr. Tony Johnson, Re: Neighborhood Storefront Responsibility Ordinance Support. 5. Mr. Paul Olson, Re: Data Centers. 6. Mr. Howard Turner, Re: Open Records Request Process. 7. Mr. Gregory Foster, representing Chatham Woods Neigh …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-80714d952978451bb972151e676e3bbc.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "cobb",
    "placeName": "Cobb County",
    "placeType": "county",
@@ -2353,6 +2326,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10375,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Packet-0fd20e5f0b134420abc91ca49ab5822c.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -2403,8 +2401,29 @@
    "excerpt": "… pproval/Execution of a Resolution to Extend the Moratorium Regarding Acceptance of New Applications Associated with Data Centers 20. Request Approval to Waive Fees at the Landfill as Requested by the Daughters of the American Revolution 21. …",
    "excerptTerm": "data center",
    "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3780,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "19.",
+     "name": "Request Approval/Execution of a Resolution to Extend the Moratorium Regarding Acceptance of New Applications Associated with Data Centers",
+     "motions": [
+      {
+       "motion": "Execute",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -2427,7 +2446,7 @@
    "tags": [],
    "excerpt": "… Commissioner Carraway 1. (I2b1) Resolution Number 26-30 Halting the Acceptance of New Data Center Zoning Applications. Authorizing Staff to Initiate an Amendment to Chapter 90 Zoning …",
    "excerptTerm": "data center",
-   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13973,plainText=false)",
+   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13977,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -4412,31 +4431,6 @@
   },
   {
    "topic": "data-center",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-09-11",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… §3-102, of the Chatham County Code imposing a temporary moratorium on development related to large scale data centers with an electrical capacity of 10 Megawatts or greater and prohibiting the conversion of warehouses …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1748&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
    "placeId": "toombs",
    "placeName": "Toombs County",
    "placeType": "county",
@@ -4630,6 +4624,31 @@
    "excerpt": "… Council Member Henderson, seconded by Council Member Davis to approve the revocation of the current moratorium for Data Centers which was set to remain in effect through October 20, 2026, now that the related ordinance has been adopted. …",
    "excerptTerm": "data center",
    "sourceUrl": "https://cityofcovington.org/ckeditorfiles/files/2026_CityCouncil_0901_Minutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-08-28",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… §3-102, of the Chatham County Code imposing a temporary moratorium on development related to large scale data centers with an electrical capacity of 10 Megawatts or greater and prohibiting the conversion of warehouses …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1746&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -5726,31 +5745,6 @@
   },
   {
    "topic": "data-center",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… trict(s): All Commission Districts A Resolution Requiring an Independent, Third-Party Health and Environmental Study of Data Centers and Their Possible Impact on DeKalb County and Board of Commissioners Review of the Study Before DeKalb County’s Data …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4482&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
    "placeId": "coweta",
    "placeName": "Coweta County",
    "placeType": "county",
@@ -5915,31 +5909,6 @@
    "excerpt": "… lating to Anaerobic Digestion Facilities and to adopt resolution extending a temporary moratorium relating to Data Centers. XII.​ Public Participation 1.​ Glen Bressler 2.​ Kevin Bradshaw XIII.​ Adjourn …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_07072026-1104",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… The Administration And Planning Department To Update The Recommended Substitute For Text Amendment 2025-0972 Regarding Data Center Regulations. Resolution",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4480&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -6916,31 +6885,6 @@
   },
   {
    "topic": "data-center",
-   "placeId": "polk",
-   "placeName": "Polk County",
-   "placeType": "county",
-   "fips": "13233",
-   "region": "Northwest Georgia",
-   "date": "2026-04-28",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… f CN and I-2. The proposed text amendment addresses zoning only and does not regulate anything else regarding data centers (i.e. power, water, etc…). (04/28/26 – Regular Meeting) Chairman Thaxton called for a Motion. Motion was made b …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Minutes%20of%20April%2028,%202026.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
    "placeId": "union",
    "placeName": "Union County",
    "placeType": "county",
@@ -7276,6 +7220,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/03/mr260303.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-03-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5415_Approved%20Minutes-%20March%203-%202026-%20Regular%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -7675,6 +7644,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "cherokee",
+   "placeName": "Cherokee County",
+   "placeType": "county",
+   "fips": "13057",
+   "region": "Metro Atlanta",
+   "date": "2026-12-10",
+   "body": "Zoning Board of Appeals",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… ppeals Meeting Minutes 2. ZONING CASES 2.1 Case #26-10-048V James and Ella Edge (BOC Dist. 4) Applicant is requesting a variance to Article 10, Table 10.1 to allow a 29-foot encroachment into a 30-foot undisturbed zoning buffer. 2.2 Case #26-11-055 …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1208",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "carroll",
    "placeName": "Carroll County",
    "placeType": "county",
@@ -7722,6 +7718,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10369,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "muscogee",
+   "placeName": "Columbus-Muscogee County",
+   "placeType": "consolidated",
+   "fips": "13215",
+   "region": "West Georgia",
+   "date": "2026-12-08",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "multifamily"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/columga-pubu/MEET-Agenda-80714d952978451bb972151e676e3bbc.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -7784,6 +7807,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "carroll",
+   "placeName": "Carroll County",
+   "placeType": "county",
+   "fips": "13045",
+   "region": "West Georgia",
+   "date": "2026-12-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "public-comment",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "conditional use",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://carrollcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3050,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "cobb",
    "placeName": "Cobb County",
    "placeType": "county",
@@ -7833,34 +7887,7 @@
    "excerpt": "… -Way Encroachment Ordinance. 14.2. Resolution R-079-26 To Adopt the 20277-2031 Walker County Joint Comprehensive Plan. 14.3. Resolution R-080-26 To Allow for the temporary sale of cigars. 14.4. Resolution R-081-26 to Approve the Is …",
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://walkercoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5295,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "glynn",
-   "placeName": "Glynn County",
-   "placeType": "county",
-   "fips": "13127",
-   "region": "Coastal Georgia",
-   "date": "2026-12-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "granicus",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… with no financial impact on the award. (L. Johnson) REPORT 4. FP-26-9 Majestic Oaks, Phase 2B Final Plat: Consider the subdivision approval of a 22.9-acre parcel to create a 43-lot residential subdivision, Majestic Oaks, Phase 2B, including acceptanc …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&event_id=680",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -7893,7 +7920,34 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5444,plainText=false)",
+   "sourceUrl": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5449,plainText=false)",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "dekalb",
+   "placeName": "DeKalb County",
+   "placeType": "county",
+   "fips": "13089",
+   "region": "Metro Atlanta",
+   "date": "2026-12-03",
+   "body": "PWI-Public Works & Infrastructure Committee",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "legistar",
+   "vendors": [],
+   "matchedTerms": [
+    "warehouse"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": "… obtain various material-handling units, including forklifts and narrow aisle equipment, for use at treatment plants and warehouse. Awarded to HD Hyundai Construction Equipment North America, Inc. Amount Not To Exceed: $600,000.00. Resolution",
+   "excerptTerm": "warehouse",
+   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4703&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -7988,6 +8042,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "bartow",
+   "placeName": "Bartow County",
+   "placeType": "county",
+   "fips": "13015",
+   "region": "Metro Atlanta",
+   "date": "2026-12-02",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.bartowcountyga.gov/CommissionerOffice/AGENDA.PUBLIC_MEETING_12-2-2026%20(WEBSITE%20VERSION).pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "walton",
    "placeName": "Walton County",
    "placeType": "county",
@@ -8009,7 +8090,7 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-0fd20e5f0b134420abc91ca49ab5822c.pdf",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Packet-0fd20e5f0b134420abc91ca49ab5822c.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8034,9 +8115,9 @@
    "tags": [
     "special-land-use"
    ],
-   "excerpt": "… Regular Meeting and Executive Session of November 03, 2026. NEW BUSINESS 1. SU26-08: Request from Russell Ergle for a special-use permit for property located on Bollen Road, Rockmart (Parcel # 051-078B). Planning Commission recommended approval. …",
+   "excerpt": "… ession of November 03, 2026. Approved. [Vote: unanimous] NEW BUSINESS 1. SU26-08: Request from Russell Ergle for a special-use permit for property located on Bollen Road, Rockmart (Parcel # 051-078B). Planning Commission recommended approval. …",
    "excerptTerm": "special-use",
-   "sourceUrl": "https://www.polkga.org/Documents/Government/Board%20of%20Commissioners/Regular%20Meeting%20Agenda%20December%2001,%202026.pdf",
+   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Board%20Actions%20December%2001,%202026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8063,7 +8144,7 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4340,plainText=false)",
+   "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4344,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8162,7 +8243,7 @@
    ],
    "excerpt": "… IC HEARING) Hecht Walker Jordan, PC of Stockbridge, GA requests an amendment to the Comprehensive Plan for property located at 3485 Highway 155 South in Land Lots 174 & 179 of the 2nd District. The proper …",
    "excerptTerm": "comprehensive plan",
-   "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2716,plainText=false)",
+   "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2720,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8190,7 +8271,36 @@
    "excerpt": "… ned by Kimberly Frank. Commission District #4. Z2026- Brownstone Equities, LLC – a request for a rezoning from R-LD 95/S2026-96 (residential low density) to C-G (general commercial) and a Special Use Perm …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7696,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "douglas",
+   "placeName": "Douglas County",
+   "placeType": "county",
+   "fips": "13097",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning"
+   ],
+   "excerpt": "… ending final legal review. 12. Approval of the staff recommendation to raise no formal objection to the request for annexation and rezoning from the City of Austell for property located on Old Alabama Road (parcel ID 02551820004). The parcel …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7715,plainText=false)",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -8221,8 +8331,188 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3780,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "7.",
+     "name": "Continuation of a Public Hearing Regarding Potential Rezoning of Lots 34, 35, and 36 Located at 2112 Highway 34 East, Newnan in the Eastwood Estates Development Associated with Condition # 14 of Previous Petition # 014-20 Filed by Dr. Angampally Rajeev - District 4",
+     "motions": [
+      {
+       "motion": "Close Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      },
+      {
+       "motion": "Reopen and",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "8.",
+     "name": "Public Hearing Regarding Petition # REZ 26-11 Filed By Greentop Road Self Storage (Karl Franzen, Zenco Development, Inc.) Requesting to Rezone Property Located at Greentop Road and U.S. Hwy 29, Newnan - District 3",
+     "motions": [
+      {
+       "motion": "Close the Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      },
+      {
+       "motion": "Deny",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 4,
+       "no": 1,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "9.",
+     "name": "Public Hearing Regarding Petition # VAR 26-18 Filed by Greentop Road Self Storage (Karl Franzen, Zenco Development, Inc.) Requesting a Buffer Encroachment Variance for Property Located at Greentop Road and U.S. Hwy 29, Newnan - District 3",
+     "motions": [
+      {
+       "motion": "Close the Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      },
+      {
+       "motion": "Deny",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "10.",
+     "name": "Public Hearing Regarding Petition # REZ 26-12 Filed By Greentop Road Self Storage (Karl Franzen, Zenco Development, Inc.) Requesting to Rezone Property Located off Greentop Road, Newnan - District 3",
+     "motions": [
+      {
+       "motion": "Approve Withdrawal",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "11.",
+     "name": "Public Hearing Regarding Petition # VAR 26-19 Filed by Greentop Road Self Storage (Karl Franzen, Zenco Development, Inc) Requesting a Buffer Variance for Property Located off Greentop Road, Newnan - District 3",
+     "motions": [
+      {
+       "motion": "Approve Withdrawal",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "12.",
+     "name": "Request Acceptance of Roadways and Deed of Open Space Restriction Associated with Ellerbe Subdivision, Phase 2 - District 3",
+     "motions": [
+      {
+       "motion": "Execute and Accept",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "13.",
+     "name": "Request Acceptance of Roadways and Deed of Open Space Restriction Associated with Longbow Subdivision - District 1",
+     "motions": [
+      {
+       "motion": "Execute and Accept",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -8253,7 +8543,7 @@
    ],
    "excerpt": "… ry Use of the Code of Ordinances - First Reading 10. (I2a10) Ordinance Number 26-04 Amending Chapter 74 Subdivision Sections 74-36 Generally, 74-37 Preliminary Plat, 74-39 Final Plat of Record and 74-118 …",
    "excerptTerm": "subdivision",
-   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13973,plainText=false)",
+   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13977,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8286,6 +8576,37 @@
    "excerpt": "… COBB COUNTY PLANNING COMMISSION ZONING HEARING CONSENT AGENDA December 1, 2026 Rezoning Cases Z-54 KIRKWOOD PRESBYTERIAN CHURCH, INC. (Kirkwood Presbyterian Church, Inc., Owner) reques …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10371,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "clayton",
+   "placeName": "Clayton County",
+   "placeType": "county",
+   "fips": "13063",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "conditional use",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": "… lution 2026-281, a resolution of the Board of Commissioners withdrawing its objection to the notice of certain proposed annexations and rezoning requests submitted by the City of Hampton, authorizing the county to provide an official response, author …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://claytoncountyga.primegov.com/Public/CompiledDocument?meetingTemplateId=5460&compileOutputType=1",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8326,37 +8647,6 @@
    "fips": "13057",
    "region": "Metro Atlanta",
    "date": "2026-12-01",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "granicus",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon",
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": "… 26.621 +/- acres of property from AG (General Agriculture) to R-40 (Single Family Residential) for a 25-lot residential subdivision. 2.3 Case #26-12-049 Angel Quintano for 6843 Investments, LLC (BOC Dist. 1) Applicant is pursuing a rezoning from GC to …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1140",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "cherokee",
-   "placeName": "Cherokee County",
-   "placeType": "county",
-   "fips": "13057",
-   "region": "Metro Atlanta",
-   "date": "2026-12-01",
    "body": "Board of Commissioners",
    "confidence": "high",
    "context": "agenda-action",
@@ -8370,7 +8660,7 @@
    ],
    "excerpt": "… s meeting, per the applicant's written request for postponement under Sec. 18.3-5(A)(11)(g). 10.2 City of Holly Springs Annexation - Marble Quarry Road. Consider annexation request from the City of Holly Springs for 31.12 +/- acres along Marble Quarr …",
    "excerptTerm": "annexation",
-   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1120",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&clip_id=1647",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8397,7 +8687,7 @@
    ],
    "excerpt": "… 1 9. Old Business 10. New Business 10.1 Proposed Approval of Deannexation Resolution for property of Neal and Cathy Brown from City of Ft. Oglethorpe - (Chad Young, County Attorney) …",
    "excerptTerm": "annexation",
-   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&event_id=271",
+   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&clip_id=268",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -8455,7 +8745,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3784,plainText=false)",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -8485,7 +8775,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3786,plainText=false)",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -9291,6 +9581,33 @@
    ],
    "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4178&Inline=True",
    "minutesDraft": true
+  },
+  {
+   "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-11-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… ce $2,000,000 to increase Transfer Out to the Sewer Fund. 3. Request Board consideration for a variance from the County Noise Control ordinance in connection with an outdoor community event with a live DJ and …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1753&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
   },
   {
    "topic": "land-use",
@@ -10917,7 +11234,7 @@
     {
      "reference": "26-O-1479",
      "outline": null,
-     "name": "****AN ORDINANCE BY COUNCILMEMBER BYRON D. AMOS AS SUBSTITUTED BY FINANCE/EXECUTIVE COMMITTEE TO AMEND CHAPTER 14, (AMUSEMENTS AND ENTERTAINMENTS), ARTICLE V TO ENACT ORDINANCES AUTHORIZED BY STATE LAW AT OCGA SEC. 50-27-86 RELATED TO THE OPERATION OF BONA FIDE COIN OPERATED AMUSEMENT MACHINES…",
+     "name": "AN ORDINANCE BY COUNCILMEMBER BYRON D. AMOS AS SUBSTITUTED BY FINANCE/EXECUTIVE COMMITTEE TO AMEND CHAPTER 14, (AMUSEMENTS AND ENTERTAINMENTS), ARTICLE V TO ENACT ORDINANCES AUTHORIZED BY STATE LAW AT OCGA SEC. 50-27-86 RELATED TO THE OPERATION OF BONA FIDE COIN OPERATED AMUSEMENT MACHINES (COAMS);…",
      "motions": [
       {
        "motion": null,
@@ -10932,7 +11249,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 2,
-       "next": "Atlanta City Council",
+       "next": null,
        "textDisagrees": false
       }
      ]
@@ -10941,29 +11258,6 @@
      "reference": "26-O-1664",
      "outline": null,
      "name": "AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 432 INMAN STREET SW FROM THE MLSF (MEDIUM LOT SINGLE FAMILY) DEVELOPMENT PATTERN DESIGNATION TO THE LDMU…",
-     "motions": [
-      {
-       "motion": null,
-       "result": null,
-       "resultClass": "referred",
-       "resultText": "Referred to committee",
-       "tally": [
-        13,
-        0
-       ],
-       "yes": 13,
-       "no": 0,
-       "abstain": 0,
-       "absent": 2,
-       "next": "Community Development/Human Services Committee (11/24/2026 1:30 PM)",
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": "26-O-1666",
-     "outline": null,
-     "name": "AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 661 AND 669 DILL AVENUE, SW FROM THE MLSF (MEDIUM LOT SINGLE FAMILY) DEVELOPMENT PATTERN DESIGNATION TO THE…",
      "motions": [
       {
        "motion": null,
@@ -11109,7 +11403,7 @@
     {
      "reference": "26-O-1567",
      "outline": null,
-     "name": "****AN ORDINANCE BY COUNCILMEMBERS ANDREA L. BOONE, LILIANA BAKHTIARI, THOMAS WORTHY, JASON H. WINSTON, WAYNE MARTIN, ANTONIO LEWIS, MATT WESTMORELAND, ESHÉ COLLINS, AND MICHAEL JULIAN BOND TO AMEND CHAPTER 10 (ALCOHOLIC BEVERAGES), ARTICLE II (DEALERS AND MANUFACTURERS), DIVISION 2 (LICENSE),…",
+     "name": "AN ORDINANCE BY COUNCILMEMBERS ANDREA L. BOONE, LILIANA BAKHTIARI, THOMAS WORTHY, JASON H. WINSTON, WAYNE MARTIN, ANTONIO LEWIS, MATT WESTMORELAND, ESHÉ COLLINS, AND MICHAEL JULIAN BOND TO AMEND CHAPTER 10 (ALCOHOLIC BEVERAGES), ARTICLE II (DEALERS AND MANUFACTURERS), DIVISION 2 (LICENSE),…",
      "motions": [
       {
        "motion": null,
@@ -11121,7 +11415,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Finance/Executive Committee (11/24/2026 1:30 PM)",
+       "next": "Finance/Executive Committee (11/24/2026 2:00 PM)",
        "textDisagrees": false
       }
      ]
@@ -11141,7 +11435,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Finance/Executive Committee (11/24/2026 1:30 PM)",
+       "next": "Finance/Executive Committee (11/24/2026 2:00 PM)",
        "textDisagrees": false
       }
      ]
@@ -11184,7 +11478,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 3,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11207,7 +11501,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 3,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11230,7 +11524,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 3,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11253,7 +11547,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 3,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11276,7 +11570,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 3,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11296,7 +11590,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Zoning Committee (11/23/2026 11:00 AM)",
+       "next": "Zoning Committee (11/23/2026 10:00 AM)",
        "textDisagrees": false
       }
      ]
@@ -11316,7 +11610,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Community Development/Human Services Committee (11/24/2026 1:30 PM)",
+       "next": "Community Development/Human Services Committee (11/24/2026 11:30 PM)",
        "textDisagrees": false
       }
      ]
@@ -15895,33 +16189,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-10-16",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan"
-   ],
-   "tags": [
-    "comprehensive-plan"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1747&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "glynn",
    "placeName": "Glynn County",
    "placeType": "county",
@@ -19290,38 +19557,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "hall",
-   "placeName": "Hall County",
-   "placeType": "county",
-   "fips": "13139",
-   "region": "Northeast Georgia",
-   "date": "2026-09-22",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "mixed use",
-    "rezon",
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-353-vm-20260922142429745468.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "gwinnett",
    "placeName": "Gwinnett County",
    "placeType": "county",
@@ -19657,34 +19892,6 @@
    "excerptTerm": null,
    "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_09212026-194",
    "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lumpkin",
-   "placeName": "Lumpkin County",
-   "placeType": "county",
-   "fips": "13187",
-   "region": "Northeast Georgia",
-   "date": "2026-09-21",
-   "body": "Land Use & Development Regulations Review Committee",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "multi-family",
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4329,plainText=false)",
-   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -20825,33 +21032,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://drive.google.com/file/d/1Rzzk0_kH1-aDS3yLl-2hVDMCDIw2uYAe/view",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-09-11",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "warehouse"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… ale data centers with an electrical capacity of 10 Megawatts or greater and prohibiting the conversion of warehouses and large industrial buildings to data centers use within unincorporated Chatham County. …",
-   "excerptTerm": "warehouse",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1748&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -22402,6 +22582,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-08-28",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "warehouse"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": "… le data centers with an electrical capacity of 10 Megawatts or greater and prohibiting the conversion of warehouses and large industrial buildings to data centers use within unincorporated Chatham County. …",
+   "excerptTerm": "warehouse",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1746&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "spalding",
    "placeName": "Spalding County",
    "placeType": "county",
@@ -22913,6 +23120,35 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/09/mc260825.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "gwinnett",
+   "placeName": "Gwinnett County",
+   "placeType": "county",
+   "fips": "13135",
+   "region": "Metro Atlanta",
+   "date": "2026-08-25",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "variance"
+   ],
+   "tags": [
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.gwinnettcounty.com/static/upload/bac/52/20260825/a_86782_2026.08.25___AMENDED_Public_Hearing_Agenda.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -24203,60 +24439,6 @@
    "excerpt": "… el 108 031D) from the City of Demorest d. Discussion Regarding Cook Construction and Real Estates Application for Annexation of 45 Acres of Property (Parcel 050 002C, 050 047B, 048 022, 048 022A and 048 023) into the City of Baldwin AD …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://www.habershamga.com/files/Meeting5220_0%20Agenda%20for%2008.17.26%20BOC%20Meeting.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "douglas",
-   "placeName": "Douglas County",
-   "placeType": "county",
-   "fips": "13097",
-   "region": "Metro Atlanta",
-   "date": "2026-08-17",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "public-comment",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "annexation"
-   ],
-   "tags": [
-    "annexation"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7477,plainText=false)",
-   "followThrough": "not-in-minutes",
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-08-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": "… 10 12. SECOND READINGS 1. The Petitioner, Richard Peterson, is proposing to rezone 8804 Whitefield Ave from Residential One Family Residential Environmental Overlay to Business …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1745&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -26153,6 +26335,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-07-31",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… 10 12. SECOND READINGS 1. The Petitioner, Richard Peterson, is proposing to rezone 8804 Whitefield Ave from Residential One Family Residential Environmental Overlay to Business …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1745&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "spalding",
    "placeName": "Spalding County",
    "placeType": "county",
@@ -27743,35 +27952,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "multifamily",
-    "rezon"
-   ],
-   "tags": [
-    "development",
-    "rezoning"
-   ],
-   "excerpt": "… implementation of the DeKalb County Housing Investment Bond Program by approving the creation and implementation of the Multifamily Acquisition Fund, DeKalb Housing Catalyst Multifamily Gap Financing Program, DeKalb HomeStart Down Payment Assistance P …",
-   "excerptTerm": "multifamily",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4482&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "barrow",
    "placeName": "Barrow County",
    "placeType": "county",
@@ -28003,33 +28183,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://drive.google.com/file/d/190CUq9M6wu8NsLGgYtiiNYm8117WL7yz/view",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-07-10",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan"
-   ],
-   "tags": [
-    "comprehensive-plan"
-   ],
-   "excerpt": "… ion of executed Resolution to permit MPC to transmit the draft of the Chatham County-Savannah 2040-2045 Comprehensive Plan Update to the State of Georgia. (NOTE: Deadline for submittal was June 26, 2026.) 9. Reque …",
-   "excerptTerm": "comprehensive plan",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1742&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -28689,71 +28842,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-07",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "apartment",
-    "land use permit",
-    "land use plan",
-    "mixed-use",
-    "rezon",
-    "slup",
-    "special land use",
-    "townhome"
-   ],
-   "tags": [
-    "comprehensive-plan",
-    "development",
-    "rezoning",
-    "special-land-use"
-   ],
-   "excerpt": "COMMISSION DISTRICT(S): 3 and 6 Application of the Director of Planning & Sustainability to amend the land use plan from Light Industrial (LIND) character area to Suburban (SUB) character area, at 1670 Henrico Road. Ordinance",
-   "excerptTerm": "land use plan",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4532&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "land use permit",
-    "special land use"
-   ],
-   "tags": [
-    "special-land-use"
-   ],
-   "excerpt": "… 7-3.39 to update the Bouldercrest-Cedar Grove-Moreland Overlay District to allow limited office uses, when subject to a Special Land Use Permit and additional criteria with Tier V of the overlay. Ordinance",
-   "excerptTerm": "special land use",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4480&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "coweta",
    "placeName": "Coweta County",
    "placeType": "county",
@@ -29161,6 +29249,35 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_06292026-562",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-06-26",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "multi-family",
+    "rezon"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": "… Environmental Overlay and Institutional-Professional Environmental Overlay to Planned Unit Development Multi-Family Environment Overlay. MPC File Number: Z-0426-000617, PINs: 10219 01004, 10219 01007, Th …",
+   "excerptTerm": "multi-family",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1740&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -29967,35 +30084,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-06-17",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "multi-family",
-    "rezon"
-   ],
-   "tags": [
-    "development",
-    "rezoning"
-   ],
-   "excerpt": "… Environmental Overlay and Institutional-Professional Environmental Overlay to Planned Unit Development Multi-Family Environment Overlay. MPC File Number: Z-0426-000617, PINs: 10219 01004, 10219 01007, Th …",
-   "excerptTerm": "multi-family",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1740&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "walton",
    "placeName": "Walton County",
    "placeType": "county",
@@ -30642,35 +30730,6 @@
    "excerpt": "… tion Statue (O.C.G.A. §§ 36-67A-1 et seq.) requires disclosure of certain campaign contributions made by applicants for rezoning actions and by opponents of rezoning application. A rezoning applicant or opponent of a rezoning application must di …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-d3b20f2163fe43d989588df71a1678e7.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-06-12",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "multi-family",
-    "rezon"
-   ],
-   "tags": [
-    "development",
-    "rezoning"
-   ],
-   "excerpt": "… Environmental Overlay and Institutional-Professional Environmental Overlay to Planned Unit Development Multi-Family Environment Overlay. MPC File Number: Z-0426-000617, PINs: 10219 01004, 10219 01007, Th …",
-   "excerptTerm": "multi-family",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1735&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -33220,33 +33279,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-05-08",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… Request Board approval to execute resolution and restrictive covenant pertaining to lot 16 Green Island Subdivision, Green Island, Chatham County, Georgia. This action will place the restrictive covenant on lot 16 which …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1736&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "walton",
    "placeName": "Walton County",
    "placeType": "county",
@@ -33492,6 +33524,33 @@
    "excerpt": "Request approval of a Resolution approving a Monthly Parking Agreement between Fulton County, Georgia, a political subdivision of the state of Georgia, and Legacy Parking Company, to provide parking for Superior Court Administration, the Clerk of …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://fulton.legistar.com/MeetingDetail.aspx?LEGID=6384&GID=817&G=197058BF-F352-4423-BE44-04DFABBD8188",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-05-06",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": "… Request Board approval to execute resolution and restrictive covenant pertaining to lot 16 Green Island Subdivision, Green Island, Chatham County, Georgia. This action will place the restrictive covenant on lot 16 which …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1736&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -33885,35 +33944,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://drive.google.com/file/d/13IDyIbNqs7YCKBn_qHiepw_s-E5Y_DSU/view",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "polk",
-   "placeName": "Polk County",
-   "placeType": "county",
-   "fips": "13233",
-   "region": "Northwest Georgia",
-   "date": "2026-04-28",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon",
-    "subdivision"
-   ],
-   "tags": [
-    "development",
-    "rezoning"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Minutes%20of%20April%2028,%202026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -34350,33 +34380,6 @@
    "excerpt": "… tion Statue (O.C.G.A. §§ 36-67A-1 et seq.) requires disclosure of certain campaign contributions made by applicants for rezoning actions and by opponents of rezoning application. A rezoning applicant or opponent of a rezoning application must di …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-4cd46faf4db74c45866c0cf3d1e34303.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-04-21",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1730&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35001,6 +35004,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-04-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "conditional use"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5283_04.07.26%20Planning%20Commission%20Meeting%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "effingham",
    "placeName": "Effingham County",
    "placeType": "county",
@@ -35294,30 +35324,26 @@
   },
   {
    "topic": "land-use",
-   "placeId": "polk",
-   "placeName": "Polk County",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
    "placeType": "county",
-   "fips": "13233",
-   "region": "Northwest Georgia",
-   "date": "2026-03-31",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-03-27",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "agenda-action",
+   "context": "unknown",
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon",
-    "subdivision",
-    "variance"
+    "rezon"
    ],
    "tags": [
-    "development",
-    "rezoning",
-    "variance"
+    "rezoning"
    ],
-   "excerpt": "… he Fire Department. Second by Commissioner Liles. Motion passed unanimously. 8. Consider approval of the “Combined Subdivision Participation and Release Form” regarding the ongoing Opioid Settlement Program. Chairman Thaxton called for a …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Minutes%20of%20March%2031,%202026.pdf",
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1731&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35654,28 +35680,28 @@
   },
   {
    "topic": "land-use",
-   "placeId": "pickens",
-   "placeName": "Pickens County",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
    "placeType": "county",
-   "fips": "13227",
-   "region": "Northwest Georgia",
+   "fips": "13137",
+   "region": "Northeast Georgia",
    "date": "2026-03-16",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "unknown",
+   "context": "agenda-action",
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "rezon",
-    "subdivision"
+    "multi-family",
+    "rezon"
    ],
    "tags": [
     "development",
     "rezoning"
    ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_03162026-177",
+   "excerpt": "… r Residential Developments Of Five Lots Or More And Rezoning To The Residential Single Family (Li-R), Residential Multi-Family (Mi-R), And Planned Development (Pd) Land Use Districts PUBLIC COMMENTS: During this time, members of the publ …",
+   "excerptTerm": "multi-family",
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5215_0%20Agenda%20for%2003.16.26%20BOC%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -35707,33 +35733,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cityofcovington.org/ckeditorfiles/files/2026_CityCouncil_0316_Minutes.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-03-13",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1732&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -36168,6 +36167,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-03-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5415_Approved%20Minutes-%20March%203-%202026-%20Regular%20Meeting.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "oglethorpe",
    "placeName": "Oglethorpe County",
    "placeType": "county",
@@ -36219,33 +36245,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://drive.google.com/file/d/1t0NOX_4wLp88WQ9pLjquxlZiITECzRPY/view",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-02-27",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": "… D READINGS The petitioner, Police Recreation Association of Savannah Inc, is proposing to Rezone/Map Amendment to allow continuation of the existing Residential Duplex and Club/Lodge uses, while imple …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1733&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -36559,6 +36558,35 @@
    "excerpt": "… Regular Meeting APPROVAL OF MINUTES: 1. 1-20-2026 OLD BUSINESS: NEW BUSINESS: 1. Rezone #P25-0224 Living Faith Fellowship, Inc.; Rezone from OIP to R-1; 1.51 acres; 8780 Macon Highway; C …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://oconeecountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4107,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-02-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "rezon"
+   ],
+   "tags": [
+    "annexation",
+    "rezoning"
+   ],
+   "excerpt": "… and Planned Development (PD) Land Use Districts and Possible Extension of Same b. Discussion Regarding Annexation Petition Filed by Cook Construction and Real Estate for Annexation of 88.44 Acres (Parcel 048 022, Parcel 050 0 …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://www.habershamga.com/files/Meeting6881_0%20Agenda%20for%2002.16.26%20BOC%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -37130,6 +37158,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-01-30",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… D READINGS The petitioner, Police Recreation Association of Savannah Inc, is proposing to Rezone/Map Amendment to allow continuation of the existing Residential Duplex and Club/Lodge uses, while imple …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1726&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "socialcircle",
    "placeName": "City of Social Circle",
    "placeType": "city",
@@ -37454,6 +37509,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-01-20",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "conditional use"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… if time remains in the originally allotted ten (10) minutes. a. CU-26-01: Application from Doug Campbell Seeking Conditional Use of 35 Acre Property Located at 850 Preacher Campbell Rd (Parcel 020 036) in the LI, Low Intensity District for t …",
+   "excerptTerm": "conditional use",
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5212_0%20Agenda%20for%2001.20.26%20BOC%20Meeting.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "covington",
    "placeName": "City of Covington",
    "placeType": "city",
@@ -37599,33 +37681,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/01.12.2026%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-01-09",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": "… ed items. The petitioner, Police Recreation Association of Savannah Inc, is proposing to Rezone/Map Amendment to allow continuation of the existing Residential Duplex and Club/Lodge uses, while imple …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1727&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -37841,6 +37896,42 @@
   },
   {
    "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2025-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexed",
+    "comprehensive plan",
+    "conditional use",
+    "land use plan",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": "… rty directly across the road was rezoned to High Intensity District roughly one year ago, and the land to the north was annexed into the City of Baldwin in 2021 and zoned as industrial. This part of the county is expected to continue seeing indust …",
+   "excerptTerm": "annexed",
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5212_4%20Minutes%20for%2012.15.25%20BOC%20Meeting.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "thomasville",
    "placeName": "City of Thomasville",
    "placeType": "city",
@@ -37869,31 +37960,76 @@
    "minutesDraft": null
   },
   {
-   "topic": "land-use",
-   "placeId": "whitfield",
-   "placeName": "Whitfield County",
+   "topic": "local-taxes",
+   "placeId": "lumpkin",
+   "placeName": "Lumpkin County",
    "placeType": "county",
-   "fips": "13313",
-   "region": "Northwest Georgia",
-   "date": "2025-12-08",
+   "fips": "13187",
+   "region": "Northeast Georgia",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "public-comment",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4555,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "lumpkin",
+   "placeName": "Lumpkin County",
+   "placeType": "county",
+   "fips": "13187",
+   "region": "Northeast Georgia",
+   "date": "2026-12-15",
    "body": "Board of Commissioners",
    "confidence": "high",
    "context": "agenda-action",
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
-    "annexation",
-    "rezon",
-    "subdivision"
+    "splost"
    ],
-   "tags": [
-    "annexation",
-    "development",
-    "rezoning"
+   "tags": [],
+   "excerpt": "… 2026 5:30 PM 5. Board of Commissioners - Regular Meeting - November 17, 2026 6:00 PM • RESOLUTIONS 6. 2026-68 TSPLOST Resolution Call for Election 7. 2026-71 Resolution Revising the Donation/Loan Policy (County Clerk Melissa Witc …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4553,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost",
+    "tax allocation district"
    ],
-   "excerpt": "… 2-018). The motion was approved 4-0, with Commissioners Staten, Robbins, Thomas and Jones in agreement. City of Dalton Annexation – Parcel 12-159-01-029: Motion was made by Commissioner Staten and seconded by Commissioner Jones for no land use class …",
-   "excerptTerm": "annexation",
-   "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20December%208,%202025%20Regular%20Business%20Meeting.pdf",
+   "tags": [],
+   "excerpt": "… Development 24. To adopt a resolution approving the Redevelopment Plan and creating Cobb County Tax Allocation District #1: Town Center Area. 25. To approve an Economic Incentive Commitment Agreement for Project Service. Human R …",
+   "excerptTerm": "tax allocation district",
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10387,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -37948,31 +38084,31 @@
    "excerpt": "… 6. Resolution R-083-26 To Authorize the Walker County Tax Commissioner to Waive the Preparation and Mailing of Ad Valorem Tax Bills in Amounts Less Than $1.00. 14.7. Resolution R-o84-26 to Authorize the Walker County Tax Commissi …",
    "excerptTerm": "ad valorem",
    "sourceUrl": "https://walkercoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5295,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
   {
    "topic": "local-taxes",
-   "placeId": "glynn",
-   "placeName": "Glynn County",
+   "placeId": "dekalb",
+   "placeName": "DeKalb County",
    "placeType": "county",
-   "fips": "13127",
-   "region": "Coastal Georgia",
+   "fips": "13089",
+   "region": "Metro Atlanta",
    "date": "2026-12-03",
-   "body": "Board of Commissioners",
+   "body": "PWI-Public Works & Infrastructure Committee",
    "confidence": "high",
    "context": "agenda-action",
-   "sourceType": "granicus",
+   "sourceType": "legistar",
    "vendors": [],
    "matchedTerms": [
     "splost"
    ],
    "tags": [],
-   "excerpt": "… related to the Saint Simons Island Gateway Project in an amount not to exceed $667,576, with funding to be provided by SPLOST 2022 Tier 2+ (Additional Collections). (R. Talbert) REPORT 8. Approve a Utility Relocation Agreement (Distribution) bet …",
+   "excerpt": "… tenance, repair, and replacement services at County-owned facilities. Seeking increase in contract funds and to release SPLOST funds previously allocated in the amount of $924,399.30. Awarded to Hawk Construction Company, LLC. Total Amount Not To …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&event_id=680",
+   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4703&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -37998,6 +38134,34 @@
    "excerpt": "… tenance, repair, and replacement services at County-owned facilities. Seeking increase in contract funds and to release SPLOST funds previously allocated in the amount of $924,399.30. Awarded to Hawk Construction Company, LLC. Total Amount Not To …",
    "excerptTerm": "splost",
    "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4499&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "floating local option",
+    "flost",
+    "local option sales tax",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Packet-0fd20e5f0b134420abc91ca49ab5822c.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -38052,7 +38216,7 @@
    "excerpt": "… 26 5:30 PM 7. Board of Commissioners - Regular Meeting - November 17, 2026 6:00 PM • RESOLUTIONS 8. 2026-68 TSPLOST Resolution Call for Election 9. 2026-71 Resolution Revising the Donation/Loan Policy (County Clerk Melissa Witc …",
    "excerptTerm": "splost",
    "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4549,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -38099,9 +38263,34 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… Transportation (GDOT) Supplemental Agreement. Local Match funding available through SPLOST VI. (Presenter: Lynn Planchon, Airport Director)(Exhibit 1) …",
+   "excerpt": "… Transportation (GDOT) Supplemental Agreement. Local Match funding available through SPLOST VI. (Presenter: Lynn Planchon, Airport Director)(Exhibit 1) Resolution 26-406 Count …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2716,plainText=false)",
+   "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2720,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "gwinnett",
+   "placeName": "Gwinnett County",
+   "placeType": "county",
+   "fips": "13135",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.gwinnettcounty.com/static/upload/bac/52/20261201/a_64213_2026.12.01___Business_Session_Agenda.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -38160,6 +38349,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "clayton",
+   "placeName": "Clayton County",
+   "placeType": "county",
+   "fips": "13063",
+   "region": "Metro Atlanta",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… a, Georgia, for Scope Change Authorization #5 for a total of $9,901.00. Funding is available through the 2015 SPLOST Fund. Change Order #5 Line Item Cost #5 - Additional inspectio …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://claytoncountyga.primegov.com/Public/CompiledDocument?meetingTemplateId=5460&compileOutputType=1",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "clarke",
    "placeName": "Athens-Clarke County",
    "placeType": "consolidated",
@@ -38205,7 +38419,7 @@
    "tags": [],
    "excerpt": "… Amendment One to Trickum Road Improvements - Belles Lane to Sycamore Lane Construction Agreement. Consider request from SPLOST/Roadway Department for Amendment One to the Construction Services Agreement for construction of the Trickum Road Improv …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1120",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&clip_id=1647",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -38268,8 +38482,49 @@
    "excerpt": "… e. An Ordinance Of The Macon-Bibb County Commission To Authorize Transfers And Appropriations Of 2018 SPLOST Funds For The Completion Of The Law Enforcement Center Expansion And Upgrade Project As Provided Herein; …",
    "excerptTerm": "splost",
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3784,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "e.",
+     "name": "An Ordinance Of The Macon-Bibb County Commission To Authorize Transfers And Appropriations Of 2018 SPLOST Funds For The Completion Of The Law Enforcement Center Expansion And Upgrade Project As Provided Herein;",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 8,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "b.",
+     "name": "A Resolution Of The Macon-Bibb County Commission To Authorize The Mayor To Execute An Independent Contractor Agreement With Mcleroy, Inc., For Streetscape Improvement Services For The Walnut Street Improvement Project, Phase II, In The Amount Of $884,424.38, To Be Paid From 2018 Splost Funds, Roads…",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 8,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -38299,7 +38554,7 @@
    "excerpt": "… er, Mayor) p. An Ordinance Of The Macon-Bibb County Commission To Authorize Transfers And Appropriations Of 2018 SPLOST Funds For The Completion Of The Law Enforcement Center Expansion And Upgrade Project As Provided Herein; (Spo …",
    "excerptTerm": "splost",
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3786,plainText=false)",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -39045,7 +39300,7 @@
        "no": 0,
        "abstain": 0,
        "absent": 0,
-       "next": "Finance/Executive Committee (11/24/2026 1:30 PM)",
+       "next": "Finance/Executive Committee (11/24/2026 2:00 PM)",
        "textDisagrees": false
       }
      ]
@@ -39414,31 +39669,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-11-06",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "… Connection Partnership Grant. 3. Request approval of a resolution to open an account with GA Fund 1 for SPLOST VIII proceeds. 4. Request Board Approval to Add One Additional Community Paramedic I Position …",
-   "excerptTerm": "splost",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1750&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "forsyth",
    "placeName": "Forsyth County",
    "placeType": "county",
@@ -39458,6 +39688,31 @@
    "excerptTerm": null,
    "sourceUrl": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5398,plainText=false)",
    "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "dekalb",
+   "placeName": "DeKalb County",
+   "placeType": "county",
+   "fips": "13089",
+   "region": "Metro Atlanta",
+   "date": "2026-11-05",
+   "body": "OPS-County Operations Committee",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "legistar",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… ue (FR) to provide on-call HVACR services. Seeking increase in contract funds to support Judicial Tower upgrades, using SPLOST funds. Awarded to B&W Mechanical Contractors, Inc. Amount Not To Exceed: $374,664.00. Resolution",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4668&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
+   "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -39655,9 +39910,9 @@
     "splost"
    ],
    "tags": [],
-   "excerpt": "… e Commercial Pumper (demo model) from sole source provider, Ten-8, in the amount of $550,000.00 to be funded by 2020 SPLOST. Approved. [Vote: unanimous] 8. Consideration of a recommendation from the Public Works Committee for the acceptanc …",
+   "excerpt": "… ommercial Pumper (demo model) from sole source provider, Ten-8, in the amount of $550,000.00 to be funded by 2020 SPLOST. Chairman Thaxton called for a Motion. Motion was made by Commissioner McElwee to approve the resolution for t …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Board%20Actions%20November%2003,%202026.pdf",
+   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Regular%20Meeting%20Minutes%20of%20November%2003,%202026.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -41349,31 +41604,6 @@
     }
    ],
    "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4149&Inline=True",
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-10-16",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "… t Program (PSGP) for the new Marine Patrol facility. (NOTE; A match of up to $250, 000 will be required (SPLOST & CIP Funds). 9. Request Board approval of resolution and approval of execution of warranty deed …",
-   "excerptTerm": "splost",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1747&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
    "minutesDraft": null
   },
   {
@@ -43399,6 +43629,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-09-25",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1749&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "baldwin",
    "placeName": "Baldwin County",
    "placeType": "county",
@@ -44065,53 +44320,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "lumpkin",
-   "placeName": "Lumpkin County",
-   "placeType": "county",
-   "fips": "13187",
-   "region": "Northeast Georgia",
-   "date": "2026-09-15",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "ad valorem",
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": "… Establishing & Adopting the 2027 Budget (Finance Director Abby Branan) 2. 2026-54 Resolution Establishing 2026 Ad Valorem Tax Millage Rate (Finance Director Abby Branan) • ADJOURNMENT",
-   "excerptTerm": "ad valorem",
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4333,plainText=false)",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "2.",
-     "name": "2026-54 Resolution Establishing 2026 Ad Valorem Tax Millage Rate (Finance Director Abby Branan)",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": null,
-       "resultClass": null,
-       "resultText": null,
-       "tally": null,
-       "yes": 0,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "henry",
    "placeName": "Henry County",
    "placeType": "county",
@@ -44667,31 +44875,6 @@
    "excerpt": "… ded by Commissioner Alfred Cason. Motion carried unanimously. Business  Consideration of Adoption of 2026 Millage Rate Resolutions: County Manager John Jones address the Board regarding the 2026 Millage Rate Rollback of 6.979 …",
    "excerptTerm": "millage",
    "sourceUrl": "https://toombscountyga.gov/wp-content/uploads/2026/09/09_11_2026_CALLED_MEETING.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-09-11",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1748&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -45624,6 +45807,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-08-28",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1746&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "monroe",
    "placeName": "Monroe County",
    "placeType": "county",
@@ -45871,31 +46079,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_08252026-569",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-08-25",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "homestead exemption"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5307_08.25.26%20BOA%20Minutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -46719,31 +46902,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "douglas",
-   "placeName": "Douglas County",
-   "placeType": "county",
-   "fips": "13097",
-   "region": "Metro Atlanta",
-   "date": "2026-08-17",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7477,plainText=false)",
-   "followThrough": "not-in-minutes",
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "butts",
    "placeName": "Butts County",
    "placeType": "county",
@@ -46762,31 +46920,6 @@
    "excerpt": "… ESENTING ◻ 2026-08-022 Public Hearing Instructions Michael Brewer ◻ 2026-08-023 Millage Presentation Brad Johnson ◻ 2026-08-024 Public Hearing | 2026 County M & O Milla …",
    "excerptTerm": "millage",
    "sourceUrl": "https://buttsco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1071,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-08-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1745&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -48264,6 +48397,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-07-31",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1745&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "rockdale",
    "placeName": "Rockdale County",
    "placeType": "county",
@@ -48436,31 +48594,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.meriwethercountyga.gov/AgendaCenter/ViewFile/Agenda/_07282026-650",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-07-28",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "homestead exemption"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5305_07.28.26%20BOA%20Minutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -49266,9 +49399,9 @@
     "millage"
    ],
    "tags": [],
-   "excerpt": "… IV. ROLL CALL V. SECOND PUBLIC HEARING AS REQUIRED BY THE STATE ON THE COUNTY'S 2026 MILLAGE LEVY To hold a Public Hearing as required by state law on the County's intent to levy a …",
+   "excerpt": "… IV. ROLL CALL V. FIRST PUBLIC HEARING AS REQUIRED BY THE STATE ON THE COUNTY'S 2026 MILLAGE LEVY To hold a Public Hearing as required by state law on the County's intent to levy a …",
    "excerptTerm": "millage",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1744&Inline=True",
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1743&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -49474,31 +49607,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "Commission District(s): 4 & 6 To Allocate $500,000.00 of Category B3 - Bicycle Paths/Lanes/Multi-use Trails1 SPLOST II Funding for the Laredo Drive Bicycle Facility Resolution",
-   "excerptTerm": "splost",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4482&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "coweta",
    "placeName": "Coweta County",
    "placeType": "county",
@@ -49644,31 +49752,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://buttsco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1052,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-07-10",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1742&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -49933,32 +50016,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-07-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "ad valorem",
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": "Commission District(s): Commission District(s): All 2026 Ad Valorem Tax Millage Rates; Budget Revisions Resolution",
-   "excerptTerm": "ad valorem",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4480&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "columbia",
    "placeName": "Columbia County",
    "placeType": "county",
@@ -50130,6 +50187,32 @@
    "excerpt": "… ic Hearing and Consideration of Resolution No. 2026-06-003 Adopting FY 2027 Budget b. 2026 Property Tax Millage Rate- Public Hearing and Consideration of Resolution No. 2026-06-004 Adopting the 2026 Tax Levy and Authorizin …",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.habershamga.com/files/Meeting5491_Agenda%2006.29.26%20BOC%20Special%20Called%20Meeting.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-06-26",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1740&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -50503,32 +50586,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-06-17",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage",
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1740&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "morgan",
    "placeName": "Morgan County",
    "placeType": "county",
@@ -50853,31 +50910,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-d3b20f2163fe43d989588df71a1678e7.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-06-12",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1735&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -51974,31 +52006,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-05-26",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "homestead exemption"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5301_05.26.26%20BOA%20Agenda.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "floyd",
    "placeName": "Floyd County",
    "placeType": "county",
@@ -52017,6 +52024,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://floydcountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2139,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-05-22",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1737&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -52542,31 +52574,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-05-08",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1736&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "walker",
    "placeName": "Walker County",
    "placeType": "county",
@@ -52663,6 +52670,31 @@
    "excerpt": "… s in the amount of $695,626.40 for the Carbon Reduction Program Grant, with funding to be provided by the County's 2022 SPLOST, for construction and design of the Myers Hill Road and Buck Swamp Road sidewalk project and authorize the Chairman to …",
    "excerptTerm": "splost",
    "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&clip_id=954",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-05-06",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1736&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -52813,32 +52845,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/05/mw260505-Budget-WS-I.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "gordon",
-   "placeName": "Gordon County",
-   "placeType": "county",
-   "fips": "13129",
-   "region": "Northwest Georgia",
-   "date": "2026-05-05",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "flost",
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_05052026-1091",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -53036,31 +53042,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-04-28",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "homestead exemption"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5299_04.28.26%20BOA%20Agenda.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "floyd",
    "placeName": "Floyd County",
    "placeType": "county",
@@ -53181,31 +53162,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-4cd46faf4db74c45866c0cf3d1e34303.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-04-21",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1730&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -53805,6 +53761,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-03-27",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1731&Inline=True",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "fayette",
    "placeName": "Fayette County",
    "placeType": "county",
@@ -53978,31 +53959,6 @@
    "excerpt": "… the amount of $1,121,426.40 and $1,038,102.40 and the state required 10% match ($103,810.24) from TSPLOST, the total project budget is $2,263,339.04 and that the remaining amount of $43,970.17 needed to fully fund t …",
    "excerptTerm": "splost",
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/04/mr260317.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "pickens",
-   "placeName": "Pickens County",
-   "placeType": "county",
-   "fips": "13227",
-   "region": "Northwest Georgia",
-   "date": "2026-03-16",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "tax digest"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_03162026-177",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -54267,31 +54223,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-02-27",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1733&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "fayette",
    "placeName": "Fayette County",
    "placeType": "county",
@@ -54310,6 +54241,32 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/Agenda/02-26-2026%20BOC%20Agenda.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-02-24",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "flost",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5407_9%20Minutes%20for%2002.24.26%20BOC%20Planning%20Retreat.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -54488,6 +54445,32 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-02-17%20Department%20Heads.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-02-13",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost",
+    "tax digest"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1728&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -54708,6 +54691,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-02-03%20Department%20Head%20Copy%20(002).pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2026-01-30",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1726&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -54949,31 +54957,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2026-01-09",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1727&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "walker",
    "placeName": "Walker County",
    "placeType": "county",
@@ -55093,6 +55076,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://toombscountyga.gov/wp-content/uploads/2026/01/12_29_2025-Called-Board-Meeting-December-29-2025.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "chatham",
+   "placeName": "Chatham County",
+   "placeType": "county",
+   "fips": "13051",
+   "region": "Coastal Georgia",
+   "date": "2025-12-19",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1725&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -55250,61 +55258,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2025%20Minutes/12.10.2025%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED_14pgs.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "whitfield",
-   "placeName": "Whitfield County",
-   "placeType": "county",
-   "fips": "13313",
-   "region": "Northwest Georgia",
-   "date": "2025-12-08",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "homestead exemption",
-    "local option sales tax",
-    "millage",
-    "splost",
-    "tax rate"
-   ],
-   "tags": [],
-   "excerpt": "… agenda. The motion was approved 3-0, with Commissioners Jones, Staten, and Thomas in agreement. PUBLIC HEARING: 1. MILLAGE RATE 2025: Chairman Jensen began the meeting by informing the audience that since 2016 the millage rate has …",
-   "excerptTerm": "millage",
-   "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20December%208,%202025%20Regular%20Business%20Meeting.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "chatham",
-   "placeName": "Chatham County",
-   "placeType": "county",
-   "fips": "13051",
-   "region": "Coastal Georgia",
-   "date": "2025-12-05",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage",
-    "tax abatement"
-   ],
-   "tags": [],
-   "excerpt": "… ty. This would be the cancellation of the previous resolution and ordinance allowing such tax abatement benefits. 3. Request Board approval of the Fiscal Year 2026/2027 Budget Adoption and Millage …",
-   "excerptTerm": "tax abatement",
-   "sourceUrl": "https://chathamcountyga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=1712&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
