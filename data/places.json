@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-04T08:13:07Z",
+  "generatedAt": "2026-12-07T23:15:45Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -415,7 +415,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-05",
+    "firstMeeting": "2024-12-17",
     "lastMeeting": "2026-12-03"
    },
    "links": {
@@ -822,7 +822,7 @@
    "platform": "iqm2",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-04",
+    "firstMeeting": "2025-12-09",
     "lastMeeting": "2026-11-17"
    },
    "links": {
@@ -984,7 +984,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-04",
+    "firstMeeting": "2024-12-17",
     "lastMeeting": "2026-12-03"
    },
    "links": {
@@ -1189,7 +1189,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-05",
+    "firstMeeting": "2024-12-10",
     "lastMeeting": "2026-12-03"
    },
    "links": {
@@ -1504,8 +1504,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-05",
-    "lastMeeting": "2026-12-03"
+    "firstMeeting": "2024-12-16",
+    "lastMeeting": "2026-12-07"
    },
    "links": {
     "agendas_url": "https://jacksoncoga.portal.civicclerk.com/"
@@ -1665,7 +1665,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-05",
+    "firstMeeting": "2024-12-09",
     "lastMeeting": "2026-12-03"
    },
    "links": {
@@ -2125,7 +2125,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-19",
-    "lastMeeting": "2026-12-03"
+    "lastMeeting": "2026-12-07"
    },
    "links": {
     "base_url": "https://www.walkercountyga.gov/",
