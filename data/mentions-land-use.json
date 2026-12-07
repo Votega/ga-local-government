@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-04T08:13:07Z",
+  "generatedAt": "2026-12-07T23:15:45Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "land-use",
-  "count": 825
+  "count": 827
  },
  "mentions": [
   {
@@ -56,6 +56,33 @@
    "excerpt": "… VAL OF MINUTES 2.1. Additions/Deletions 3. OLD BUSINESS 4. NEW BUSINESS 4.1. SP26-0312 – Extension of Special Exception to live in guest house while building their house – Applicant: James Giorella/Owners: James & Evaughn Gior …",
    "excerptTerm": "special exception",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-1d7896b1915745a69fdd8555d903c5f6.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "slup"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… 10. LUP-39-2026 District 4 - 76 Windy Hill Road 11. LUP-42-2026 District 2 - 690 Mitchell Drive 12. SLUP-11-2026 District 2 - 465 Big Shanty Road BOC REGULAR CASES AND NEW BUSINESS 13. Z-22-2026 District 3 - 2450 Lo …",
+   "excerptTerm": "slup",
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10391,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -124,6 +151,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "douglas",
+   "placeName": "Douglas County",
+   "placeType": "county",
+   "fips": "13097",
+   "region": "Metro Atlanta",
+   "date": "2026-12-14",
+   "body": "Planning & Zoning",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "special exception",
+    "variance"
+   ],
+   "tags": [
+    "special-land-use",
+    "variance"
+   ],
+   "excerpt": "… pprove the minutes from the November 16, 2026 Variance meeting. AGENDA V2026-16 Andrew Whatley – a request for a Special Exception Variance to reduce the side setback from 15’ – 3’ for a 288 square foot shed located at 3 …",
+   "excerptTerm": "special exception",
+   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7739,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "walton",
    "placeName": "Walton County",
    "placeType": "county",
@@ -146,6 +202,68 @@
    "excerpt": "… ce 2. APPROVAL OF MINUTES 2.1. Additions/Deletions 3. OLD BUSINESS 4. NEW BUSINESS 4.1. Z26-0317 – Rezone 0.73 acres from R1 to OI and Variance to reduce transitional buffer from 50’ to 25’ for a general contractor …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-cb51b44df93e46b78a09e0dd86f844ef.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "savannah",
+   "placeName": "City of Savannah",
+   "placeType": "city",
+   "fips": null,
+   "region": "Coastal Georgia",
+   "date": "2026-12-10",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "future land use",
+    "rezon",
+    "warehouse"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": "… 1011, and 11027 01010). The Planning Commission Recommended Amending the FLUM to Surface Mining. Petition is part of an Annexation Request; No Aldermanic District Assigned (26-005351-ZA). Exhibit 1: MPC Recommendation for Pinckney Rd. and Ft. Argyle …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://agenda.savannahga.gov/publishing/december-10-2026-city-council-regular-meeting/agenda.html",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "fayette",
+   "placeName": "Fayette County",
+   "placeType": "county",
+   "fips": "13113",
+   "region": "Metro Atlanta",
+   "date": "2026-12-10",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "development",
+    "variance"
+   ],
+   "excerpt": "… related fund transfers. The project would replace approximately 4,000 feet of six-inch water main in the Beverly Manor subdivision. The SPLOST (Special Purpose Local Option Sales Tax) project would replace eight culverts in the subdivision. Mrs. Tige …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://www.fayettecountyga.gov/12-10-2026%20BOC%20Agenda.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -253,7 +371,7 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10369,plainText=false)",
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10393,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -306,9 +424,36 @@
    "tags": [
     "development"
    ],
-   "excerpt": "… 4:00 PM • CALL TO ORDER • PUBLIC HEARING - PROPOSED REVISIONS 1. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-64 Class V Subdivision 2. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-65 Class VI …",
+   "excerpt": "… evelopment Director Vanessa McGrath) • PUBLIC HEARING - PROPOSED REVISIONS 2. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-64 Class V Subdivision 3. Ch. 26 Land Development, Art. III - Subdivisions, Sec. 26-65 Class VI …",
    "excerptTerm": "subdivision",
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4547,plainText=false)",
+   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4561,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "lowndes",
+   "placeName": "Lowndes County",
+   "placeType": "county",
+   "fips": "13185",
+   "region": "South Georgia",
+   "date": "2026-12-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_12082026-579",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -335,7 +480,7 @@
    ],
    "excerpt": "… nutes 1 Approve the November 16, 2026 Planning Commission Meeting Minutes Other Business 2 Training: Variances. Staff to conduct additional training review of variances prior to hearing further business. New Business 3 …",
    "excerptTerm": "variance",
-   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-363-vm-20261125140511336009.pdf",
+   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-363-vm-20261204160752842680.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -351,7 +496,7 @@
    "date": "2026-12-08",
    "body": "Board of Commissioners",
    "confidence": "high",
-   "context": "public-comment",
+   "context": "agenda-action",
    "sourceType": "ocr",
    "vendors": [],
    "matchedTerms": [
@@ -364,9 +509,193 @@
     "rezoning",
     "special-land-use"
    ],
+   "excerpt": "… lds to the Three Rivers Regional Commission to fill the term expiring on December 31, 2026. 10.X. Proposed Annexation and Rezoning - Villa Rica Consideration of Proposed Annexation and Rezoning of 63.926 acres along Highway 61 …",
+   "excerptTerm": "annexation",
+   "sourceUrl": "https://carrollcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3056,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "barrow",
+   "placeName": "Barrow County",
+   "placeType": "county",
+   "fips": "13013",
+   "region": "Metro Atlanta",
+   "date": "2026-12-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "future land use",
+    "rezon",
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning",
+    "variance"
+   ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://carrollcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3050,plainText=false)",
+   "sourceUrl": "https://barrowga.granicus.com/AgendaViewer.php?view_id=1&event_id=718",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "barrow",
+   "placeName": "Barrow County",
+   "placeType": "county",
+   "fips": "13013",
+   "region": "Metro Atlanta",
+   "date": "2026-12-08",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation",
+    "future land use",
+    "rezon",
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "annexation",
+    "comprehensive-plan",
+    "development",
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://barrowga.granicus.com/AgendaViewer.php?view_id=1&clip_id=1192",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "spalding",
+   "placeName": "Spalding County",
+   "placeType": "county",
+   "fips": "13255",
+   "region": "Metro Atlanta",
+   "date": "2026-12-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… ing, Article 4-General Procedures, revising application withdrawal procedures. 8. Second Reading: Rezoning of 1394 Carter Road, Owner Andrew Smith, from R-1 Single Family Residential to AR-1 Agricultural and Res …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://spaldingcounty.granicus.com/AgendaViewer.php?view_id=1&event_id=931",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "hall",
+   "placeName": "Hall County",
+   "placeType": "county",
+   "fips": "13139",
+   "region": "Northeast Georgia",
+   "date": "2026-12-07",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "development",
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": "… | Commission District 4 | Udis Calderon, applicant 44 3411 Springdale Forrest Circle | Special Use | for a minor subdivision | on a 2.09± acre tract located on the north side of Springdale Forrest Circle approximately 330 feet northwe …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-335-ws-20261207184230420564.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "carrollton",
+   "placeName": "City of Carrollton",
+   "placeType": "city",
+   "fips": null,
+   "region": "West Georgia",
+   "date": "2026-12-07",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "public-comment",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "mixed use",
+    "rezon"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://drive.google.com/file/d/1F2cWVPFmoIYBNFoHkcBCs_HMmyZ_L67s/view",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "atlanta",
+   "placeName": "City of Atlanta",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-12-07",
+   "body": "Committee on Council",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3976&Inline=True",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -424,6 +753,33 @@
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://walkercoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5295,plainText=false)",
    "followThrough": "no-results",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "glynn",
+   "placeName": "Glynn County",
+   "placeType": "county",
+   "fips": "13127",
+   "region": "Coastal Georgia",
+   "date": "2026-12-03",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [],
+   "matchedTerms": [
+    "subdivision"
+   ],
+   "tags": [
+    "development"
+   ],
+   "excerpt": "… with no financial impact on the award. (L. Johnson) REPORT 4. FP-26-9 Majestic Oaks, Phase 2B Final Plat: Consider the subdivision approval of a 22.9-acre parcel to create a 43-lot residential subdivision, Majestic Oaks, Phase 2B, including acceptanc …",
+   "excerptTerm": "subdivision",
+   "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&clip_id=1040",
+   "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -888,7 +1244,7 @@
        "textDisagrees": false
       },
       {
-       "motion": "Reopen and",
+       "motion": "Reopen the Public Hearing and Continue It",
        "result": "passed",
        "resultClass": null,
        "resultText": "Passed",
@@ -2780,6 +3136,36 @@
    "excerpt": "… proval of the 2027 annual operating budget for Cooperative Extension services in the amount of $227,832.00, through its annexation as FY2027 Addendum E to the MOU between Fulton County and the Board of Regents of the University System of Georgia on b …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://fulton.legistar.com/MeetingDetail.aspx?LEGID=6400&GID=817&G=197058BF-F352-4423-BE44-04DFABBD8188",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "camden",
+   "placeName": "Camden County",
+   "placeType": "county",
+   "fips": "13039",
+   "region": "Coastal Georgia",
+   "date": "2026-11-18",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": "… A-R zoning requires a minimum lot size of 2 acres, while R-1 zoning allows 1- acre lots. 4. The current Future Land Use designation is “Rural-Residential”. UDC Section 1213 (a) Standards for consideration of a proposed rezoning (map ame …",
+   "excerptTerm": "future land use",
+   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_11182026-683",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -18564,40 +18950,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "camden",
-   "placeName": "Camden County",
-   "placeType": "county",
-   "fips": "13039",
-   "region": "Coastal Georgia",
-   "date": "2026-08-04",
-   "body": "Board of County Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan",
-    "future land use",
-    "rezon",
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "comprehensive-plan",
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.camdencountyga.gov/AgendaCenter/ViewFile/Agenda/_08042026-652",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "bibb",
    "placeName": "Macon-Bibb County",
    "placeType": "consolidated",
@@ -19650,35 +20002,6 @@
    ],
    "minutesUrl": "https://socialcirclecityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=2304&Inline=True",
    "minutesDraft": true
-  },
-  {
-   "topic": "land-use",
-   "placeId": "newton",
-   "placeName": "Newton County",
-   "placeType": "county",
-   "fips": "13217",
-   "region": "Metro Atlanta",
-   "date": "2026-07-21",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "mixed use",
-    "subdivision",
-    "townhome"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… acres Request: Appeal to the Planning Commission's decision to deny the preliminary plat for the Riverstone Grove Mixed Use Development at Salem Road & Kirkland Road, with 28 townhomes and a 4,400 square foot retail building. The Plannin …",
-   "excerptTerm": "mixed use",
-   "sourceUrl": "https://www.newtoncountyga.gov/AgendaCenter/ViewFile/Agenda/_07212026-984",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
   },
   {
    "topic": "land-use",
@@ -22558,40 +22881,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "barrow",
-   "placeName": "Barrow County",
-   "placeType": "county",
-   "fips": "13013",
-   "region": "Metro Atlanta",
-   "date": "2026-06-18",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "granicus",
-   "vendors": [],
-   "matchedTerms": [
-    "future land use",
-    "rezon",
-    "subdivision",
-    "townhome",
-    "variance"
-   ],
-   "tags": [
-    "comprehensive-plan",
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": "… Group LLC, Laverne Harwell, Neal & Glenese Holliday, Stephen Butler & Stacie Holiday, Stephen & Candis Hayes / Owners; Future Land Use Map amendment (FLUM) to Low Intensity Workplace. Rezone ± 203.78 acres from AG (Agriculture) and AR (Agriculture Reside …",
-   "excerptTerm": "future land use",
-   "sourceUrl": "https://barrowga.granicus.com/AgendaViewer.php?view_id=1&clip_id=1134",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "fulton",
    "placeName": "Fulton County",
    "placeType": "county",
@@ -24398,67 +24687,6 @@
    "excerptTerm": null,
    "sourceUrl": "https://www.bartowcountyga.gov/CommissionerOffice/AGENDA.PUBLIC_MEETING_6-1-2026.pdf",
    "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "savannah",
-   "placeName": "City of Savannah",
-   "placeType": "city",
-   "fips": null,
-   "region": "Coastal Georgia",
-   "date": "2026-05-28",
-   "body": "City Council",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "granicus",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… nt #1 28. Settlement #2 MISCELLANEOUS 29. Authorize the City Manager to Approve Revision to a Previously Recorded Major Subdivision Plat, Portion of Lot 1, SEDA in Aldermanic District 5. (Development Services Department) Exhibit 1: Revised Plat.pdf",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://agenda.savannahga.gov/publishing/may-28-2026-city-council-regular-meeting/agenda.html",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "jackson",
-   "placeName": "Jackson County",
-   "placeType": "county",
-   "fips": "13157",
-   "region": "Northeast Georgia",
-   "date": "2026-05-28",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan",
-    "future land use",
-    "rezon",
-    "special exception",
-    "variance"
-   ],
-   "tags": [
-    "comprehensive-plan",
-    "rezoning",
-    "special-land-use",
-    "variance"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1854,plainText=false)",
-   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -27209,33 +27437,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "lowndes",
-   "placeName": "Lowndes County",
-   "placeType": "county",
-   "fips": "13185",
-   "region": "South Georgia",
-   "date": "2026-04-14",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": "… SOUTH REGIONAL JOINT DEVELOPMENT AUTHORITY APPOINTMENTS.HTML 7. Public Hearing a. REZ-2026-08 Cedar Subdivision, White Water Rd, Cedar Rd, & Madison Hwy, ~184ac, R-1, C-G, & C-H To R-10 & C-H, County Utilties Documents: …",
-   "excerptTerm": "subdivision",
-   "sourceUrl": "https://www.lowndescounty.com/AgendaCenter/ViewFile/Agenda/_04142026-552",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "lee",
    "placeName": "Lee County",
    "placeType": "county",
@@ -27533,33 +27734,6 @@
    "excerpt": "… rom March 17, 2026 meeting New Business 1. Special Exception Applications – Commissioner Robinson 2. Public Hearing (Rezoning Application) – Commissioner Robinson 3. Approval of a Quote (MIS) – Commissioner Robinson 4. Independence Day Sponso …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-04-07%20Department%20Head%20Copy.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-04-07",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "conditional use"
-   ],
-   "tags": [
-    "special-land-use"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5283_04.07.26%20Planning%20Commission%20Meeting%20Agenda.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -28696,33 +28870,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/03/mr260303.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "habersham",
-   "placeName": "Habersham County",
-   "placeType": "county",
-   "fips": "13137",
-   "region": "Northeast Georgia",
-   "date": "2026-03-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.habershamga.com/files/Meeting5415_Approved%20Minutes-%20March%203-%202026-%20Regular%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -30136,33 +30283,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "floyd",
-   "placeName": "Floyd County",
-   "placeType": "county",
-   "fips": "13115",
-   "region": "Northwest Georgia",
-   "date": "2026-01-13",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "granicus",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": "… 0 Rockmart Highway as listed on the Parcel Viewer), Silver Creek, GA 30173, Floyd County Tax Parcel K17030, requests to rezone from Suburban Residential (S-R) to Community Commercial (C-C). Staff recommended denial. Planning Commission voted to …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://floydcountyga.granicus.com/AgendaViewer.php?view_id=1&clip_id=130",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "whitfield",
    "placeName": "Whitfield County",
    "placeType": "county",
@@ -30217,44 +30337,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/01.12.2026%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "fayette",
-   "placeName": "Fayette County",
-   "placeType": "county",
-   "fips": "13113",
-   "region": "Metro Atlanta",
-   "date": "2026-01-08",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "annexation",
-    "annexed",
-    "comprehensive plan",
-    "future land use",
-    "land use plan",
-    "rezon",
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "annexation",
-    "comprehensive-plan",
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": "… arkway. Commissioner Maxwell seconded. The motion passed 4-0. Commissioner Oddo was absent. 13. Consideration of an Annexation Notification from the City of Fayetteville regarding a request to annex 9 parcels, Parcels #0704 039; 0704 048; …",
-   "excerptTerm": "annexation",
-   "sourceUrl": "https://www.fayettecountyga.gov/Documents/Government/Board%20of%20Commissioners/Agendas%20And%20Minutes/2026/Agenda/01-08-2026%20BOC%20Agenda.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -30461,35 +30543,6 @@
    "excerpt": "… rty directly across the road was rezoned to High Intensity District roughly one year ago, and the land to the north was annexed into the City of Baldwin in 2021 and zoned as industrial. This part of the county is expected to continue seeing indust …",
    "excerptTerm": "annexed",
    "sourceUrl": "https://www.habershamga.com/files/Meeting5212_4%20Minutes%20for%2012.15.25%20BOC%20Meeting.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "thomasville",
-   "placeName": "City of Thomasville",
-   "placeType": "city",
-   "fips": null,
-   "region": "South Georgia",
-   "date": "2025-12-10",
-   "body": "City Council",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "comprehensive plan",
-    "variance"
-   ],
-   "tags": [
-    "comprehensive-plan",
-    "variance"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2025%20Minutes/12.10.2025%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED_14pgs.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
