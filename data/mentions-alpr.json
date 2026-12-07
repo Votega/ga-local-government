@@ -1,12 +1,39 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-04T08:13:07Z",
+  "generatedAt": "2026-12-07T23:15:45Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "alpr",
-  "count": 82
+  "count": 83
  },
  "mentions": [
+  {
+   "topic": "alpr",
+   "placeId": "savannah",
+   "placeName": "City of Savannah",
+   "placeType": "city",
+   "fips": null,
+   "region": "Coastal Georgia",
+   "date": "2026-12-10",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "granicus",
+   "vendors": [
+    "Flock Safety"
+   ],
+   "matchedTerms": [
+    "flock"
+   ],
+   "tags": [],
+   "excerpt": "… n Pumps and Related Equipment for Lift Station 217.pdf 37. Authorize the City Manager to Execute a Contract Renewal for Flock Safety Camera System Services with Flock Safety in the Amount of $96,000. (SPD) Exhibit 1: Funding Verification - Flock …",
+   "excerptTerm": "flock",
+   "sourceUrl": "https://agenda.savannahga.gov/publishing/december-10-2026-city-council-regular-meeting/agenda.html",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
   {
    "topic": "alpr",
    "placeId": "cobb",
@@ -399,6 +426,31 @@
     }
    ],
    "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4172&Inline=True",
+   "minutesDraft": null
+  },
+  {
+   "topic": "alpr",
+   "placeId": "polk",
+   "placeName": "Polk County",
+   "placeType": "county",
+   "fips": "13233",
+   "region": "Northwest Georgia",
+   "date": "2026-11-09",
+   "body": "Finance Committee",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "body cam"
+   ],
+   "tags": [],
+   "excerpt": "… he Committee aware of additional unforeseen costs resulting from issues with the Axis project to replace vehicle and body cameras for the Police Department and Sheriff’s Office informing them that he is going to seek reimbursement of the addi …",
+   "excerptTerm": "body cam",
+   "sourceUrl": "https://www.polkga.org/Documents/Government/Minutes%20and%20Agendas/Finance%20Committee%20Minutes%20November%2009,%202026.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
    "minutesDraft": null
   },
   {
@@ -1780,33 +1832,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://floydcountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3178,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "alpr",
-   "placeId": "columbia",
-   "placeName": "Columbia County",
-   "placeType": "county",
-   "fips": "13073",
-   "region": "East Georgia",
-   "date": "2026-06-16",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [
-    "Genetec"
-   ],
-   "matchedTerms": [
-    "genetec"
-   ],
-   "tags": [],
-   "excerpt": "… r Munis 2026-2027 Authorization of Payment g. (H1g) Agreement Renewal Number Four with A3 Communications for Genetec Video Management System Support h. (H1h) Agreement Renewal Number Two with Structure Med …",
-   "excerptTerm": "genetec",
-   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13650,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
