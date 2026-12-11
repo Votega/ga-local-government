@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-07T23:15:45Z",
+  "generatedAt": "2026-12-11T02:57:06Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 73
@@ -107,7 +107,7 @@
     "land-use": 16,
     "local-taxes": 2
    },
-   "lastActivity": "2026-12-08"
+   "lastActivity": "2026-12-17"
   },
   {
    "placeId": "bartow",
@@ -161,12 +161,12 @@
    "type": "county",
    "region": "Coastal Georgia",
    "topics": {
-    "alpr": 2,
-    "data-center": 9,
-    "land-use": 13,
-    "local-taxes": 17
+    "alpr": 3,
+    "data-center": 10,
+    "land-use": 14,
+    "local-taxes": 18
    },
-   "lastActivity": "2026-12-10"
+   "lastActivity": "2026-12-16"
   },
   {
    "placeId": "carroll",
@@ -187,10 +187,10 @@
    "region": "West Georgia",
    "topics": {
     "alpr": 1,
-    "land-use": 18,
+    "land-use": 19,
     "local-taxes": 2
    },
-   "lastActivity": "2026-12-07"
+   "lastActivity": "2026-12-10"
   },
   {
    "placeId": "catoosa",
@@ -209,7 +209,7 @@
    "type": "county",
    "region": "Coastal Georgia",
    "topics": {
-    "alpr": 1,
+    "alpr": 2,
     "data-center": 1,
     "land-use": 7,
     "local-taxes": 11
@@ -227,7 +227,7 @@
     "land-use": 16,
     "local-taxes": 7
    },
-   "lastActivity": "2026-12-10"
+   "lastActivity": "2026-12-01"
   },
   {
    "placeId": "clarke",
@@ -240,7 +240,7 @@
     "land-use": 10,
     "local-taxes": 7
    },
-   "lastActivity": "2026-12-10"
+   "lastActivity": "2027-01-07"
   },
   {
    "placeId": "clayton",
@@ -287,8 +287,8 @@
    "type": "city",
    "region": "Metro Atlanta",
    "topics": {
-    "alpr": 4,
-    "data-center": 10,
+    "alpr": 3,
+    "data-center": 9,
     "land-use": 9,
     "local-taxes": 3
    },
@@ -313,7 +313,7 @@
    "region": "Northwest Georgia",
    "topics": {
     "data-center": 1,
-    "land-use": 1
+    "land-use": 2
    },
    "lastActivity": "2026-11-16"
   },
@@ -334,12 +334,12 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "alpr": 8,
+    "alpr": 9,
     "data-center": 10,
-    "land-use": 19,
-    "local-taxes": 11
+    "land-use": 20,
+    "local-taxes": 12
    },
-   "lastActivity": "2026-12-03"
+   "lastActivity": "2026-12-08"
   },
   {
    "placeId": "douglas",
@@ -460,7 +460,7 @@
    "region": "Metro Atlanta",
    "topics": {
     "alpr": 2,
-    "land-use": 4,
+    "land-use": 3,
     "local-taxes": 14
    },
    "lastActivity": "2026-12-01"
@@ -471,7 +471,7 @@
    "type": "county",
    "region": "Northeast Georgia",
    "topics": {
-    "land-use": 10,
+    "land-use": 9,
     "local-taxes": 5
    },
    "lastActivity": "2026-11-16"
@@ -484,7 +484,7 @@
    "topics": {
     "land-use": 10
    },
-   "lastActivity": "2026-12-08"
+   "lastActivity": "2026-12-10"
   },
   {
    "placeId": "harris",
@@ -519,7 +519,7 @@
     "land-use": 20,
     "local-taxes": 25
    },
-   "lastActivity": "2026-12-01"
+   "lastActivity": "2026-12-15"
   },
   {
    "placeId": "jackson",
@@ -561,7 +561,7 @@
    "region": "South Georgia",
    "topics": {
     "data-center": 3,
-    "land-use": 16,
+    "land-use": 15,
     "local-taxes": 5
    },
    "lastActivity": "2026-11-10"
@@ -574,9 +574,9 @@
    "topics": {
     "data-center": 1,
     "land-use": 5,
-    "local-taxes": 3
+    "local-taxes": 4
    },
-   "lastActivity": "2026-11-12"
+   "lastActivity": "2026-12-17"
   },
   {
    "placeId": "lowndes",
@@ -647,10 +647,10 @@
    "topics": {
     "alpr": 2,
     "data-center": 12,
-    "land-use": 14,
+    "land-use": 15,
     "local-taxes": 7
    },
-   "lastActivity": "2026-12-08"
+   "lastActivity": "2026-12-15"
   },
   {
    "placeId": "newton",
@@ -741,11 +741,11 @@
    "region": "Northwest Georgia",
    "topics": {
     "alpr": 1,
-    "data-center": 2,
-    "land-use": 1,
+    "data-center": 3,
+    "land-use": 2,
     "local-taxes": 2
    },
-   "lastActivity": "2026-11-09"
+   "lastActivity": "2026-12-14"
   },
   {
    "placeId": "savannah",
@@ -766,11 +766,11 @@
    "type": "city",
    "region": "Metro Atlanta",
    "topics": {
-    "data-center": 4,
-    "land-use": 13,
-    "local-taxes": 5
+    "data-center": 1,
+    "land-use": 8,
+    "local-taxes": 4
    },
-   "lastActivity": "2026-11-17"
+   "lastActivity": "2026-12-17"
   },
   {
    "placeId": "spalding",
@@ -778,8 +778,8 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "land-use": 11,
-    "local-taxes": 9
+    "land-use": 10,
+    "local-taxes": 10
    },
    "lastActivity": "2026-12-07"
   },
@@ -790,10 +790,10 @@
    "region": "South Georgia",
    "topics": {
     "alpr": 3,
-    "land-use": 4,
-    "local-taxes": 6
+    "land-use": 5,
+    "local-taxes": 7
    },
-   "lastActivity": "2026-11-24"
+   "lastActivity": "2026-12-08"
   },
   {
    "placeId": "thomasville",
@@ -836,7 +836,7 @@
    "topics": {
     "data-center": 1,
     "land-use": 2,
-    "local-taxes": 7
+    "local-taxes": 6
    },
    "lastActivity": "2026-11-19"
   },
@@ -861,9 +861,9 @@
     "alpr": 1,
     "data-center": 1,
     "land-use": 22,
-    "local-taxes": 3
+    "local-taxes": 2
    },
-   "lastActivity": "2026-12-15"
+   "lastActivity": "2027-01-07"
   },
   {
    "placeId": "whitfield",
@@ -872,10 +872,10 @@
    "region": "Northwest Georgia",
    "topics": {
     "data-center": 8,
-    "land-use": 11,
-    "local-taxes": 14
+    "land-use": 12,
+    "local-taxes": 15
    },
-   "lastActivity": "2026-11-09"
+   "lastActivity": "2026-12-14"
   }
  ]
 }
