@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-11T02:57:06Z",
+  "generatedAt": "2026-12-15T06:55:14Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -338,7 +338,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2026-08-04",
-    "lastMeeting": "2026-12-01"
+    "lastMeeting": "2026-12-14"
    },
    "links": {
     "agendas_url": "https://bullochcoga.portal.civicclerk.com/"
@@ -522,7 +522,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2026-01-12",
-    "lastMeeting": "2026-11-24"
+    "lastMeeting": "2026-12-14"
    },
    "links": {
     "base_url": "https://citycouncil.atlantaga.gov/",
@@ -1037,7 +1037,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2025-12-15",
-    "lastMeeting": "2026-12-08"
+    "lastMeeting": "2026-12-15"
    },
    "links": {},
    "schedule": [
@@ -1087,7 +1087,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-16",
-    "lastMeeting": "2026-12-01"
+    "lastMeeting": "2026-12-14"
    },
    "links": {
     "base_url": "https://www.douglascountyga.gov/323/Board-of-Commissioners"
@@ -1641,7 +1641,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-17",
-    "lastMeeting": "2026-12-10"
+    "lastMeeting": "2026-12-14"
    },
    "links": {
     "agendas_url": "https://lumpkincoga.portal.civicclerk.com/"
@@ -1665,7 +1665,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-12",
+    "firstMeeting": "2024-12-16",
     "lastMeeting": "2026-12-03"
    },
    "links": {
