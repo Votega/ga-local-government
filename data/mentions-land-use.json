@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T06:55:14Z",
+  "generatedAt": "2026-12-17T16:45:24Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "land-use",
-  "count": 829
+  "count": 831
  },
  "mentions": [
   {
@@ -99,6 +99,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "pickens",
+   "placeName": "Pickens County",
+   "placeType": "county",
+   "fips": "13227",
+   "region": "Northwest Georgia",
+   "date": "2026-12-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_12212026-203",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "hall",
    "placeName": "Hall County",
    "placeType": "county",
@@ -122,7 +149,34 @@
    ],
    "excerpt": "… mals | * Commission District 3 | Rob Rausch, applicant 3 (A) 3486 Cook Road | Special Use | for a minor subdivision | on a 4.99± acre tract located on the west side of Cook Road approximately 0.57 miles south of its i …",
    "excerptTerm": "subdivision",
-   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-364-vm-20261214192305677287.pdf",
+   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-364-vm-20261216145250500543.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "habersham",
+   "placeName": "Habersham County",
+   "placeType": "county",
+   "fips": "13137",
+   "region": "Northeast Georgia",
+   "date": "2026-12-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "conditional use"
+   ],
+   "tags": [
+    "special-land-use"
+   ],
+   "excerpt": "… e originally allotted ten (10) minutes. a. Reconsideration of CU-26-02: Conditional Use Application by Applicant William Gary Seeking Conditional Use of Map Parcel 043 055A (8.0 Acres) Located on Can …",
+   "excerptTerm": "conditional use",
+   "sourceUrl": "https://www.habershamga.com/files/Meeting5224_00%20Agenda%20for%2012.21.26%20BOC%20Meeting.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -367,6 +421,33 @@
   },
   {
    "topic": "land-use",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "annexation"
+   ],
+   "tags": [
+    "annexation"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10409,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "camden",
    "placeName": "Camden County",
    "placeType": "county",
@@ -423,10 +504,31 @@
    "excerpt": "… R 10 (ALCOHOLIC BEVERAGES), ARTICLE II (DEALERS AND MANUFACTURERS), DIVISION 2 (LICENSE), SUBDIVISION I (GENERAL PROVISIONS), SECTION 10-66 (PUBLIC HEARING ON APPLICATION; …",
    "excerptTerm": "subdivision",
    "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3978&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": "26-O-1567",
+     "outline": null,
+     "name": "****AN ORDINANCE BY COUNCILMEMBERS ANDREA L. BOONE, LILIANA BAKHTIARI, THOMAS WORTHY, JASON H. WINSTON, WAYNE MARTIN, ANTONIO LEWIS, MATT WESTMORELAND, ESHÉ COLLINS, AND MICHAEL JULIAN BOND TO AMEND CHAPTER 10 (ALCOHOLIC BEVERAGES), ARTICLE II (DEALERS AND MANUFACTURERS), DIVISION 2 (LICENSE),…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "held",
+       "resultText": "Held in committee",
+       "tally": null,
+       "yes": 0,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": "1/4/2027 1:00 PM",
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4195&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "land-use",
@@ -450,6 +552,33 @@
    "excerpt": "… VAL OF MINUTES 2.1. Additions/Deletions 3. OLD BUSINESS 4. NEW BUSINESS 4.1. SP26-0312 – Extension of Special Exception to live in guest house while building their house – Applicant: James Giorella/Owners: James & Evaughn Gior …",
    "excerptTerm": "special exception",
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-1d7896b1915745a69fdd8555d903c5f6.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "union",
+   "placeName": "Union County",
+   "placeType": "county",
+   "fips": "13291",
+   "region": "Northeast Georgia",
+   "date": "2026-12-15",
+   "body": "Sole Commissioner",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "variance"
+   ],
+   "tags": [
+    "variance"
+   ],
+   "excerpt": "… Order Harold Collins, Sole Commissioner 1. Discussion related to an application for a Special Use Permit and Variance by Skyway Towers, LLC for a proposed telecommunications tower on property located at 5467 Trackrock Gap Road, Blairsvil …",
+   "excerptTerm": "variance",
+   "sourceUrl": "https://www.unioncountyga.gov/AgendaCenter/ViewFile/Agenda/_12152026-208",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -629,8 +758,135 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3802,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "4.",
+     "name": "Public Hearing Regarding Petition # REZ 26-07 Filed by 4 Vision Development, LLLP Requesting to Rezone Property Located off Poplar Road, Newnan — District 2",
+     "motions": [
+      {
+       "motion": "Close Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      },
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "5.",
+     "name": "Public Hearing Regarding Petition # REZ 26-15 Filed by Scott Tucker Requesting to Rezone Property Located at 492 Pine Road and 1163 South Highway 29, Newnan - District 2",
+     "motions": [
+      {
+       "motion": "Close Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      },
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "6.",
+     "name": "Recommend Approval of Petition # VAR 26-27 Filed by Dustin Shaw for Robert Maione Requesting a Freeboard Elevation Requirement Variance for Property Located at 10 Wildwood Court, Newnan – District 4",
+     "motions": [
+      {
+       "motion": "Grant",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "7.",
+     "name": "Recommend Approval of Petition # CONDUSE 26-10 Filed by Keri Bethea on Behalf of Lighthouse Special Needs Academy Requesting a Conditional Use Permit for Property Located at 55 Willis Road, Sharpsburg - District 1",
+     "motions": [
+      {
+       "motion": "Grant",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "9.",
+     "name": "Request Acceptance of Roadways and Right-of-Way Located at Talley Meadows Subdivision - District 2",
+     "motions": [
+      {
+       "motion": "Accept",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -657,9 +913,9 @@
     "rezoning",
     "variance"
    ],
-   "excerpt": "… Page 2 of 4 e. (I1e) Ordinance Number 26-04 Amending Chapter 74 Subdivision Sections 74-36 Generally, 74-37 Preliminary Plat, 74-39 Final Plat of Record and 74-118 Variances of …",
+   "excerpt": "… -9 Temporary Use of the Code of Ordinances -Second Reading e. (I1e) Ordinance Number 26-04 Amending Chapter 74 Subdivision Sections 74-36 Generally, 74-37 Preliminary Plat, 74-39 Final Plat of Record and 74-118 Variances of …",
    "excerptTerm": "subdivision",
-   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14008,plainText=false)",
+   "sourceUrl": "https://columbiacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14015,plainText=false)",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -699,6 +955,45 @@
   },
   {
    "topic": "land-use",
+   "placeId": "clayton",
+   "placeName": "Clayton County",
+   "placeType": "county",
+   "fips": "13063",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "conditional use",
+    "future land use",
+    "mixed use",
+    "mixed-use",
+    "multi-family",
+    "rezon",
+    "subdivision",
+    "townhome",
+    "warehouse"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://claytoncountyga.primegov.com/Public/CompiledDocument?meetingTemplateId=5463&compileOutputType=1",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "cherokee",
    "placeName": "Cherokee County",
    "placeType": "county",
@@ -726,7 +1021,7 @@
    ],
    "excerpt": "… al Residential Subdivisions - SuperAG - of the Zoning Ordinance. 8.3 Public Hearing - Case #26-11-038 - Holly Springs Deannexation/Rezoning - Board-Initiated - North Georgia Community Housing Development Corp. (District 3). Conduct a public hearing t …",
    "excerptTerm": "annexation",
-   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1121",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&clip_id=1657",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -753,7 +1048,7 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&event_id=287",
+   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&clip_id=270",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -820,7 +1115,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3810,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -850,7 +1145,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3808,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -878,10 +1173,117 @@
    "excerpt": "… ND DEVELOPMENT CODE, PART 20 SHORT-TERM RENTALS, TO ADD A SHORT-TERM RENTAL LICENSE REQUIREMENT FOR MULTI-FAMILY COMPLEXES; TO PLACE LIMITATIONS ON SHORT-TERM RENTALS WITHIN A MULTI-FAMILY COM …",
    "excerptTerm": "multi-family",
    "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3982&Inline=True",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": "26-O-1678",
+     "outline": null,
+     "name": "AN ORDINANCE BY COUNCILMEMBER JASON H. WINSTON AS SUBSTITUTED BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE, TO AMEND PART III LAND DEVELOPMENT CODE, PART 20 SHORT-TERM RENTALS, TO ADD A SHORT-TERM RENTAL LICENSE REQUIREMENT FOR MULTI- FAMILY COMPLEXES; TO PLACE LIMITATIONS ON SHORT-TERM…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "held",
+       "resultText": "Held in committee",
+       "tally": null,
+       "yes": 6,
+       "no": 0,
+       "abstain": 0,
+       "absent": 1,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": "26-O-1130",
+     "outline": null,
+     "name": "CDP-26-002 AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 235 AND 249 MILTON AVENUE, SE, FROM THE MDR (MEDIUM DENSITY RESIDENTIAL) DEVELOPMENT PATTERN…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "held",
+       "resultText": "Held in committee",
+       "tally": null,
+       "yes": 0,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": "1/4/2027 1:00 PM",
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": "26-O-1664",
+     "outline": null,
+     "name": "AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 432 INMAN STREET, SW, FROM THE MLSF (MEDIUM LOT SINGLE FAMILY) DEVELOPMENT PATTERN DESIGNATION TO THE LDMU…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "recommended",
+       "resultText": "Favorable",
+       "tally": [
+        5,
+        0
+       ],
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 1,
+       "next": "1/4/2027 1:00 PM",
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": "26-O-1666",
+     "outline": null,
+     "name": "AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 661 AND 669 DILL AVENUE, SW, FROM THE MLSF (MEDIUM LOT SINGLE FAMILY) DEVELOPMENT PATTERN DESIGNATION TO THE…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "held",
+       "resultText": "Held in committee",
+       "tally": null,
+       "yes": 0,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": "1/4/2027 1:00 PM",
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": "26-O-1667",
+     "outline": null,
+     "name": "AN ORDINANCE BY COMMUNITY DEVELOPMENT/HUMAN SERVICES COMMITTEE TO AMEND THE LAND USE ELEMENT OF THE 2025 ATLANTA COMPREHENSIVE DEVELOPMENT PLAN (CDP) SO AS TO REDESIGNATE PROPERTY LOCATED AT 1958 MONROE DRIVE, NE, FROM THE LDMU (LOW DENSITY MIXED USE) DEVELOPMENT PATTERN DESIGNATION TO THE MDMU…",
+     "motions": [
+      {
+       "motion": null,
+       "result": null,
+       "resultClass": "recommended",
+       "resultText": "Favorable",
+       "tally": [
+        5,
+        0
+       ],
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 1,
+       "next": "1/4/2027 1:00 PM",
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4193&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "land-use",
@@ -2511,6 +2913,35 @@
    "excerpt": "… IC HEARING) Hecht Walker Jordan, PC of Stockbridge, GA requests an amendment to the Comprehensive Plan for property located at 3485 Highway 155 South in Land Lots 174 & 179 of the 2nd District. The proper …",
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2720,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-12-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "apartment",
+    "rezon"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/12/mr261201wpd.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -4726,6 +5157,36 @@
    "excerpt": "… ly Miles, Communications & Public Information Department) VI. CONSENT AGENDA (Shannan Sagnot) Annexation A. AX-26-04 The City of Hampton has received a request for annexation of property at the north- …",
    "excerptTerm": "annexation",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2709,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-11-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "future land use",
+    "rezon"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "rezoning"
+   ],
+   "excerpt": "… public hearing. Chair Andrews called the meeting back to order at 7:00 p.m. 10. PUBLIC HEARINGS AT 7:00 P.M. A. Comprehensive Plan Amendment and Transmittal. Chair Andrews called the Public Hearing to order at 7:00 p.m. and stated that the Pu …",
+   "excerptTerm": "comprehensive plan",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/12/mr261117.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -9772,37 +10233,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "hall",
-   "placeName": "Hall County",
-   "placeType": "county",
-   "fips": "13139",
-   "region": "Northeast Georgia",
-   "date": "2026-10-19",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon",
-    "subdivision",
-    "variance"
-   ],
-   "tags": [
-    "development",
-    "rezoning",
-    "variance"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-333-ws-20261019151405502845.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "habersham",
    "placeName": "Habersham County",
    "placeType": "county",
@@ -12018,34 +12448,6 @@
    "excerptTerm": null,
    "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_9ea723a5b974498f9277a9189eefb648.pdf",
    "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "lumpkin",
-   "placeName": "Lumpkin County",
-   "placeType": "county",
-   "fips": "13187",
-   "region": "Northeast Georgia",
-   "date": "2026-10-05",
-   "body": "Land Use & Development Regulations Review Committee",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "multi-family",
-    "subdivision"
-   ],
-   "tags": [
-    "development"
-   ],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4355,plainText=false)",
-   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -17766,54 +18168,6 @@
    "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/effingham-pubu/MEET-Agenda-7689eb0454d3476bb7d828b8affc9d47.pdf",
    "followThrough": null,
    "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "douglas",
-   "placeName": "Douglas County",
-   "placeType": "county",
-   "fips": "13097",
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "annexation"
-   ],
-   "tags": [
-    "annexation"
-   ],
-   "excerpt": "… 2 August 18, 2026 9. Decision on whether to raise an objection for annexation of 1.52 acres from unincorporated Douglas County to the City of Douglasville at the south-west corner of Lee Road …",
-   "excerptTerm": "annexation",
-   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7495,plainText=false)",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "9.",
-     "name": "Decision on whether to raise an objection for annexation of 1.52 acres from unincorporated Douglas County to the City of Douglasville at the south-west corner of Lee Road and Interstate 20 for purposes of constructing a gas station and convenience store, Land Lot 719, District 18, Section 2,…",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -25520,33 +25874,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "gordon",
-   "placeName": "Gordon County",
-   "placeType": "county",
-   "fips": "13129",
-   "region": "Northwest Georgia",
-   "date": "2026-05-19",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "rezon"
-   ],
-   "tags": [
-    "rezoning"
-   ],
-   "excerpt": "… close and abandon a portion of Old Lily Pond Road. 2.​ Application RZ-26-20 requesting rezoning from Agricultural District (A-1) to Low Density Residential (R-1) located at 377 Regina Forest Roa …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_05192026-1094",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "effingham",
    "placeName": "Effingham County",
    "placeType": "county",
@@ -27589,35 +27916,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/04.13.2026%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED%20.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
-   "placeId": "pickens",
-   "placeName": "Pickens County",
-   "placeType": "county",
-   "fips": "13227",
-   "region": "Northwest Georgia",
-   "date": "2026-04-13",
-   "body": "Planning Commission",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "conditional use",
-    "rezon"
-   ],
-   "tags": [
-    "rezoning",
-    "special-land-use"
-   ],
-   "excerpt": "… READING AND APPROVAL OF PREVIOUS MINUTES III. OLD BUSINESS: IV. NEW BUSINESS: A. Rezones and Conditional Uses: RZ – 191131 Bill Roland 315 Liberty Lane …",
-   "excerptTerm": "rezon",
-   "sourceUrl": "https://www.pickenscountyga.gov/AgendaCenter/ViewFile/Agenda/_04132026-178",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
