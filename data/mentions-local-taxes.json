@@ -1,12 +1,38 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T06:55:14Z",
+  "generatedAt": "2026-12-17T16:45:24Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 593
+  "count": 595
  },
  "mentions": [
+  {
+   "topic": "local-taxes",
+   "placeId": "liberty",
+   "placeName": "Liberty County",
+   "placeType": "county",
+   "fips": "13179",
+   "region": "Coastal Georgia",
+   "date": "2026-12-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "referendum",
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… General Obligations Budget Amendment- Ms. Samantha Richardson ** B. Resolution calling for SPLOST referendum – Mr. Kelly Davis** C. Employment Contract with Mr. Clenton Wells – Mr. Joseph Mosley** …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://www.libertycountyga.gov/AgendaCenter/ViewFile/Agenda/_12172026-678",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
   {
    "topic": "local-taxes",
    "placeId": "glynn",
@@ -59,6 +85,34 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "homestead exemption",
+    "millage",
+    "property tax increase",
+    "referendum"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10409,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "camden",
    "placeName": "Camden County",
    "placeType": "county",
@@ -104,10 +158,10 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3978&Inline=True",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
+   "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4195&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "local-taxes",
@@ -154,8 +208,69 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4586,plainText=false)",
-   "followThrough": null,
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "6.",
+     "name": "2026-68 TSPLOST Resolution Call for Election",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 4,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "22.",
+     "name": "2026 SPLOST 2026 Work Plan Amendment&nbsp;(Finance Director Abby Branan)",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 4,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "23.",
+     "name": "2023 TSPLOST 2026 Work Plan Amendment&nbsp;(Finance Director Abby Branan)",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 4,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -179,7 +294,7 @@
    "excerpt": "… 2026 5:30 PM 5. Board of Commissioners - Regular Meeting - November 17, 2026 6:00 PM • RESOLUTIONS 6. 2026-68 TSPLOST Resolution Call for Election 7. 2026-71 Resolution Revising the Donation/Loan Policy (County Clerk Melissa Witc …",
    "excerptTerm": "splost",
    "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4584,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -212,6 +327,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "douglas",
+   "placeName": "Douglas County",
+   "placeType": "county",
+   "fips": "13097",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "tax allocation district"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7763,plainText=false)",
+   "followThrough": "not-in-minutes",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "dekalb",
    "placeName": "DeKalb County",
    "placeType": "county",
@@ -237,6 +377,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "clayton",
+   "placeName": "Clayton County",
+   "placeType": "county",
+   "fips": "13063",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://claytoncountyga.primegov.com/Public/CompiledDocument?meetingTemplateId=5463&compileOutputType=1",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "cherokee",
    "placeName": "Cherokee County",
    "placeType": "county",
@@ -254,7 +419,7 @@
    "tags": [],
    "excerpt": "… ; Impact Fee Appeals Board, Jeff Wilbur; Planning Commission, Terry Gill; Recreation and Parks Advisory, Amy Turcotte; TSPLOST Citizen, Ashley Holcomb; Wrecker Service and Advisory, Dennis Irwin. 6.4 District 4, Corey Ragsdale - Appointments to B …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&event_id=1121",
+   "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&clip_id=1657",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -280,7 +445,7 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&event_id=287",
+   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&clip_id=270",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -337,7 +502,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3810,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -365,7 +530,7 @@
    "excerpt": "… e And Installation Of Lighting Equipment At Theron Ussery Park, In The Amount Of $663,042.00, To Be Paid From 2025 SPLOST Funds; And For Other Lawful Purposes. (Sponsored by: Lester M. Miller, Mayor) g. A Resolution Of The Macon-Bibb …",
    "excerptTerm": "splost",
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3808,plainText=false)",
-   "followThrough": null,
+   "followThrough": "no-results",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -390,10 +555,10 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3982&Inline=True",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
+   "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4193&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "local-taxes",
@@ -1875,6 +2040,31 @@
    "excerpt": "… Account. (Presenter: Rhett Wheeler, Director of Fleet Services)(Exhibit 6) Resolution 26-396 SPLOST A. Resolution approving a change order for Sol Construction, LLC in the amount of $139,225. …",
    "excerptTerm": "splost",
    "sourceUrl": "https://henrycoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2709,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-11-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "hotel-motel tax"
+   ],
+   "tags": [],
+   "excerpt": "… oline expenses being higher; insurance premiums being paid closer to the beginning of the fiscal year; and that hotel-motel taxes were in line with projections. 5. COUNTY MANAGER. A. Project Updates. County Clerk Andrea Dzioba rep …",
+   "excerptTerm": "hotel-motel tax",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/12/mr261117.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -9437,73 +9627,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "douglas",
-   "placeName": "Douglas County",
-   "placeType": "county",
-   "fips": "13097",
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage",
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "… August 3, 2026. FINANCIAL REPORT 4. Approval of the Financial Report for the month of July 2026. () PUBLIC HEARING 5. Millage Rate (Dominic Ochei) NEW BUSINESS 6. Resolution to adopt the Douglas County Board of Education's 2026 Millage Rate. 7. …",
-   "excerptTerm": "millage",
-   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7495,plainText=false)",
-   "followThrough": "recorded",
-   "outcomes": [
-    {
-     "reference": null,
-     "outline": "6.",
-     "name": "Resolution to adopt the Douglas County Board of Education's 2026 Millage Rate.",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    },
-    {
-     "reference": null,
-     "outline": "7.",
-     "name": "Resolution to adopt the Douglas County Board of Commissioner's 2026 Millage Rate.",
-     "motions": [
-      {
-       "motion": "Approve",
-       "result": "passed",
-       "resultClass": null,
-       "resultText": "Passed",
-       "tally": null,
-       "yes": 5,
-       "no": 0,
-       "abstain": 0,
-       "absent": 0,
-       "next": null,
-       "textDisagrees": false
-      }
-     ]
-    }
-   ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "columbia",
    "placeName": "Columbia County",
    "placeType": "county",
@@ -14594,31 +14717,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "gordon",
-   "placeName": "Gordon County",
-   "placeType": "county",
-   "fips": "13129",
-   "region": "Northwest Georgia",
-   "date": "2026-05-19",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_05192026-1094",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "pickens",
    "placeName": "Pickens County",
    "placeType": "county",
@@ -16880,31 +16978,6 @@
    "excerpt": "… xation (City of Warner Robins) – Commissioner Robinson 3. Annexation (City of Warner Robins) – Commissioner Robinson 4. FLOST IGA and Resolutions – Commissioner Robinson 5. Surplus Resolution – Commissioner Robinson 6. Public Hearing (Fluoridati …",
    "excerptTerm": "flost",
    "sourceUrl": "https://www.houstoncountyga.gov/minutes/2026-01-20%20Department%20Head's%20Agenda.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "harris",
-   "placeName": "Harris County",
-   "placeType": "county",
-   "fips": "13145",
-   "region": "West Georgia",
-   "date": "2026-01-20",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": "… he changes that she is recommending related to moving $330,ooo for Moultrie Park and Pine Mountain Valley Park to SPLOST 2025 along with the Radio System change order and that the original plan was to use funds for maintenance; that she …",
-   "excerptTerm": "splost",
-   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/02/mr260120-Appeal-and-Regular.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
