@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T06:55:14Z",
+  "generatedAt": "2026-12-17T16:45:24Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -338,7 +338,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2026-08-04",
-    "lastMeeting": "2026-12-14"
+    "lastMeeting": "2026-12-15"
    },
    "links": {
     "agendas_url": "https://bullochcoga.portal.civicclerk.com/"
@@ -522,7 +522,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2026-01-12",
-    "lastMeeting": "2026-12-14"
+    "lastMeeting": "2026-12-16"
    },
    "links": {
     "base_url": "https://citycouncil.atlantaga.gov/",
@@ -985,7 +985,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-17",
-    "lastMeeting": "2026-12-03"
+    "lastMeeting": "2026-12-16"
    },
    "links": {
     "agendas_url": "https://cowetacoga.portal.civicclerk.com/"
@@ -1036,7 +1036,7 @@
    "platform": "legistar",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-15",
+    "firstMeeting": "2025-12-16",
     "lastMeeting": "2026-12-15"
    },
    "links": {},
@@ -1086,8 +1086,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-16",
-    "lastMeeting": "2026-12-14"
+    "firstMeeting": "2024-12-17",
+    "lastMeeting": "2026-12-15"
    },
    "links": {
     "base_url": "https://www.douglascountyga.gov/323/Board-of-Commissioners"
@@ -1218,7 +1218,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2025-12-17",
-    "lastMeeting": "2026-12-02"
+    "lastMeeting": "2026-12-16"
    },
    "links": {},
    "schedule": [
@@ -1504,7 +1504,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-16",
+    "firstMeeting": "2024-12-19",
     "lastMeeting": "2026-12-07"
    },
    "links": {
@@ -1641,7 +1641,7 @@
    "recordedVotes": {
     "status": "available",
     "firstMeeting": "2024-12-17",
-    "lastMeeting": "2026-12-14"
+    "lastMeeting": "2026-12-15"
    },
    "links": {
     "agendas_url": "https://lumpkincoga.portal.civicclerk.com/"
@@ -1665,8 +1665,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-16",
-    "lastMeeting": "2026-12-03"
+    "firstMeeting": "2024-12-18",
+    "lastMeeting": "2026-12-15"
    },
    "links": {
     "agendas_url": "https://maconbibbcoga.portal.civicclerk.com/"
