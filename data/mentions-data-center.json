@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T06:55:14Z",
+  "generatedAt": "2026-12-17T16:45:24Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "data-center",
-  "count": 195
+  "count": 196
  },
  "mentions": [
   {
@@ -34,6 +34,31 @@
   },
   {
    "topic": "data-center",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10409,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
    "placeId": "atlanta",
    "placeName": "City of Atlanta",
    "placeType": "city",
@@ -52,10 +77,10 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=3978&Inline=True",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
+   "minutesUrl": "https://atlantacityga.iqm2.com/Citizens/FileOpen.aspx?Type=15&ID=4195&Inline=True",
+   "minutesDraft": true
   },
   {
    "topic": "data-center",
@@ -102,6 +127,52 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cowetacoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3802,plainText=false)",
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "22.",
+     "name": "Request to Set a Public Hearing on February 2, 2027 Regarding Proposed Amendments to Appendix A. Zoning and Development of the Coweta County Code of Ordinances Associated with Data Centers",
+     "motions": [
+      {
+       "motion": "Set Public Hearing",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 5,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "clayton",
+   "placeName": "Clayton County",
+   "placeType": "county",
+   "fips": "13063",
+   "region": "Metro Atlanta",
+   "date": "2026-12-15",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… ion by the Clayton County Department of Community Development relating to the establishment or expansion of data centers; to provide for an effective date of this resolution; and for other purposes. (Director Patrick Ejike) S …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://claytoncountyga.primegov.com/Public/CompiledDocument?meetingTemplateId=5463&compileOutputType=1",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -573,6 +644,31 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://www.morgancountyga.gov/AgendaCenter/ViewFile/Agenda/_11172026-889",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "data-center",
+   "placeId": "harris",
+   "placeName": "Harris County",
+   "placeType": "county",
+   "fips": "13145",
+   "region": "West Georgia",
+   "date": "2026-11-17",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": "… nklin Creek Drive, stated that the proposed changes could have lasting effects; that they will pave the way for data centers; that she has environmental concerns related to watersheds, sewage, drainage, and waste disposal; that the Rid …",
+   "excerptTerm": "data center",
+   "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/12/mr261117.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -3008,31 +3104,6 @@
   },
   {
    "topic": "data-center",
-   "placeId": "douglas",
-   "placeName": "Douglas County",
-   "placeType": "county",
-   "fips": "13097",
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://douglascountyga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7495,plainText=false)",
-   "followThrough": "not-in-minutes",
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
    "placeId": "dekalb",
    "placeName": "DeKalb County",
    "placeType": "county",
@@ -4577,31 +4648,6 @@
    "excerpt": "… TERS A) Consideration to approve a healthcare renewal plan for FY 2026-27. HANDOUT B) Discussion of Data Centers. 12. UNFINISHED BUSINESS 13. COUNTY ATTORNEY’S MATTERS 14. EXECUTIVE SESSION 15. PUBLIC FORUM 16. ANNOU …",
    "excerptTerm": "data center",
    "sourceUrl": "https://www.leecountyga.gov/uploads/files/27/bf/27bf4211f0a5450667c86ef6a606b0e5.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "gordon",
-   "placeName": "Gordon County",
-   "placeType": "county",
-   "fips": "13129",
-   "region": "Northwest Georgia",
-   "date": "2026-05-19",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… acilities. 5.​ Consideration of request to adopt resolution extending a temporary moratorium relating to Data Centers. 6.​ Consideration of request from Community Events Center to approve Modification Request #2 with Momo …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://www.gordoncountyga.gov/AgendaCenter/ViewFile/Agenda/_05192026-1094",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
