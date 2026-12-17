@@ -1,12 +1,42 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-15T06:55:14Z",
+  "generatedAt": "2026-12-17T16:45:24Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "alpr",
-  "count": 88
+  "count": 90
  },
  "mentions": [
+  {
+   "topic": "alpr",
+   "placeId": "cobb",
+   "placeName": "Cobb County",
+   "placeType": "county",
+   "fips": "13067",
+   "region": "Metro Atlanta",
+   "date": "2026-12-16",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [
+    "Flock Safety"
+   ],
+   "matchedTerms": [
+    "automated license plate",
+    "flock",
+    "license plate reader",
+    "plate reader"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cobbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10409,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
   {
    "topic": "alpr",
    "placeId": "dekalb",
@@ -51,7 +81,7 @@
    "tags": [],
    "excerpt": "… 2027-28 Catoosa County, GA Cancer Policy Premium Summary.xlsx 7.11 Proposed Approval of Purchase Request for Body-Worn Cameras, In- Car Computers, and Protective Vests for Code Enforcement Officers - (Clint Underwood, Director …",
    "excerptTerm": "body-worn",
-   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&event_id=287",
+   "sourceUrl": "https://catoosaga.granicus.com/AgendaViewer.php?view_id=1&clip_id=270",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -728,6 +758,33 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://cherokeega.granicus.com/AgendaViewer.php?view_id=1&clip_id=1636",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "alpr",
+   "placeId": "covington",
+   "placeName": "City of Covington",
+   "placeType": "city",
+   "fips": null,
+   "region": "Metro Atlanta",
+   "date": "2026-11-02",
+   "body": "City Council",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [
+    "Flock Safety"
+   ],
+   "matchedTerms": [
+    "flock"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://cityofcovington.org/ckeditorfiles/files/2026_CityCouncil_1102_Minutes.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
