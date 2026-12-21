@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-17T16:45:24Z",
+  "generatedAt": "2026-12-21T19:37:05Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 82
@@ -415,7 +415,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-17",
+    "firstMeeting": "2025-01-02",
     "lastMeeting": "2026-12-10"
    },
    "links": {
@@ -822,8 +822,8 @@
    "platform": "iqm2",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-16",
-    "lastMeeting": "2026-12-03"
+    "firstMeeting": "2026-01-12",
+    "lastMeeting": "2026-12-08"
    },
    "links": {
     "base_url": "https://www.socialcirclega.gov/departments/mayor-and-council",
@@ -984,8 +984,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-17",
-    "lastMeeting": "2026-12-16"
+    "firstMeeting": "2025-01-08",
+    "lastMeeting": "2026-12-18"
    },
    "links": {
     "agendas_url": "https://cowetacoga.portal.civicclerk.com/"
@@ -1036,7 +1036,7 @@
    "platform": "legistar",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-16",
+    "firstMeeting": "2026-01-06",
     "lastMeeting": "2026-12-15"
    },
    "links": {},
@@ -1086,7 +1086,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-17",
+    "firstMeeting": "2025-01-06",
     "lastMeeting": "2026-12-15"
    },
    "links": {
@@ -1189,8 +1189,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-19",
-    "lastMeeting": "2026-12-08"
+    "firstMeeting": "2025-01-09",
+    "lastMeeting": "2026-12-17"
    },
    "links": {
     "base_url": "https://www.forsythco.com/government/",
@@ -1217,7 +1217,7 @@
    "platform": "legistar",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2025-12-17",
+    "firstMeeting": "2026-01-07",
     "lastMeeting": "2026-12-16"
    },
    "links": {},
@@ -1504,8 +1504,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-19",
-    "lastMeeting": "2026-12-07"
+    "firstMeeting": "2025-01-06",
+    "lastMeeting": "2026-12-21"
    },
    "links": {
     "agendas_url": "https://jacksoncoga.portal.civicclerk.com/"
@@ -1640,7 +1640,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-17",
+    "firstMeeting": "2025-01-07",
     "lastMeeting": "2026-12-15"
    },
    "links": {
@@ -1665,7 +1665,7 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-18",
+    "firstMeeting": "2025-01-02",
     "lastMeeting": "2026-12-15"
    },
    "links": {
@@ -2124,8 +2124,8 @@
    "platform": "civicclerk",
    "recordedVotes": {
     "status": "available",
-    "firstMeeting": "2024-12-19",
-    "lastMeeting": "2026-12-07"
+    "firstMeeting": "2024-12-27",
+    "lastMeeting": "2026-12-17"
    },
    "links": {
     "base_url": "https://www.walkercountyga.gov/",
