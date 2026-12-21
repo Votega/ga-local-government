@@ -17,7 +17,7 @@ identically; when a file was last written is in this repo's git history.
 ## Coverage
 
 - **73** jurisdictions scanned, of Georgia's 159 counties and ~537 cities.
-- Last scan: **2026-12-17**
+- Last scan: **2026-12-21**
 - Only governments with an automated agenda feed are scanned; a place that is absent is **not covered yet**, which is different from *no mentions found*.
 
 ## Mentions by topic
@@ -25,9 +25,9 @@ identically; when a file was last written is in this repo's git history.
 | Topic | Mentions | Jurisdictions |
 | --- | --- | --- |
 | ALPR / surveillance | 90 | 34 |
-| Data centers | 196 | 43 |
-| Land use | 831 | 69 |
-| Local taxes & referenda | 595 | 68 |
+| Data centers | 197 | 43 |
+| Land use | 828 | 69 |
+| Local taxes & referenda | 594 | 68 |
 
 ## ALPR vendors named
 
