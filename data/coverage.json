@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-17T16:45:24Z",
+  "generatedAt": "2026-12-21T19:37:05Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 73
@@ -268,7 +268,7 @@
     "land-use": 18,
     "local-taxes": 8
    },
-   "lastActivity": "2027-01-13"
+   "lastActivity": "2027-02-10"
   },
   {
    "placeId": "columbia",
@@ -528,11 +528,11 @@
    "type": "county",
    "region": "Northeast Georgia",
    "topics": {
-    "data-center": 1,
+    "data-center": 2,
     "land-use": 16,
     "local-taxes": 3
    },
-   "lastActivity": "2026-12-17"
+   "lastActivity": "2026-12-21"
   },
   {
    "placeId": "lafayette",
@@ -777,8 +777,8 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "land-use": 10,
-    "local-taxes": 10
+    "land-use": 8,
+    "local-taxes": 9
    },
    "lastActivity": "2026-12-07"
   },
@@ -859,10 +859,10 @@
    "topics": {
     "alpr": 1,
     "data-center": 1,
-    "land-use": 22,
+    "land-use": 21,
     "local-taxes": 2
    },
-   "lastActivity": "2027-01-07"
+   "lastActivity": "2027-01-19"
   },
   {
    "placeId": "whitfield",
