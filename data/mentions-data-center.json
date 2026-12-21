@@ -1,12 +1,37 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-17T16:45:24Z",
+  "generatedAt": "2026-12-21T19:37:05Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "data-center",
-  "count": 196
+  "count": 197
  },
  "mentions": [
+  {
+   "topic": "data-center",
+   "placeId": "jackson",
+   "placeName": "Jackson County",
+   "placeType": "county",
+   "fips": "13157",
+   "region": "Northeast Georgia",
+   "date": "2026-12-21",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "data center"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1990,plainText=false)",
+   "followThrough": "no-results",
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
   {
    "topic": "data-center",
    "placeId": "fulton",
@@ -24,7 +49,7 @@
     "data center"
    ],
    "tags": [],
-   "excerpt": "Discussion: Fulton County Data Center Appraisals (Pitts) Commissioners Presentation/Discussion",
+   "excerpt": "Discussion: Fulton County Data Center Appraisals (Pitts) (DISCUSSED) Commissioners Presentation/Discussion",
    "excerptTerm": "data center",
    "sourceUrl": "https://fulton.legistar.com/MeetingDetail.aspx?LEGID=6402&GID=817&G=197058BF-F352-4423-BE44-04DFABBD8188",
    "followThrough": null,
