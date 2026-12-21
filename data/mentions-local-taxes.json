@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-17T16:45:24Z",
+  "generatedAt": "2026-12-21T19:37:05Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 595
+  "count": 594
  },
  "mentions": [
   {
@@ -52,7 +52,7 @@
    "tags": [],
    "excerpt": "… age Project, utilizing a cooperative purchasing contract exemption, in the amount of $492,800, with funding provided by SPLOST 2022 Tier 2+ (additional collections) with an advance from the Capital Projects MY Fund. (R. Talbert) REPORT 8. Authori …",
    "excerptTerm": "splost",
-   "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&event_id=681",
+   "sourceUrl": "https://glynncounty.granicus.com/AgendaViewer.php?view_id=1&clip_id=1047",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -78,7 +78,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://forsythcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5473,plainText=false)",
-   "followThrough": null,
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -502,8 +502,49 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3810,plainText=false)",
-   "followThrough": "no-results",
-   "outcomes": [],
+   "followThrough": "recorded",
+   "outcomes": [
+    {
+     "reference": null,
+     "outline": "d.",
+     "name": "A Resolution Of The Macon-Bibb County Commission Authorizing The Mayor To Execute An Agreement With Middle Georgia Outdoor Lighting, Inc. For The Purchase And Installation Of Lighting Equipment At Theron Ussery Park, In The Amount Of $663,042.00, To Be Paid From 2025 SPLOST Funds; And For Other…",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 9,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
+    {
+     "reference": null,
+     "outline": "a.",
+     "name": "An Ordinance Of The Macon-Bibb County Commission To Amend Article Xii Of Chapter 26 Of The Macon-Bibb County Code Of Ordinances, Relating To The Community Redevelopment Tax Incentive (“Blight Tax”) Program, For The Purpose Of Amending The Ad Valorem Tax Multiplier And Remediation Discount Applied…",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 9,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    }
+   ],
    "minutesUrl": null,
    "minutesDraft": null
   },
@@ -11141,31 +11182,6 @@
      ]
     }
    ],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "spalding",
-   "placeName": "Spalding County",
-   "placeType": "county",
-   "fips": "13255",
-   "region": "Metro Atlanta",
-   "date": "2026-08-03",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "referendum"
-   ],
-   "tags": [],
-   "excerpt": "… Justice, LLC Contract for Indigent Defense for Juveniles. Nunc Pro Tunc 8. Discuss Resolution and Referendum for Marshal's Office. 9. Discuss Southern Natural Gas Rights of Way Easement at Dundee Lake Road. V. ADJ …",
-   "excerptTerm": "referendum",
-   "sourceUrl": "https://spaldingcounty.granicus.com/AgendaViewer.php?view_id=1&event_id=918",
-   "followThrough": null,
-   "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
   },
