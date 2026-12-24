@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-21T19:37:05Z",
+  "generatedAt": "2026-12-24T16:40:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "data-center",
-  "count": 197
+  "count": 196
  },
  "mentions": [
   {
@@ -26,8 +26,8 @@
    "tags": [],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1990,plainText=false)",
-   "followThrough": "no-results",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1992,plainText=false)",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -3122,31 +3122,6 @@
    "excerpt": "… power; and that people want technology, not surveillance infrastructure. B. Jacqueline Moyer - Moratorium on Hyperscale Data Centers. Jacqueline Moyer appeared before the Board and stated that two weeks ago she requested a …",
    "excerptTerm": "hyperscale",
    "sourceUrl": "https://www.harriscountyga.gov/wp-content/uploads/2026/09/mr260818.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "data-center",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "Committee of the Whole",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "data center"
-   ],
-   "tags": [],
-   "excerpt": "… trict(s): All Commission Districts A Resolution Requiring an Independent, Third-Party Health and Environmental Study of Data Centers and Their Possible Impact on DeKalb County and Board of Commissioners Review of the Study Before DeKalb County’s Data …",
-   "excerptTerm": "data center",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4485&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,

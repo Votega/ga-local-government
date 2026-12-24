@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-21T19:37:05Z",
+  "generatedAt": "2026-12-24T16:40:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "local-taxes",
-  "count": 594
+  "count": 593
  },
  "mentions": [
   {
@@ -571,7 +571,7 @@
    "excerpt": "… e And Installation Of Lighting Equipment At Theron Ussery Park, In The Amount Of $663,042.00, To Be Paid From 2025 SPLOST Funds; And For Other Lawful Purposes. (Sponsored by: Lester M. Miller, Mayor) g. A Resolution Of The Macon-Bibb …",
    "excerptTerm": "splost",
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3808,plainText=false)",
-   "followThrough": "no-results",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -5502,31 +5502,6 @@
   },
   {
    "topic": "local-taxes",
-   "placeId": "lumpkin",
-   "placeName": "Lumpkin County",
-   "placeType": "county",
-   "fips": "13187",
-   "region": "Northeast Georgia",
-   "date": "2026-10-06",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": "unknown",
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "splost"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4379,plainText=false)",
-   "followThrough": "no-results",
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
    "placeId": "laurens",
    "placeName": "Laurens County",
    "placeType": "county",
@@ -6650,6 +6625,31 @@
    "excerpt": "… M (JEVIN JENSEN, BARRY W. ROBBINS, ROBBY STATEN, JOHN THOMAS, GREG JONES) APPROVAL OF AGENDA PUBLIC HEARING 1. 2026 Millage Rate ADJOURN",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.whitfieldcountyga.com/Documents/Government/BOC%20Meeting%20Minutes/BOC%20Meetings%202026/September%2029,%202026%20Special%20Called%20Meeting%20-NOON.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-09-29",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "millage"
+   ],
+   "tags": [],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_c01be6b2287e421984fbac0870e0986d.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -9967,31 +9967,6 @@
    "excerpt": "… lled the meeting to order Chairman Hal Wiley gave invocation All gave pledge of Allegiance Resolution To Adopt 2026 Millage Rate Commissioner Daniel Cowan made a motion approve the Resolution of Ben Hill County Georgia Setting and adopting Mil …",
    "excerptTerm": "millage",
    "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/09/specialcalledmeetingminutes08132026.doc.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "thomas",
-   "placeName": "Thomas County",
-   "placeType": "county",
-   "fips": "13275",
-   "region": "South Georgia",
-   "date": "2026-08-11",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://thomascountyboc.org/uploads/files/d4/70/d4704ad9e448f1e70972905b4a613e81.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -15763,6 +15738,31 @@
   },
   {
    "topic": "local-taxes",
+   "placeId": "banks",
+   "placeName": "Banks County",
+   "placeType": "county",
+   "fips": "13011",
+   "region": "Northeast Georgia",
+   "date": "2026-04-14",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "splost"
+   ],
+   "tags": [],
+   "excerpt": "… c. Roads & Bridges: LMIG - Wynn Lake Rd - Yonah Homer to Bridge - Bid Award and Contract d. Roads & Bridges: TSPLOST - Lake Forest - Wynn Lake (Portion) Hancock - Antioch - Bid Award & Contract Approval e. Roads & Bridg …",
+   "excerptTerm": "splost",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/banksctyga-pubu/MEET-Agenda-8545fdb0f2f148f9947cd3d69fe38970.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "local-taxes",
    "placeId": "appling",
    "placeName": "Appling County",
    "placeType": "county",
@@ -15833,33 +15833,6 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/04.13.2026%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED%20.pdf",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "local-taxes",
-   "placeId": "meriwether",
-   "placeName": "Meriwether County",
-   "placeType": "county",
-   "fips": "13199",
-   "region": "West Georgia",
-   "date": "2026-04-13",
-   "body": "Board of Commissioners",
-   "confidence": "high",
-   "context": null,
-   "sourceType": "ocr",
-   "vendors": [],
-   "matchedTerms": [
-    "millage",
-    "splost",
-    "tax digest"
-   ],
-   "tags": [],
-   "excerpt": null,
-   "excerptTerm": null,
-   "sourceUrl": "https://www.meriwethercountyga.gov/AgendaCenter/ViewFile/Agenda/_04132026-641",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,

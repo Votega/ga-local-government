@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-21T19:37:05Z",
+  "generatedAt": "2026-12-24T16:40:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "count": 73
@@ -93,8 +93,8 @@
    "region": "Northeast Georgia",
    "topics": {
     "data-center": 2,
-    "land-use": 13,
-    "local-taxes": 4
+    "land-use": 14,
+    "local-taxes": 5
    },
    "lastActivity": "2026-11-03"
   },
@@ -336,12 +336,12 @@
    "type": "county",
    "region": "Metro Atlanta",
    "topics": {
-    "alpr": 10,
-    "data-center": 11,
+    "alpr": 9,
+    "data-center": 10,
     "land-use": 20,
     "local-taxes": 13
    },
-   "lastActivity": "2026-12-15"
+   "lastActivity": "2027-01-07"
   },
   {
    "placeId": "douglas",
@@ -483,9 +483,9 @@
    "type": "county",
    "region": "Northeast Georgia",
    "topics": {
-    "land-use": 9
+    "land-use": 10
    },
-   "lastActivity": "2026-12-21"
+   "lastActivity": "2027-01-04"
   },
   {
    "placeId": "harris",
@@ -597,10 +597,10 @@
    "type": "county",
    "region": "Northeast Georgia",
    "topics": {
-    "land-use": 8,
-    "local-taxes": 10
+    "land-use": 9,
+    "local-taxes": 9
    },
-   "lastActivity": "2026-12-15"
+   "lastActivity": "2027-01-11"
   },
   {
    "placeId": "meriwether",
@@ -608,10 +608,9 @@
    "type": "county",
    "region": "West Georgia",
    "topics": {
-    "alpr": 1,
     "data-center": 5,
     "land-use": 9,
-    "local-taxes": 16
+    "local-taxes": 15
    },
    "lastActivity": "2026-12-14"
   },
@@ -681,8 +680,8 @@
    "region": "Northeast Georgia",
    "topics": {
     "data-center": 1,
-    "land-use": 8,
-    "local-taxes": 3
+    "land-use": 10,
+    "local-taxes": 4
    },
    "lastActivity": "2026-11-19"
   },
@@ -790,7 +789,7 @@
    "topics": {
     "alpr": 3,
     "land-use": 5,
-    "local-taxes": 7
+    "local-taxes": 6
    },
    "lastActivity": "2026-12-08"
   },
@@ -800,10 +799,10 @@
    "type": "city",
    "region": "South Georgia",
    "topics": {
-    "land-use": 16,
+    "land-use": 17,
     "local-taxes": 7
    },
-   "lastActivity": "2026-10-26"
+   "lastActivity": "2026-11-09"
   },
   {
    "placeId": "tift",
@@ -859,7 +858,7 @@
    "topics": {
     "alpr": 1,
     "data-center": 1,
-    "land-use": 21,
+    "land-use": 22,
     "local-taxes": 2
    },
    "lastActivity": "2027-01-19"

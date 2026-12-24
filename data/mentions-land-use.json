@@ -1,10 +1,10 @@
 {
  "metadata": {
-  "generatedAt": "2026-12-21T19:37:05Z",
+  "generatedAt": "2026-12-24T16:40:47Z",
   "publisher": "VoteGA.org",
   "schemaVersion": "1.1.0",
   "topic": "land-use",
-  "count": 828
+  "count": 835
  },
  "mentions": [
   {
@@ -92,6 +92,36 @@
   },
   {
    "topic": "land-use",
+   "placeId": "lumpkin",
+   "placeName": "Lumpkin County",
+   "placeType": "county",
+   "fips": "13187",
+   "region": "Northeast Georgia",
+   "date": "2027-01-11",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "multifamily",
+    "subdivision",
+    "variance"
+   ],
+   "tags": [
+    "development",
+    "variance"
+   ],
+   "excerpt": "… 4 Character Area: Gateway Corridor Overlay Case 196 is a request for approval of a master plan for a 272-unit multifamily development and future commercial lots per Sec. 26-603 and 27-3.1.10 (5) (A) entitled Legends at Chestatee …",
+   "excerptTerm": "multifamily",
+   "sourceUrl": "https://lumpkincoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4606,plainText=false)",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "walton",
    "placeName": "Walton County",
    "placeType": "county",
@@ -126,6 +156,37 @@
   },
   {
    "topic": "land-use",
+   "placeId": "dekalb",
+   "placeName": "DeKalb County",
+   "placeType": "county",
+   "fips": "13089",
+   "region": "Metro Atlanta",
+   "date": "2027-01-07",
+   "body": "Planning Commission",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "legistar",
+   "vendors": [],
+   "matchedTerms": [
+    "land use permit",
+    "rezon",
+    "slup",
+    "special land use"
+   ],
+   "tags": [
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": "COMMISSION DISTRICT(S): 2 and 6 Application of Vipin Bhimji c/o Battle Law, P.C. to rezone property from R-100 (Residential Medium Lot-100) zoning district to RSM (Small Lot Residential Mix) zoning district to …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4536&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "clarke",
    "placeName": "Athens-Clarke County",
    "placeType": "consolidated",
@@ -148,6 +209,62 @@
    "excerpt": "… Habersham Partners I, LLC Request: Rezone from AR (Agricultural Residential) to C-G (Commercial General), and Future Land Use change from Rural to General Business. Tax ID: 102 019 2. 660 West Broad St, 600 W Broad St, 363 …",
    "excerptTerm": "future land use",
    "sourceUrl": "https://www.accgov.com/AgendaCenter/ViewFile/Agenda/_01072027-3166",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "walton",
+   "placeName": "Walton County",
+   "placeType": "county",
+   "fips": "13297",
+   "region": "Metro Atlanta",
+   "date": "2027-01-05",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "unknown",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "variance"
+   ],
+   "tags": [
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/waltonco-pubu/MEET-Agenda-94da4ff6ddde45fcb8d8d81c779b2a5e.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "hall",
+   "placeName": "Hall County",
+   "placeType": "county",
+   "fips": "13139",
+   "region": "Northeast Georgia",
+   "date": "2027-01-04",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon"
+   ],
+   "tags": [
+    "rezoning"
+   ],
+   "excerpt": "… nt venue | ** Commission District 4 | APEX Investment International Inc., applicant 3 3622 Cagle Road | Rezone | from Agricultural Residential 1 (AR-1) to Residential Two-Family (R-TF) | on a combined 6.01± acre tract lo …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://nyc3.digitaloceanspaces.com/hall-county-agenda-pub/media/pdfs/agenda-list-MG-365-vm-20261223163654064964.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -205,8 +322,8 @@
    ],
    "excerpt": null,
    "excerptTerm": null,
-   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1990,plainText=false)",
-   "followThrough": "no-results",
+   "sourceUrl": "https://jacksoncoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1992,plainText=false)",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -1473,7 +1590,7 @@
    "excerpt": null,
    "excerptTerm": null,
    "sourceUrl": "https://maconbibbcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3808,plainText=false)",
-   "followThrough": "no-results",
+   "followThrough": "not-in-minutes",
    "outcomes": [],
    "minutesUrl": null,
    "minutesDraft": null
@@ -2544,6 +2661,26 @@
    "sourceUrl": "https://carrollcoga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3056,plainText=false)",
    "followThrough": "recorded",
    "outcomes": [
+    {
+     "reference": null,
+     "outline": "I.",
+     "name": "C-26-11-01 : Conditional Use request, zoned Agriculture, for a commercial recreation area (West GA Speedway) at 1936 Sammy Dukes Rd. Parcel #199-0017, Land Lot 219 of the 3rd District. Owner/Applicant: William Blair/Mike Holder. Commission District 5.",
+     "motions": [
+      {
+       "motion": "Approve",
+       "result": "passed",
+       "resultClass": null,
+       "resultText": "Passed",
+       "tally": null,
+       "yes": 7,
+       "no": 0,
+       "abstain": 0,
+       "absent": 0,
+       "next": null,
+       "textDisagrees": false
+      }
+     ]
+    },
     {
      "reference": null,
      "outline": "III.",
@@ -7273,6 +7410,37 @@
    "excerpt": "… ff's Office ….Continued (17) Rezoning Recommendation a. Angie Brindle – parcel (13-119-13-000) b. Julie Patton – parcel (27-090-08-0 …",
    "excerptTerm": "rezon",
    "sourceUrl": "https://www.whitfieldcountyga.com/BOC%20November%209,%202026%20Regular%20Business%20Meeting.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "thomasville",
+   "placeName": "City of Thomasville",
+   "placeType": "city",
+   "fips": null,
+   "region": "South Georgia",
+   "date": "2026-11-09",
+   "body": "City Council",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "comprehensive plan",
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "comprehensive-plan",
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://thomasville.org/city-council/agendas-and-minutes/archived-council-meeting-minutes/2026%20Minutes/11092026%20City%20Council%20Meeting%20Minutes%20APVD%20SIGNED.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,
@@ -18474,35 +18642,6 @@
   },
   {
    "topic": "land-use",
-   "placeId": "dekalb",
-   "placeName": "DeKalb County",
-   "placeType": "county",
-   "fips": "13089",
-   "region": "Metro Atlanta",
-   "date": "2026-08-18",
-   "body": "Committee of the Whole",
-   "confidence": "high",
-   "context": "agenda-action",
-   "sourceType": "legistar",
-   "vendors": [],
-   "matchedTerms": [
-    "land use permit",
-    "slup",
-    "special land use"
-   ],
-   "tags": [
-    "special-land-use"
-   ],
-   "excerpt": "Commission District(s): 4 and 7 Application of Rooted in Christ Academy, LLC c/o Chiquita Stokes for a Special Land Use Permit (SLUP) to allow a child daycare facility for up to six children in the R-100 (Residential Medium Lot-100) zoning …",
-   "excerptTerm": "special land use",
-   "sourceUrl": "https://dekalbcountyga.legistar.com/MeetingDetail.aspx?LEGID=4485&GID=570&G=38B42E79-166F-4337-AE30-3665ECD50E7A",
-   "followThrough": null,
-   "outcomes": [],
-   "minutesUrl": null,
-   "minutesDraft": null
-  },
-  {
-   "topic": "land-use",
    "placeId": "dawson",
    "placeName": "Dawson County",
    "placeType": "county",
@@ -25689,6 +25828,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-06-01",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "subdivision"
+   ],
+   "tags": [
+    "development",
+    "rezoning"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_163a347785f94f9f815385282ec60f97.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "fort-oglethorpe",
    "placeName": "City of Fort Oglethorpe",
    "placeType": "city",
@@ -28007,6 +28175,35 @@
   },
   {
    "topic": "land-use",
+   "placeId": "banks",
+   "placeName": "Banks County",
+   "placeType": "county",
+   "fips": "13011",
+   "region": "Northeast Georgia",
+   "date": "2026-04-14",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": "agenda-action",
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "conditional use",
+    "rezon"
+   ],
+   "tags": [
+    "rezoning",
+    "special-land-use"
+   ],
+   "excerpt": "… Selit Dr. for an outdoor storage yard. d. Z-26-04 An application has been submitted by Terry Rylee to Rezone the property identified as B19 005, a 1.5-acre parcel located at 899 Henderson from C2- General Commercial t …",
+   "excerptTerm": "rezon",
+   "sourceUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/banksctyga-pubu/MEET-Agenda-8545fdb0f2f148f9947cd3d69fe38970.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
    "placeId": "whitfield",
    "placeName": "Whitfield County",
    "placeType": "county",
@@ -30030,6 +30227,35 @@
    "excerpt": "… Changes Commissioner John Mooney made a motion to approve the agenda with amendments to add 2025 SAP LMIG Bid and 2026 Comprehensive Plan. Commissioner Vice-Chair Hope Harmon seconded the motion; which passed with Commissioner John Mooney, Vice-Chair Hope H …",
    "excerptTerm": "comprehensive plan",
    "sourceUrl": "https://www.benhillcounty-ga.gov/wp-content/uploads/2026/02/February2026monthlymeetingminutes.pdf",
+   "followThrough": null,
+   "outcomes": [],
+   "minutesUrl": null,
+   "minutesDraft": null
+  },
+  {
+   "topic": "land-use",
+   "placeId": "oglethorpe",
+   "placeName": "Oglethorpe County",
+   "placeType": "county",
+   "fips": "13221",
+   "region": "Northeast Georgia",
+   "date": "2026-02-02",
+   "body": "Board of Commissioners",
+   "confidence": "high",
+   "context": null,
+   "sourceType": "ocr",
+   "vendors": [],
+   "matchedTerms": [
+    "rezon",
+    "variance"
+   ],
+   "tags": [
+    "rezoning",
+    "variance"
+   ],
+   "excerpt": null,
+   "excerptTerm": null,
+   "sourceUrl": "https://www.oglethorpecountyga.gov/_files/ugd/82255b_df085c0cc30e4f11b1085c84c393bc83.pdf",
    "followThrough": null,
    "outcomes": [],
    "minutesUrl": null,

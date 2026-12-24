@@ -1,9 +1,9 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-21T19:37:05Z",
+ "generatedAt": "2026-12-24T16:40:47Z",
  "publisher": "VoteGA.org",
  "description": "Georgia local-government agenda topic mentions (ALPR, data centers, land use), the jurisdiction registry, and per-place coverage.",
- "lastScan": "2026-12-21",
+ "lastScan": "2026-12-24",
  "coverage": {
   "placesScanned": 73,
   "universeCounties": 159,
@@ -13,25 +13,25 @@
   {
    "topic": "alpr",
    "label": "ALPR / surveillance",
-   "mentions": 90,
+   "mentions": 88,
    "file": "data/mentions-alpr.json"
   },
   {
    "topic": "data-center",
    "label": "Data centers",
-   "mentions": 197,
+   "mentions": 196,
    "file": "data/mentions-data-center.json"
   },
   {
    "topic": "land-use",
    "label": "Land use",
-   "mentions": 828,
+   "mentions": 835,
    "file": "data/mentions-land-use.json"
   },
   {
    "topic": "local-taxes",
    "label": "Local taxes & referenda",
-   "mentions": 594,
+   "mentions": 593,
    "file": "data/mentions-local-taxes.json"
   }
  ],
